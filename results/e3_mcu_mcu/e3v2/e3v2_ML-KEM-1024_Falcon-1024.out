@@ -1,0 +1,123 @@
+
+=== E3 v2 (ECU1 = G431, ECU2 = G0B1): KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0 | ANN pre-signed (keygen+sign fora da janela) | trials=100 | tamper=0 tamper_kc=0 | tag=e3v2_ML-KEM-1024_Falcon-1024 ===
+ECU2 ACK (v2, self-test ok): image set 1 (0=mldsa 1=falcon 2=ecc), timer 64000000 Hz, RX filter ok, stack 138768 B
+Waiting for 100 trials (inactivity timeout 300 s)...
+ECU2 long-term Falcon-1024 keygen: 41405.058 ms
+ECU1 READY (cpu 160000000 Hz, protocol v2)
+  trial 1/100  status=0  hs=131.2 ms
+  trial 2/100  status=0  hs=130.9 ms
+  trial 3/100  status=0  hs=131.9 ms
+  trial 4/100  status=0  hs=131.6 ms
+  trial 5/100  status=0  hs=132.0 ms
+  trial 6/100  status=0  hs=131.2 ms
+  trial 7/100  status=0  hs=131.2 ms
+  trial 8/100  status=0  hs=131.2 ms
+  trial 9/100  status=0  hs=131.2 ms
+  trial 10/100  status=0  hs=131.2 ms
+  trial 11/100  status=0  hs=131.2 ms
+  trial 12/100  status=0  hs=131.2 ms
+  trial 13/100  status=0  hs=130.8 ms
+  trial 14/100  status=0  hs=131.3 ms
+  trial 15/100  status=0  hs=131.2 ms
+  trial 16/100  status=0  hs=130.9 ms
+  trial 17/100  status=0  hs=131.2 ms
+  trial 18/100  status=0  hs=130.9 ms
+  trial 19/100  status=0  hs=131.2 ms
+  trial 20/100  status=0  hs=131.2 ms
+  trial 21/100  status=0  hs=130.9 ms
+  trial 22/100  status=0  hs=131.2 ms
+  trial 23/100  status=0  hs=131.2 ms
+  trial 24/100  status=0  hs=130.9 ms
+  trial 25/100  status=0  hs=130.9 ms
+  trial 26/100  status=0  hs=130.9 ms
+  trial 27/100  status=0  hs=130.9 ms
+  trial 28/100  status=0  hs=130.9 ms
+  trial 29/100  status=0  hs=131.6 ms
+  trial 30/100  status=0  hs=131.2 ms
+  trial 31/100  status=0  hs=131.2 ms
+  trial 32/100  status=0  hs=131.2 ms
+  trial 33/100  status=0  hs=130.8 ms
+  trial 34/100  status=0  hs=131.6 ms
+  trial 35/100  status=0  hs=131.3 ms
+  trial 36/100  status=0  hs=131.2 ms
+  trial 37/100  status=0  hs=131.2 ms
+  trial 38/100  status=0  hs=130.9 ms
+  trial 39/100  status=0  hs=131.2 ms
+  trial 40/100  status=0  hs=131.2 ms
+  trial 41/100  status=0  hs=131.2 ms
+  trial 42/100  status=0  hs=131.2 ms
+  trial 43/100  status=0  hs=131.3 ms
+  trial 44/100  status=0  hs=130.9 ms
+  trial 45/100  status=0  hs=131.2 ms
+  trial 46/100  status=0  hs=130.9 ms
+  trial 47/100  status=0  hs=131.2 ms
+  trial 48/100  status=0  hs=132.0 ms
+  trial 49/100  status=0  hs=131.2 ms
+  trial 50/100  status=0  hs=131.2 ms
+  trial 51/100  status=0  hs=131.2 ms
+  trial 52/100  status=0  hs=131.2 ms
+  trial 53/100  status=0  hs=131.2 ms
+  trial 54/100  status=0  hs=131.2 ms
+  trial 55/100  status=0  hs=131.2 ms
+  trial 56/100  status=0  hs=131.2 ms
+  trial 57/100  status=0  hs=131.2 ms
+  trial 58/100  status=0  hs=130.9 ms
+  trial 59/100  status=0  hs=131.9 ms
+  trial 60/100  status=0  hs=131.2 ms
+  trial 61/100  status=0  hs=131.2 ms
+  trial 62/100  status=0  hs=131.2 ms
+  trial 63/100  status=0  hs=131.2 ms
+  trial 64/100  status=0  hs=131.2 ms
+  trial 65/100  status=0  hs=130.9 ms
+  trial 66/100  status=0  hs=131.2 ms
+  trial 67/100  status=0  hs=131.2 ms
+  trial 68/100  status=0  hs=131.2 ms
+  trial 69/100  status=0  hs=131.2 ms
+  trial 70/100  status=0  hs=131.2 ms
+  trial 71/100  status=0  hs=131.2 ms
+  trial 72/100  status=0  hs=131.2 ms
+  trial 73/100  status=0  hs=131.2 ms
+  trial 74/100  status=0  hs=131.3 ms
+  trial 75/100  status=0  hs=131.9 ms
+  trial 76/100  status=0  hs=131.2 ms
+  trial 77/100  status=0  hs=130.9 ms
+  trial 78/100  status=0  hs=131.2 ms
+  trial 79/100  status=0  hs=131.2 ms
+  trial 80/100  status=0  hs=131.6 ms
+  trial 81/100  status=0  hs=130.8 ms
+  trial 82/100  status=0  hs=131.2 ms
+  trial 83/100  status=0  hs=130.9 ms
+  trial 84/100  status=0  hs=131.2 ms
+  trial 85/100  status=0  hs=130.9 ms
+  trial 86/100  status=0  hs=130.9 ms
+  trial 87/100  status=0  hs=131.9 ms
+  trial 88/100  status=0  hs=131.2 ms
+  trial 89/100  status=0  hs=131.6 ms
+  trial 90/100  status=0  hs=131.2 ms
+  trial 91/100  status=0  hs=131.2 ms
+  trial 92/100  status=0  hs=131.3 ms
+  trial 93/100  status=0  hs=131.6 ms
+  trial 94/100  status=0  hs=131.2 ms
+  trial 95/100  status=0  hs=131.9 ms
+  trial 96/100  status=0  hs=131.2 ms
+  trial 97/100  status=0  hs=131.2 ms
+  trial 98/100  status=0  hs=131.2 ms
+  trial 99/100  status=0  hs=131.9 ms
+  trial 100/100  status=0  hs=131.2 ms
+Status: ok=100 abort_sig=0 abort_kc=0 abort_epoch=0 comm_fail=0 ss_mismatch=0 (of 100)
+MCU ECU1: clock 160000000 Hz | MCU ECU2: timer 64000000 Hz, RNG fallback (SHAKE256 DRBG, no TRNG) in 100 trials | ECU2 stack high-water 85192 B
+Long-term Falcon-1024 keygen (ECU2, once): 41405.058 ms
+
+-- successful trials (status=ok) --
+t_crit (ECU1)      n= 100  min=108783  p50=109147  avg=109156  p95=109857  p99=109885  max=109893  sd=  275  (us)
+t_full (ECU1)      n= 100  min=130804  p50=131178  avg=131194  p95=131892  p99=131923  max=131933  sd=  277  (us)
+hs (ECU2 window)   n= 100  min=130838  p50=131213  avg=131228  p95=131926  p99=131958  max=131966  sd=  277  (us)
+ANN tx (ECU2)      n= 100  min=  6260  p50=  6271  avg=  6278  p95=  6283  p99=  6418  max=  6418  sd=   32  (us)
+Verify (ECU1)      n= 100  min= 13995  p50= 13998  avg= 13997  p95= 14001  p99= 14002  max= 14003  sd=    1  (us)
+Encaps (ECU1)      n= 100  min= 12898  p50= 12904  avg= 12924  p95= 13057  p99= 13060  max= 13061  sd=   53  (us)
+Decaps (ECU2)      n= 100  min= 78401  p50= 78423  avg= 78501  p95= 78994  p99= 79005  max= 79008  sd=  199  (us)
+KDF+MAC (ECU1)     n= 100  min=  2368  p50=  2436  avg=  2417  p95=  2438  p99=  2438  max=  2438  sd=   30  (us)
+KDF+MAC (ECU2)     n= 100  min= 11137  p50= 11413  avg= 11338  p95= 11418  p99= 11418  max= 11418  sd=  122  (us)
+Keygen (ECU2)      n= 100  min= 62069  p50= 62091  avg= 62168  p95= 62662  p99= 62673  max= 62675  sd=  199  (us)
+Sign (ECU2)        n= 100  min=6490988  p50=6518687  avg=6519527  p95=6540257  p99=6549296  max=6552966  sd=11135  (us)
+Dumped 100 trials to /root/fase1/e3v2/e3v2_falcon.csv

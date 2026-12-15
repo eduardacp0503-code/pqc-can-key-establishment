@@ -1,0 +1,20 @@
+
+=== handshake v2: KEM=ML-KEM-1024 + SIG=ML-DSA-44 | FD on can0/can1 | warmup=keygen | cpu_ecu1=2 cpu_ecu2=3 | trials=1000 | tamper=0 tamper_kc=0 | tag=e1v2_ML-KEM-1024_ML-DSA-44 ===
+ANN <= 65 frames (pk 1568 B + sig <= 2420 B) | REQ 26 frames (ct 1568 B) | RSP 1 frame | critical path 27 frames
+[affinity] ECU1 running on CPU 2 (requested 2)
+[affinity] ECU2 running on CPU 3 (requested 3)
+Status: ok=1000 abort_sig=0 abort_kc=0 abort_epoch=0 comm_fail=0 ss_mismatch=0 (of 1000)
+Failures: keygen=0 sign=0 comm_ecu2=0 decaps=0 | comm_ecu1=0 encaps=0
+
+-- successful trials (status=ok) --
+t_crit (ECU1)      n=1000  min=  5161  p50=  6597  avg=  6415  p95=  6976  p99=  7084  max=  7231  sd=  446  (us)
+t_full (ANN..RSP)  n=1000  min= 15303  p50= 17065  avg= 17013  p95= 17928  p99= 18163  max= 18281  sd=  646  (us)
+hs (ECU2 window)   n=1000  min= 14823  p50= 15958  avg= 15933  p95= 16743  p99= 16915  max= 17048  sd=  531  (us)
+Verify (ECU1)      n=1000  min=   286  p50=   298  avg=   299  p95=   315  p99=   325  max=   339  sd=    7  (us)
+Encaps (ECU1)      n=1000  min=   192  p50=   204  avg=   206  p95=   217  p99=   231  max=   246  sd=    6  (us)
+Decaps (ECU2)      n=1000  min=   214  p50=   228  avg=   229  p95=   241  p99=   251  max=   264  sd=    6  (us)
+KDF+MAC (ECU1)     n=1000  min=   130  p50=   131  avg=   132  p95=   133  p99=   153  max=   166  sd=    4  (us)
+KDF+MAC (ECU2)     n=1000  min=   130  p50=   132  avg=   133  p95=   133  p99=   148  max=   154  sd=    2  (us)
+Keygen (ECU2)      n=1000  min=   175  p50=   181  avg=   183  p95=   192  p99=   204  max=   211  sd=    5  (us)
+Sign (ECU2)        n=1000  min=   393  p50=   645  avg=   762  p95=  1532  p99=  2174  max=  3726  sd=  413  (us)
+Dumped 1000 trials to /root/fase1/e1v2/e1v2.csv

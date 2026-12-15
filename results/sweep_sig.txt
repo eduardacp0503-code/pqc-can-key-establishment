@@ -1,0 +1,140 @@
+=== ML-DSA-44 ===
+Public key:  1312 B
+Secret key:  2560 B
+Signature:   2420 B  (fixed)
+CAN FD frames:  PK=21  Sig=38
+CAN XL frames:  PK=1  Sig=2
+Verify success: 20/20
+
+Keypair gen     n= 20  min=    274  p50=    277  avg=    284  p95=    369  max=    369  sd=    20  (us)
+Sign            n= 20  min=    371  p50=    856  avg=    939  p95=   2400  max=   2400  sd=   620  (us)
+Verify          n= 20  min=    260  p50=    261  avg=    263  p95=    282  max=    282  sd=     6  (us)
+---
+=== ML-DSA-65 ===
+Public key:  1952 B
+Secret key:  4032 B
+Signature:   3309 B  (fixed)
+CAN FD frames:  PK=31  Sig=52
+CAN XL frames:  PK=1  Sig=2
+Verify success: 20/20
+
+Keypair gen     n= 20  min=    462  p50=    464  avg=    466  p95=    485  max=    485  sd=     6  (us)
+Sign            n= 20  min=    568  p50=    967  avg=   1059  p95=   2737  max=   2737  sd=   598  (us)
+Verify          n= 20  min=    430  p50=    431  avg=    438  p95=    489  max=    489  sd=    15  (us)
+---
+=== ML-DSA-87 ===
+Public key:  2592 B
+Secret key:  4896 B
+Signature:   4627 B  (fixed)
+CAN FD frames:  PK=41  Sig=73
+CAN XL frames:  PK=2  Sig=3
+Verify success: 20/20
+
+Keypair gen     n= 20  min=    762  p50=    774  avg=    779  p95=    826  max=    826  sd=    14  (us)
+Sign            n= 20  min=    936  p50=   1705  avg=   1723  p95=   3564  max=   3564  sd=   707  (us)
+Verify          n= 20  min=    728  p50=    730  avg=    732  p95=    768  max=    768  sd=     9  (us)
+---
+=== Falcon-512 ===
+Public key:  897 B
+Secret key:  1281 B
+Signature:   652-661 B  (variable, max 752 B)
+CAN FD frames:  PK=15  Sig=11
+CAN XL frames:  PK=1  Sig=1
+Verify success: 20/20
+
+Keypair gen     n= 20  min=  29164  p50=  39475  avg=  40244  p95=  56456  max=  56456  sd=  7309  (us)
+Sign            n= 20  min=   1199  p50=   1219  avg=   1223  p95=   1312  max=   1312  sd=    23  (us)
+Verify          n= 20  min=    216  p50=    216  avg=    219  p95=    237  max=    237  sd=     5  (us)
+---
+=== Falcon-1024 ===
+Public key:  1793 B
+Secret key:  2305 B
+Signature:   1267-1276 B  (variable, max 1462 B)
+CAN FD frames:  PK=29  Sig=20
+CAN XL frames:  PK=1  Sig=1
+Verify success: 20/20
+
+Keypair gen     n= 20  min=  88712  p50= 106845  avg= 110534  p95= 163405  max= 163405  sd= 21400  (us)
+Sign            n= 20  min=   2454  p50=   2478  avg=   2483  p95=   2611  max=   2611  sd=    31  (us)
+Verify          n= 20  min=    414  p50=    415  avg=    415  p95=    425  max=    425  sd=     2  (us)
+---
+=== SLH_DSA_PURE_SHA2_128S ===
+Public key:  32 B
+Secret key:  64 B
+Signature:   7856 B  (fixed)
+CAN FD frames:  PK=1  Sig=123
+CAN XL frames:  PK=1  Sig=4
+Verify success: 10/10
+
+Keypair gen     n= 10  min= 256647  p50= 256698  avg= 256702  p95= 256761  max= 256761  sd=    34  (us)
+Sign            n= 10  min=1966863  p50=1967204  avg=1967183  p95=1967425  max=1967425  sd=   138  (us)
+Verify          n= 10  min=   1883  p50=   2035  avg=   1990  p95=   2116  max=   2116  sd=    83  (us)
+---
+=== SLH_DSA_PURE_SHA2_128F ===
+Public key:  32 B
+Secret key:  64 B
+Signature:   17088 B  (fixed)
+CAN FD frames:  PK=1  Sig=267
+CAN XL frames:  PK=1  Sig=9
+Verify success: 10/10
+
+Keypair gen     n= 10  min=   4022  p50=   4024  avg=   4027  p95=   4044  max=   4044  sd=     7  (us)
+Sign            n= 10  min=  94341  p50=  94420  avg=  94422  p95=  94640  max=  94640  sd=    82  (us)
+Verify          n= 10  min=   5412  p50=   5712  avg=   5704  p95=   5889  max=   5889  sd=   155  (us)
+---
+=== SLH_DSA_PURE_SHA2_192S ===
+Public key:  48 B
+Secret key:  96 B
+Signature:   16224 B  (fixed)
+CAN FD frames:  PK=1  Sig=254
+CAN XL frames:  PK=1  Sig=8
+Verify success: 10/10
+
+Keypair gen     n= 10  min= 373414  p50= 373512  avg= 373489  p95= 373541  max= 373541  sd=    43  (us)
+Sign            n= 10  min=3519968  p50=3520200  avg=3520187  p95=3520444  max=3520444  sd=   149  (us)
+Verify          n= 10  min=   2786  p50=   2923  avg=   2913  p95=   3035  max=   3035  sd=    78  (us)
+---
+=== MAYO-1 ===
+Public key:  1420 B
+Secret key:  24 B
+Signature:   454 B  (fixed)
+CAN FD frames:  PK=23  Sig=8
+CAN XL frames:  PK=1  Sig=1
+Verify success: 10/10
+
+Keypair gen     n= 10  min=    578  p50=    581  avg=    581  p95=    591  max=    591  sd=     3  (us)
+Sign            n= 10  min=   1747  p50=   1762  avg=   1806  p95=   2180  max=   2180  sd=   133  (us)
+Verify          n= 10  min=    794  p50=    796  avg=    800  p95=    813  max=    813  sd=     8  (us)
+---
+=== MAYO-3 ===
+Public key:  2986 B
+Secret key:  32 B
+Signature:   681 B  (fixed)
+CAN FD frames:  PK=47  Sig=11
+CAN XL frames:  PK=2  Sig=1
+Verify success: 10/10
+
+Keypair gen     n= 10  min=   1791  p50=   1803  avg=   1822  p95=   1917  max=   1917  sd=    41  (us)
+Sign            n= 10  min=   5231  p50=   5289  avg=   5334  p95=   5637  max=   5637  sd=   119  (us)
+Verify          n= 10  min=   2353  p50=   2399  avg=   2391  p95=   2441  max=   2441  sd=    27  (us)
+---
+=== cross-rsdpg-128-fast ===
+Public key:  54 B
+Secret key:  32 B
+Signature:   11980 B  (fixed)
+CAN FD frames:  PK=1  Sig=188
+CAN XL frames:  PK=1  Sig=6
+Verify success: 10/10
+
+Keypair gen     n= 10  min=     62  p50=     65  avg=     65  p95=     75  max=     75  sd=     3  (us)
+Sign            n= 10  min=   2984  p50=   3001  avg=   3015  p95=   3182  max=   3182  sd=    59  (us)
+Verify          n= 10  min=   1859  p50=   1875  avg=   1875  p95=   1907  max=   1907  sd=    18  (us)
+---
+=== ECDSA-P256 (classical) ===
+Signature: 70-72 B (ASN.1 DER, variable)
+CAN FD frames: Sig=2
+Verify success: 20/20
+
+Keypair gen     n= 20  min=    260  p50=    261  avg=    264  p95=    298  max=    298  sd=     9  (us)
+Sign            n= 20  min=    226  p50=    227  avg=    279  p95=   1165  max=   1165  sd=   209  (us)
+Verify          n= 20  min=    589  p50=    591  avg=    598  p95=    683  max=    683  sd=    21  (us)

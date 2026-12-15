@@ -1,0 +1,26 @@
+nohup: ignoring input
+== ML-KEM-512 ECDSA-P256 01:15:13
+Status: ok=300 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 300)
+Handshake total    n= 300  min= 57460  p50= 58142  avg= 58146  p95= 58639  p99= 59089  max= 59164  sd=  288  (us)
+== ML-KEM-512 ECDSA-P384 01:15:53
+Status: ok=300 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 300)
+Handshake total    n= 300  min=114598  p50=117745  avg=117831  p95=119468  p99=120436  max=121116  sd= 1044  (us)
+== ML-KEM-768 ECDSA-P256 01:17:32
+Status: ok=300 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 300)
+Handshake total    n= 300  min= 80967  p50= 81692  avg= 81740  p95= 82306  p99= 82626  max= 82884  sd=  314  (us)
+== ML-KEM-768 ECDSA-P384 01:18:24
+Status: ok=300 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 300)
+Handshake total    n= 300  min=138795  p50=141747  avg=141757  p95=143674  p99=144354  max=144812  sd= 1080  (us)
+== ML-KEM-1024 ECDSA-P256 01:20:15
+Status: ok=300 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 300)
+Handshake total    n= 300  min=112514  p50=113346  avg=113396  p95=114098  p99=114408  max=114714  sd=  368  (us)
+== ML-KEM-1024 ECDSA-P384 01:21:23
+Status: ok=300 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 300)
+Handshake total    n= 300  min=169702  p50=173674  avg=173632  p95=175439  p99=176189  max=176877  sd= 1140  (us)
+== ECDH-P256 ECDSA-P256 01:23:30
+Status: ok=300 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 300)
+Handshake total    n= 300  min=139767  p50=140594  avg=140579  p95=141020  p99=141241  max=141359  sd=  274  (us)
+== ECDH-P256 ECDSA-P384 01:24:40
+Status: ok=300 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 300)
+Handshake total    n= 300  min=197230  p50=199775  avg=199843  p95=201786  p99=202322  max=203178  sd= 1132  (us)
+SWEEP_DONE 01:26:47

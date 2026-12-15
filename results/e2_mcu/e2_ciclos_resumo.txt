@@ -1,0 +1,17 @@
+verify ML-DSA-44  : 160 MHz/4 WS  4,898,240 | 20 MHz/0 WS  3,453,840 | pqm4  3,242,333 | 160/20 = 1.42x | 20 MHz/pqm4 = 1.07x (n = 1500/300, medianas, por combinação agregada)
+verify ML-DSA-65  : 160 MHz/4 WS  8,451,840 | 20 MHz/0 WS  6,019,120 | pqm4  5,732,397 | 160/20 = 1.40x | 20 MHz/pqm4 = 1.05x (n = 1500/300, medianas, por combinação agregada)
+verify ML-DSA-87  : 160 MHz/4 WS 14,552,400 | 20 MHz/0 WS 10,298,800 | pqm4  9,911,514 | 160/20 = 1.41x | 20 MHz/pqm4 = 1.04x (n = 1500/300, medianas, por combinação agregada)
+encaps ML-KEM-512 : 160 MHz/4 WS    787,200 | 20 MHz/0 WS    432,160 | pqm4    392,864 | 160/20 = 1.82x | 20 MHz/pqm4 = 1.10x (n = 1500/300, medianas, por combinação agregada)
+encaps ML-KEM-768 : 160 MHz/4 WS  1,318,240 | 20 MHz/0 WS    719,040 | pqm4    664,654 | 160/20 = 1.83x | 20 MHz/pqm4 = 1.08x (n = 1500/300, medianas, por combinação agregada)
+encaps ML-KEM-1024: 160 MHz/4 WS  2,063,680 | 20 MHz/0 WS  1,114,720 | pqm4  1,037,953 | 160/20 = 1.85x | 20 MHz/pqm4 = 1.07x (n = 1500/300, medianas, por combinação agregada)
+
+verify por combinação (a mensagem é a PK do KEM: 800 / 1 184 / 1 568 B), ciclos a 20 MHz/0 WS, mediana:
+  ML-KEM-512  + ML-DSA-44:  3,419,760  (1.055x pqm4)
+  ML-KEM-512  + ML-DSA-65:  5,987,280  (1.044x pqm4)
+  ML-KEM-512  + ML-DSA-87: 10,266,720  (1.036x pqm4)
+  ML-KEM-768  + ML-DSA-44:  3,453,840  (1.065x pqm4)
+  ML-KEM-768  + ML-DSA-65:  6,018,880  (1.050x pqm4)
+  ML-KEM-768  + ML-DSA-87: 10,299,760  (1.039x pqm4)
+  ML-KEM-1024 + ML-DSA-44:  3,487,200  (1.076x pqm4)
+  ML-KEM-1024 + ML-DSA-65:  6,052,160  (1.056x pqm4)
+  ML-KEM-1024 + ML-DSA-87: 10,334,960  (1.043x pqm4)

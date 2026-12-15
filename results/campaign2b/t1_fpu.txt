@@ -1,0 +1,7 @@
+== T1: libraries loaded ==
+--- ./sig_bench
+	liboqs.so.9 => /usr/local/lib/liboqs.so.9 (0x0000ffff8b750000)
+--- ./sig_bench_soft
+	liboqs.so.9 => /usr/local/lib/liboqs.so.9 (0x0000ffffb85b0000)
+SAME library (or soft binary missing): the soft-FPU result is not valid.
+Rebuild with ./build_liboqs_soft.sh, check ldd again, then: TESTS=T1 ./sweep_campaign2b.sh

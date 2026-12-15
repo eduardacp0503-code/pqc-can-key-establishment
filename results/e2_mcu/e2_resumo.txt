@@ -1,0 +1,24 @@
+E2 — ECU1 no STM32G431 a 160 MHz (pqm4 m4fstack) × E1 (ECU1 na Variscite). Fonte: results/e2_mcu/e2_trials_d*.csv
+handshakes: 9000, ok: 9000
+
+1/2 ML-KEM-1024 + ML-DSA-44: hs p50 73.1 ms (p99 73.5, máx 73.6) | E1 30.0 ms → ×2.4 | verify 31.1 ms (×104) encaps 12.90 ms (×63) | fio 27.7 | resto 1.26 ms | MCU = 60% do hs
+1/2 ML-KEM-1024 + ML-DSA-65: hs p50 99.7 ms (p99 100.1, máx 100.2) | E1 34.5 ms → ×2.9 | verify 53.3 ms (×111) encaps 12.90 ms (×61) | fio 32.1 | resto 1.25 ms | MCU = 66% do hs
+1/2 ML-KEM-1024 + ML-DSA-87: hs p50 144.5 ms (p99 144.9, máx 145.0) | E1 41.5 ms → ×3.5 | verify 91.4 ms (×115) encaps 12.90 ms (×59) | fio 38.7 | resto 1.27 ms | MCU = 72% do hs
+1/2 ML-KEM-512 + ML-DSA-44: hs p50 56.0 ms (p99 56.5, máx 56.6) | E1 21.9 ms → ×2.6 | verify 30.2 ms (×104) encaps 4.92 ms (×48) | fio 19.8 | resto 1.04 ms | MCU = 63% do hs
+1/2 ML-KEM-512 + ML-DSA-65: hs p50 82.6 ms (p99 83.1, máx 83.2) | E1 26.3 ms → ×3.1 | verify 52.4 ms (×114) encaps 4.92 ms (×46) | fio 24.2 | resto 1.02 ms | MCU = 69% do hs
+1/2 ML-KEM-512 + ML-DSA-87: hs p50 127.4 ms (p99 127.9, máx 128.0) | E1 33.5 ms → ×3.8 | verify 90.5 ms (×115) encaps 4.92 ms (×43) | fio 30.8 | resto 1.03 ms | MCU = 75% do hs
+1/2 ML-KEM-768 + ML-DSA-44: hs p50 63.6 ms (p99 63.9, máx 64.0) | E1 25.3 ms → ×2.5 | verify 30.6 ms (×103) encaps 8.24 ms (×55) | fio 23.3 | resto 1.31 ms | MCU = 61% do hs
+1/2 ML-KEM-768 + ML-DSA-65: hs p50 90.2 ms (p99 90.5, máx 90.6) | E1 29.9 ms → ×3.0 | verify 52.8 ms (×113) encaps 8.24 ms (×54) | fio 27.7 | resto 1.31 ms | MCU = 68% do hs
+1/2 ML-KEM-768 + ML-DSA-87: hs p50 134.9 ms (p99 135.3, máx 135.3) | E1 37.0 ms → ×3.6 | verify 91.0 ms (×113) encaps 8.24 ms (×49) | fio 34.3 | resto 1.31 ms | MCU = 74% do hs
+1/5 ML-KEM-1024 + ML-DSA-44: hs p50 58.1 ms (p99 58.5, máx 58.6) | E1 14.2 ms → ×4.1 | verify 31.0 ms (×102) encaps 12.90 ms (×61) | fio 12.7 | resto 1.22 ms | MCU = 76% do hs
+1/5 ML-KEM-1024 + ML-DSA-65: hs p50 82.3 ms (p99 82.7, máx 82.9) | E1 16.4 ms → ×5.0 | verify 53.3 ms (×110) encaps 12.90 ms (×62) | fio 14.7 | resto 1.23 ms | MCU = 80% do hs
+1/5 ML-KEM-1024 + ML-DSA-87: hs p50 123.5 ms (p99 124.1, máx 124.4) | E1 19.8 ms → ×6.2 | verify 91.4 ms (×110) encaps 12.90 ms (×57) | fio 17.7 | resto 1.28 ms | MCU = 84% do hs
+1/5 ML-KEM-512 + ML-DSA-44: hs p50 45.4 ms (p99 45.7, máx 45.8) | E1 10.4 ms → ×4.4 | verify 30.2 ms (×106) encaps 4.92 ms (×49) | fio 9.1 | resto 1.16 ms | MCU = 77% do hs
+1/5 ML-KEM-512 + ML-DSA-65: hs p50 69.6 ms (p99 69.9, máx 70.1) | E1 12.6 ms → ×5.5 | verify 52.4 ms (×113) encaps 4.92 ms (×47) | fio 11.1 | resto 1.16 ms | MCU = 82% do hs
+1/5 ML-KEM-512 + ML-DSA-87: hs p50 110.8 ms (p99 111.2, máx 111.5) | E1 15.9 ms → ×6.9 | verify 90.5 ms (×113) encaps 4.92 ms (×44) | fio 14.1 | resto 1.16 ms | MCU = 86% do hs
+1/5 ML-KEM-768 + ML-DSA-44: hs p50 50.7 ms (p99 51.1, máx 51.2) | E1 12.1 ms → ×4.2 | verify 30.6 ms (×104) encaps 8.24 ms (×55) | fio 10.7 | resto 1.09 ms | MCU = 77% do hs
+1/5 ML-KEM-768 + ML-DSA-65: hs p50 75.0 ms (p99 75.3, máx 75.5) | E1 14.2 ms → ×5.3 | verify 52.8 ms (×111) encaps 8.24 ms (×55) | fio 12.7 | resto 1.09 ms | MCU = 81% do hs
+1/5 ML-KEM-768 + ML-DSA-87: hs p50 116.1 ms (p99 116.6, máx 116.9) | E1 17.7 ms → ×6.6 | verify 91.0 ms (×112) encaps 8.24 ms (×48) | fio 15.7 | resto 1.08 ms | MCU = 85% do hs
+
+verify: desvio padrão máx. 114 us; encaps: 64 us (execução determinística no MCU)
+p99 < 20 ms: 0/18; < 14 ms: 0/18

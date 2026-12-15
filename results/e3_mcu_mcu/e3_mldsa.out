@@ -1,0 +1,29 @@
+nohup: ignoring input
+== ML-KEM-512 ML-DSA-44 00:53:50
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min= 76034  p50= 76251  avg= 76263  p95= 76404  p99= 76824  max= 76826  sd=  115  (us)
+== ML-KEM-512 ML-DSA-65 00:54:40
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min=100292  p50=100475  avg=100472  p95=100601  p99=100663  max=101118  sd=  101  (us)
+== ML-KEM-512 ML-DSA-87 00:56:00
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min=141342  p50=141638  avg=141672  p95=141969  p99=142389  max=142390  sd=  191  (us)
+== ML-KEM-768 ML-DSA-44 00:57:39
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min= 99389  p50= 99671  avg= 99684  p95= 99828  p99=100345  max=100464  sd=  143  (us)
+== ML-KEM-768 ML-DSA-65 00:58:36
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min=123676  p50=123864  avg=123903  p95=124351  p99=124516  max=125038  sd=  193  (us)
+== ML-KEM-768 ML-DSA-87 01:00:13
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min=164731  p50=165017  avg=165039  p95=165207  p99=165762  max=165785  sd=  179  (us)
+== ML-KEM-1024 ML-DSA-44 01:01:56
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min=130175  p50=130423  avg=130481  p95=131022  p99=131125  max=131258  sd=  219  (us)
+== ML-KEM-1024 ML-DSA-65 01:02:59
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min=154493  p50=154662  avg=154720  p95=155358  p99=155430  max=155981  sd=  237  (us)
+== ML-KEM-1024 ML-DSA-87 01:04:27
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min=195528  p50=195836  avg=195890  p95=196514  p99=196610  max=196681  sd=  239  (us)
+SWEEP_DONE 01:06:23

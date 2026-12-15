@@ -1,0 +1,57 @@
+
+=== E3 v2 (ECU1 = G431, ECU2 = G0B1): KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0 | ANN pre-signed (keygen+sign fora da janela) | trials=30 | tamper=10 tamper_kc=7 | tag=e3v2_tamper ===
+ECU2 ACK (v2, self-test ok): image set 0 (0=mldsa 1=falcon 2=ecc), timer 64000000 Hz, RX filter ok, stack 133008 B
+Waiting for 30 trials (inactivity timeout 300 s)...
+ECU2 long-term ML-DSA-44 keygen: 108.192 ms
+ECU1 READY (cpu 160000000 Hz, protocol v2)
+  trial 1/30  status=2  hs=39.4 ms
+  trial 2/30  status=0  hs=117.5 ms
+  trial 3/30  status=0  hs=117.5 ms
+  trial 4/30  status=0  hs=117.4 ms
+  trial 5/30  status=0  hs=117.5 ms
+  trial 6/30  status=0  hs=117.4 ms
+  trial 7/30  status=0  hs=117.5 ms
+  trial 8/30  status=3  hs=116.7 ms
+  trial 9/30  status=0  hs=117.7 ms
+  trial 10/30  status=0  hs=117.5 ms
+  trial 11/30  status=2  hs=39.3 ms
+  trial 12/30  status=0  hs=118.2 ms
+  trial 13/30  status=0  hs=117.5 ms
+  trial 14/30  status=0  hs=117.5 ms
+  trial 15/30  status=3  hs=116.5 ms
+  trial 16/30  status=0  hs=117.5 ms
+  trial 17/30  status=0  hs=117.4 ms
+  trial 18/30  status=0  hs=118.0 ms
+  trial 19/30  status=0  hs=117.4 ms
+  trial 20/30  status=0  hs=117.4 ms
+  trial 21/30  status=2  hs=39.3 ms
+  trial 22/30  status=3  hs=116.6 ms
+  trial 23/30  status=0  hs=117.4 ms
+  trial 24/30  status=0  hs=117.5 ms
+  trial 25/30  status=0  hs=118.3 ms
+  trial 26/30  status=0  hs=117.4 ms
+  trial 27/30  status=0  hs=117.4 ms
+  trial 28/30  status=0  hs=117.4 ms
+  trial 29/30  status=3  hs=116.5 ms
+  trial 30/30  status=0  hs=117.4 ms
+Status: ok=23 abort_sig=3 abort_kc=4 abort_epoch=0 comm_fail=0 ss_mismatch=0 (of 30)
+MCU ECU1: clock 160000000 Hz | MCU ECU2: timer 64000000 Hz, RNG fallback (SHAKE256 DRBG, no TRNG) in 30 trials | ECU2 stack high-water 53008 B
+Long-term ML-DSA-44 keygen (ECU2, once): 108.192 ms
+
+-- successful trials (status=ok) --
+t_crit (ECU1)      n=  23  min= 76433  p50= 76453  avg= 76544  p95= 77163  p99= 77170  max= 77170  sd=  244  (us)
+t_full (ECU1)      n=  23  min=117344  p50=117419  avg=117519  p95=118202  p99=118248  max=118248  sd=  254  (us)
+hs (ECU2 window)   n=  23  min=117378  p50=117452  avg=117553  p95=118236  p99=118282  max=118282  sd=  254  (us)
+ANN tx (ECU2)      n=  23  min=  8158  p50=  8165  avg=  8165  p95=  8174  p99=  8179  max=  8179  sd=    5  (us)
+Verify (ECU1)      n=  23  min= 30448  p50= 30613  avg= 30625  p95= 30754  p99= 30825  max= 30825  sd=   72  (us)
+Encaps (ECU1)      n=  23  min=  8237  p50=  8241  avg=  8260  p95=  8393  p99=  8395  max=  8395  sd=   52  (us)
+Decaps (ECU2)      n=  23  min= 53028  p50= 53041  avg= 53112  p95= 53602  p99= 53607  max= 53607  sd=  192  (us)
+KDF+MAC (ECU1)     n=  23  min=  2148  p50=  2148  avg=  2148  p95=  2148  p99=  2148  max=  2148  sd=    0  (us)
+KDF+MAC (ECU2)     n=  23  min= 10040  p50= 10040  avg= 10040  p95= 10040  p99= 10040  max= 10040  sd=    0  (us)
+Keygen (ECU2)      n=  23  min= 40211  p50= 40223  avg= 40295  p95= 40785  p99= 40790  max= 40790  sd=  192  (us)
+Sign (ECU2)        n=  23  min=223451  p50=414341  avg=520415  p95=966136  p99=1476893  max=1476893  sd=293884  (us)
+-- abort_sig: ECU2 time from ANN start to ABORT received --
+Time to abort      n=   3  min= 39278  p50= 39343  avg= 39339  p95= 39396  p99= 39396  max= 39396  sd=   59  (us)
+-- abort_kc: ECU1 time from encaps start to ABORT/mismatch --
+Time to abort      n=   4  min= 75576  p50= 75584  avg= 75585  p95= 75600  p99= 75600  max= 75600  sd=   10  (us)
+Dumped 30 trials to /root/fase1/e3v2/e3v2_tamper.csv

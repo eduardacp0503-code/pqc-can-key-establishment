@@ -1,0 +1,39 @@
+======================================================================
+Background noise characterization
+======================================================================
+
+[Synthetic uniform noise — handshake.c noise_gen]
+  name: Synthetic uniform (handshake.c noise_gen)
+  configured_rates_fps: [100, 1000, 5000, 20000, 50000, 100000]
+  distinct_ids: 256
+  id_range: 0x300..0x3FF (cycling)
+  id_distribution: uniform
+  payload: fixed (dummy)
+  periodicity: fixed inter-frame interval = 1/fps
+  notes: no priority structure, no realistic CAN behavior; uniform stress at the configured rate
+
+[SynCAN full dataset — train_1..4 concatenated]
+  total events: 29,669,726
+  duration: 62104 s (17.3 hours)
+  average fps: 477.7
+  peak fps estimate (sum of per-ID frequencies): 477.7
+  distinct IDs: 10
+  bus utilization estimate @ 1 Mbps: 3.82%
+
+  per-ID counts and frequency:
+    id1     4,139,819 events  (13.95%)  ≈   66.7 Hz
+    id10    1,380,097 events  ( 4.65%)  ≈   22.2 Hz
+    id2     2,070,144 events  ( 6.98%)  ≈   33.3 Hz
+    id3     4,139,826 events  (13.95%)  ≈   66.7 Hz
+    id4     1,380,097 events  ( 4.65%)  ≈   22.2 Hz
+    id5     4,139,820 events  (13.95%)  ≈   66.7 Hz
+    id6     2,070,144 events  ( 6.98%)  ≈   33.3 Hz
+    id7     4,139,816 events  (13.95%)  ≈   66.7 Hz
+    id8     4,139,819 events  (13.95%)  ≈   66.7 Hz
+    id9     2,070,144 events  ( 6.98%)  ≈   33.3 Hz
+
+  payload size distribution (signals per frame):
+    1 signals:  7,590,060 (25.58%)
+    2 signals: 18,629,425 (62.79%)
+    3 signals:  2,070,144 ( 6.98%)
+    4 signals:  1,380,097 ( 4.65%)

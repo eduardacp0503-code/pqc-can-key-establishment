@@ -1,0 +1,15 @@
+Attack tests, ML-KEM-768 + Falcon-512, N = 100 per scenario
+  S1 honest                          v2: success=100
+  S1 honest                          v1: success=100
+  S2 PK substitution (MITM)          v2: abort:signature=100
+  S2 PK substitution (MITM)          v1: attacker-key/verify=False=100
+  S3 replay of old announcement      v2: abort:stale-epoch=100
+  S3 replay of old offer             v1: accepted-replay/verify=True=100
+  S4 replay of session request       v2: abort:unknown-or-used-epoch=100
+  S5 ciphertext bit flip             v2: abort:key-confirmation=100
+  S5 ciphertext bit flip             v1: silent-mismatch=100
+  S6 one injected frame per 50-handshake batch, 20 batches:
+  S6 single injected fragment (random) v1: success=539, verify-fail+encaps-rejected=461
+  S6 injected fragment, random       v2: success=1000
+  S6 injected fragment, targeted header v2: attempt-abort:ann-reassembly=20, success=980, success-after-retry=20
+  frames per handshake on CAN FD: v1 48, v2 50 (ANN with epoch and length, REQ with nonce and tag, 16-B confirmation)

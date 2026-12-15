@@ -1,0 +1,11 @@
+=== Active attacker experiment (ML-KEM + AES-GCM with anti-replay) ===
+Legitimate frames: 100  |  Attacks: 10 replay + 10 forgery + 10 tamper
+
+--- RESULTS ---
+Accepted (legitimate):       100 / 100
+Rejected — replay counter:   10 / 10  (expected: 10)
+Rejected — GCM tag failure:  20 / 20  (expected: 20)
+
+--- CONCLUSION ---
+PASS: all legitimate frames accepted; all attacks rejected.
+Protocol resists: replay (counter), forgery (tag), tamper (tag).

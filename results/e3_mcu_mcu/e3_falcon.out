@@ -1,0 +1,20 @@
+nohup: ignoring input
+== ML-KEM-512 Falcon-512 01:09:06
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min= 51045  p50= 51060  avg= 51102  p95= 51768  p99= 51776  max= 51782  sd=  170  (us)
+== ML-KEM-512 Falcon-1024 01:14:30
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min= 58669  p50= 58684  avg= 58705  p95= 58700  p99= 59392  max= 59396  sd=  121  (us)
+== ML-KEM-768 Falcon-512 01:26:16
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min= 74862  p50= 74883  avg= 74924  p95= 75578  p99= 75591  max= 75601  sd=  168  (us)
+== ML-KEM-768 Falcon-1024 01:31:48
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min= 82477  p50= 82506  avg= 82554  p95= 83213  p99= 83228  max= 83233  sd=  184  (us)
+== ML-KEM-1024 Falcon-512 01:43:31
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min=106570  p50=106606  avg=106687  p95=107313  p99=107321  max=107323  sd=  232  (us)
+== ML-KEM-1024 Falcon-1024 01:49:07
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+Handshake total    n= 100  min=114193  p50=114227  avg=114274  p95=114927  p99=114939  max=114943  sd=  181  (us)
+SWEEP_DONE 02:01:01

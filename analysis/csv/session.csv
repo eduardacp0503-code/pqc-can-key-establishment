@@ -1,0 +1,13 @@
+source,mode,transport,n_frames,handshake_us,data_total_us,per_frame_us,session_total_us,tag_failures
+session_output.txt,aes-only,CAN FD,100,0,3770,37.7,3770,0
+session_output.txt,aes-only,CAN FD,1000,0,33148,33.15,33148,0
+session_output.txt,aes-only,CAN FD,10000,0,314992,31.5,314992,0
+session_output.txt,mlkem-aes,CAN FD,100,1057,3383,33.83,4440,0
+session_output.txt,mlkem-aes,CAN FD,1000,880,32069,32.07,32949,0
+session_output.txt,mlkem-aes,CAN FD,10000,909,316973,31.7,317882,0
+session_output.txt,aes-only,CAN XL,100,0,3634,36.34,3634,0
+session_output.txt,aes-only,CAN XL,1000,0,31115,31.11,31115,0
+session_output.txt,aes-only,CAN XL,10000,0,300148,30.01,300148,0
+session_output.txt,mlkem-aes,CAN XL,100,411,3413,34.13,3824,0
+session_output.txt,mlkem-aes,CAN XL,1000,406,31462,31.46,31868,0
+session_output.txt,mlkem-aes,CAN XL,10000,509,300050,30.0,300559,0

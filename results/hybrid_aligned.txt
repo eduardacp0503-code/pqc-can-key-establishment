@@ -1,0 +1,118 @@
+=========================================================
+= Aligned hybrid handshake sweep — PQC vs Classical
+= 2000-01-01T00:01:55+00:00
+= Trials per combo: 20
+=========================================================
+
+### Level 1
+### ---------------------------------------
+
+----- PQC hybrid: ML-KEM-512 + Falcon-512 -----
+
+=== Hybrid: KEM=ML-KEM-512 + SIG=Falcon-512 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 754 B (12 frames)
+Total handshake frames: 37  (PK + SIG + CT)
+
+=== Hybrid: KEM=ML-KEM-512 + SIG=Falcon-512 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 754 B (12 frames)
+Total handshake frames: 37  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=   873  p50=  1234  avg=  1144  p95=  1403  max=  1403  sd=  177  (us)
+Sign (ECU2)        n= 20  min=  1206  p50=  1228  avg=  1230  p95=  1293  max=  1293  sd=   18  (us)
+Verify (ECU1)      n= 20  min=   227  p50=   229  avg=   230  p95=   243  max=   243  sd=    4  (us)
+Encaps (ECU1)      n= 20  min=    89  p50=    92  avg=    94  p95=   117  max=   117  sd=    7  (us)
+Decaps (ECU2)      n= 20  min=    98  p50=    99  avg=   100  p95=   113  max=   113  sd=    3  (us)
+
+----- Classical hybrid: ECDH-P-256 + ECDSA-P-256 -----
+
+=== Classical hybrid: ECDH-P-256 + ECDSA-P-256 | CAN FD on vcan0 | trials=20 ===
+ECDH PK 65 B (2 frames) | ECDH CT 65 B (2 frames) | SIG wire 74 B (2 frames)
+Total handshake frames: 6  (PK + SIG + CT)
+
+=== Classical hybrid: ECDH-P-256 + ECDSA-P-256 | CAN FD on vcan0 | trials=20 ===
+ECDH PK 65 B (2 frames) | ECDH CT 65 B (2 frames) | SIG wire 74 B (2 frames)
+Total handshake frames: 6  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  4581  p50=  4648  avg=  4716  p95=  6159  max=  6159  sd=  342  (us)
+Sign (ECU2)        n= 20  min=   691  p50=   707  avg=   758  p95=  1691  max=  1691  sd=  219  (us)
+Verify (ECU1)      n= 20  min=  1081  p50=  1095  avg=  1145  p95=  2025  max=  2025  sd=  208  (us)
+Encaps (ECU1)      n= 20  min=  1998  p50=  2033  avg=  2039  p95=  2260  max=  2260  sd=   54  (us)
+Decaps (ECU2)      n= 20  min=  1341  p50=  1359  avg=  1371  p95=  1562  max=  1562  sd=   48  (us)
+
+### Level 3
+### ---------------------------------------
+
+----- PQC hybrid: ML-KEM-768 + ML-DSA-65 -----
+
+=== Hybrid: KEM=ML-KEM-768 + SIG=ML-DSA-65 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames)
+Total handshake frames: 88  (PK + SIG + CT)
+
+=== Hybrid: KEM=ML-KEM-768 + SIG=ML-DSA-65 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames)
+Total handshake frames: 88  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1759  p50=  2763  avg=  2403  p95=  2988  max=  2988  sd=  498  (us)
+Sign (ECU2)        n= 20  min=   588  p50=  1123  avg=  1321  p95=  3998  max=  3998  sd=  954  (us)
+Verify (ECU1)      n= 20  min=   449  p50=   458  avg=   459  p95=   474  max=   474  sd=    8  (us)
+Encaps (ECU1)      n= 20  min=   131  p50=   138  avg=   139  p95=   159  max=   159  sd=    6  (us)
+Decaps (ECU2)      n= 20  min=   147  p50=   150  avg=   152  p95=   173  max=   173  sd=    5  (us)
+
+----- Classical hybrid: ECDH-P-384 + ECDSA-P-384 -----
+
+=== Classical hybrid: ECDH-P-384 + ECDSA-P-384 | CAN FD on vcan0 | trials=20 ===
+ECDH PK 97 B (2 frames) | ECDH CT 97 B (2 frames) | SIG wire 106 B (2 frames)
+Total handshake frames: 6  (PK + SIG + CT)
+
+=== Classical hybrid: ECDH-P-384 + ECDSA-P-384 | CAN FD on vcan0 | trials=20 ===
+ECDH PK 97 B (2 frames) | ECDH CT 97 B (2 frames) | SIG wire 106 B (2 frames)
+Total handshake frames: 6  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min= 38001  p50= 38088  avg= 38153  p95= 39441  max= 39441  sd=  306  (us)
+Sign (ECU2)        n= 20  min=  7997  p50=  8023  avg=  8076  p95=  9091  max=  9091  sd=  239  (us)
+Verify (ECU1)      n= 20  min=  6510  p50=  6590  avg=  6640  p95=  7522  max=  7522  sd=  210  (us)
+Encaps (ECU1)      n= 20  min= 19476  p50= 19503  avg= 19514  p95= 19726  max= 19726  sd=   51  (us)
+Decaps (ECU2)      n= 20  min= 11793  p50= 11820  avg= 11824  p95= 11981  max= 11981  sd=   40  (us)
+
+### Level 5
+### ---------------------------------------
+
+----- PQC hybrid: ML-KEM-1024 + ML-DSA-87 -----
+
+=== Hybrid: KEM=ML-KEM-1024 + SIG=ML-DSA-87 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 4629 B (73 frames)
+Total handshake frames: 123  (PK + SIG + CT)
+
+=== Hybrid: KEM=ML-KEM-1024 + SIG=ML-DSA-87 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 4629 B (73 frames)
+Total handshake frames: 123  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  2618  p50=  3279  avg=  3404  p95=  4459  max=  4459  sd=  623  (us)
+Sign (ECU2)        n= 20  min=   959  p50=  1425  avg=  1462  p95=  3066  max=  3066  sd=  554  (us)
+Verify (ECU1)      n= 20  min=   764  p50=   781  avg=   782  p95=   828  max=   828  sd=   16  (us)
+Encaps (ECU1)      n= 20  min=   193  p50=   200  avg=   202  p95=   230  max=   230  sd=    8  (us)
+Decaps (ECU2)      n= 20  min=   213  p50=   219  avg=   221  p95=   252  max=   252  sd=    9  (us)
+
+----- Classical hybrid: ECDH-P-521 + ECDSA-P-521 -----
+
+=== Classical hybrid: ECDH-P-521 + ECDSA-P-521 | CAN FD on vcan0 | trials=20 ===
+ECDH PK 133 B (3 frames) | ECDH CT 133 B (3 frames) | SIG wire 141 B (3 frames)
+Total handshake frames: 9  (PK + SIG + CT)
+
+=== Classical hybrid: ECDH-P-521 + ECDSA-P-521 | CAN FD on vcan0 | trials=20 ===
+ECDH PK 133 B (3 frames) | ECDH CT 133 B (3 frames) | SIG wire 141 B (3 frames)
+Total handshake frames: 9  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min= 88343  p50= 88519  avg= 88613  p95= 89878  max= 89878  sd=  339  (us)
+Sign (ECU2)        n= 20  min= 19061  p50= 19105  avg= 19159  p95= 20081  max= 20081  sd=  218  (us)
+Verify (ECU1)      n= 20  min= 14757  p50= 14893  avg= 14937  p95= 15829  max= 15829  sd=  226  (us)
+Encaps (ECU1)      n= 20  min= 45708  p50= 45810  avg= 45831  p95= 46108  max= 46108  sd=   89  (us)
+Decaps (ECU2)      n= 20  min= 27538  p50= 27561  avg= 27581  p95= 27826  max= 27826  sd=   72  (us)
+
+Done. Results in results/hybrid_aligned.txt

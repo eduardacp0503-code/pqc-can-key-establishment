@@ -1,0 +1,40 @@
+=========================================================
+= Signature sweep — NIST security level 1
+= 2025-06-26T15:33:37+00:00
+=========================================================
+
+--- Falcon-512 ---
+=== Falcon-512 ===
+Public key:  897 B
+Secret key:  1281 B
+Signature:   652-660 B  (variable, max 752 B)
+CAN FD frames:  PK=15  Sig=11
+CAN XL frames:  PK=1  Sig=1
+Verify success: 20/20
+
+Keypair gen     n= 20  min=  29170  p50=  40716  avg=  43026  p95=  68320  max=  68320  sd= 12686  (us)
+Sign            n= 20  min=   1202  p50=   1221  avg=   1221  p95=   1313  max=   1313  sd=    23  (us)
+Verify          n= 20  min=    216  p50=    216  avg=    217  p95=    228  max=    228  sd=     3  (us)
+
+--- ML-DSA-44 ---
+=== ML-DSA-44 ===
+Public key:  1312 B
+Secret key:  2560 B
+Signature:   2420 B  (fixed)
+CAN FD frames:  PK=21  Sig=38
+CAN XL frames:  PK=1  Sig=2
+Verify success: 20/20
+
+Keypair gen     n= 20  min=    267  p50=    277  avg=    278  p95=    306  max=    306  sd=     7  (us)
+Sign            n= 20  min=    384  p50=    687  avg=    972  p95=   2970  max=   2970  sd=   701  (us)
+Verify          n= 20  min=    259  p50=    260  avg=    261  p95=    277  max=    277  sd=     5  (us)
+
+--- ECDSA-P256 ---
+=== ECDSA-P256 (classical) ===
+Signature: 70-72 B (ASN.1 DER, variable)
+CAN FD frames: Sig=2  |  CAN XL frames: Sig=1
+Verify success: 20/20
+
+Keypair gen     n= 20  min=    259  p50=    262  avg=    269  p95=    318  max=    318  sd=    15  (us)
+Sign            n= 20  min=    226  p50=    228  avg=    276  p95=   1164  max=   1164  sd=   209  (us)
+Verify          n= 20  min=    588  p50=    595  avg=    615  p95=    784  max=    784  sd=    52  (us)

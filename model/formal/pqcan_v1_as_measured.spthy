@@ -1,0 +1,76 @@
+theory PQCAN_v1_as_measured
+begin
+
+/*
+  Protocol as implemented in the manuscript (Sec. IV-C):
+   - the signature covers only the ephemeral public key (no identities,
+     algorithm identifiers, epoch or session context);
+   - the measured implementation records the verification result but
+     encapsulates regardless (variant A), or aborts as designed (variant B);
+   - no key confirmation: I considers the key established after sending CT;
+   - the session key is derived from the shared secret only.
+  Same symbolic primitives and adversary as pqcan_v2.spthy.
+*/
+
+builtins: signing, hashing
+functions: pkk/1, kemenc/2, kemdec/2
+equations: kemdec(sk, kemenc(pkk(sk), k)) = k
+
+restriction Eq:   "All x y #i. Eq(x, y) @ #i ==> x = y"
+restriction OneR: "All R #i #j. OneR(R) @ #i & OneR(R) @ #j ==> #i = #j"
+
+rule Register_R:
+  [ Fr(~ltk) ] --[ OneR($R) ]-> [ !Ltk($R, ~ltk), !Pk($R, pk(~ltk)), Out(pk(~ltk)) ]
+
+rule R_Offer:
+  [ Fr(~esk), !Ltk($R, ~ltk) ] --[ Offer($R, pkk(~esk)) ]->
+  [ REph($R, ~esk), Out(<pkk(~esk), sign(pkk(~esk), ~ltk)>) ]
+
+// variant A: verification result recorded, not enforced
+rule I_Encaps_A:
+  [ !Pk($R, pkR), In(<epk, s>), Fr(~k) ]
+  --[ VerifyResult(verify(s, epk, pkR)), IAcceptA($I, $R, epk, h(~k)) ]->
+  [ Out(kemenc(epk, ~k)) ]
+
+// variant B: abort on verification failure (as designed)
+rule I_Encaps_B:
+  [ !Pk($R, pkR), In(<epk, s>), Fr(~k) ]
+  --[ Eq(verify(s, epk, pkR), true), IAcceptB($I, $R, epk, h(~k)) ]->
+  [ Out(kemenc(epk, ~k)) ]
+
+rule R_Decaps:
+  [ REph($R, ~esk), In(ct) ]
+  --[ RAccept($R, pkk(~esk), h(kemdec(~esk, ct))) ]->
+  [ !Used($R, pkk(~esk), ~esk) ]
+
+rule Reveal_Ltk: [ !Ltk($R, ltk) ] --[ RevLtk($R) ]-> [ Out(ltk) ]
+rule Reveal_Eph: [ !Used($R, epk, esk) ] --[ RevEph($R, epk) ]-> [ Out(esk) ]
+
+// A: expected to be FALSIFIED (man-in-the-middle substitutes its own key)
+lemma secrecy_variant_A:
+  "All I R epk ks #i. IAcceptA(I, R, epk, ks) @ #i ==>
+      (not (Ex #k. K(ks) @ #k))
+    | (Ex #j. RevLtk(R) @ #j)
+    | (Ex #j. RevEph(R, epk) @ #j)"
+
+// B: secrecy holds under the same exclusions ...
+lemma secrecy_variant_B:
+  "All I R epk ks #i. IAcceptB(I, R, epk, ks) @ #i ==>
+      (not (Ex #k. K(ks) @ #k))
+    | (Ex #j. RevLtk(R) @ #j)
+    | (Ex #j. RevEph(R, epk) @ #j)"
+
+// ... but I has no evidence that R took part in the session: expected to be
+// FALSIFIED (no key confirmation; a replayed or dropped offer goes unnoticed)
+lemma agreement_variant_B:
+  "All I R epk ks #i. IAcceptB(I, R, epk, ks) @ #i ==>
+      (Ex #j. RAccept(R, epk, ks) @ #j)
+    | (Ex #j. RevLtk(R) @ #j)"
+
+// ... and a captured (PK, signature) pair is accepted more than once:
+// expected to be FALSIFIED (no freshness)
+lemma injectivity_variant_B:
+  "All I R epk k1 k2 #i #j. IAcceptB(I, R, epk, k1) @ #i & IAcceptB(I, R, epk, k2) @ #j
+     ==> #i = #j"
+
+end

@@ -1,0 +1,25 @@
+la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd: 2044 frames (2044 FD, 0 clássicos), N/handshake = 10  ** FD não é múltiplo de 200: handshakes não segmentados com segurança **
+la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384.vcd: 5400 frames (5400 FD, 0 clássicos), N/handshake = 27
+la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65.vcd: 15400 frames (15400 FD, 0 clássicos), N/handshake = 77
+la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384.vcd: 7600 frames (7600 FD, 0 clássicos), N/handshake = 38
+la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd: 10130 frames (5929 FD, 4201 clássicos), N/handshake = 30  ** FD não é múltiplo de 200: handshakes não segmentados com segurança **
+la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384.vcd: 24920 frames (5400 FD, 19520 clássicos), N/handshake = 27
+la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd: 10171 frames (6468 FD, 3703 clássicos), N/handshake = 32  ** FD não é múltiplo de 200: handshakes não segmentados com segurança **
+la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384.vcd: 27120 frames (7600 FD, 19520 clássicos), N/handshake = 38
+
+== ML-KEM-512 + ECDSA-P384 (n = 200 sem / 200 com fundo), médias em µs [p99]
+  span_us      sem  11164.7 [ 11539.4]   com  11905.5 [ 12453.7]   Δmédia   +740.8
+  hs_bus_us    sem   3822.3 [  3829.8]   com   3822.8 [  3829.3]   Δmédia     +0.5
+  bg_in_us     sem      0.0 [     0.0]   com   2310.1 [  2701.3]   Δmédia  +2310.1
+  bg_block_us  sem      0.0 [     0.0]   com     87.2 [   363.6]   Δmédia    +87.2
+  ocioso_us    sem   7342.5 [  7721.9]   com   5772.6 [  6209.4]   Δmédia  -1569.8
+  hs_us (host) sem  11974.4 [ 12692.5]   com  12639.5 [ 13604.9]   Δmédia   +665.1
+  -> Δ total +665 µs = barramento (bg_block) +87 µs (13%) + resto (host/USB) +578 µs
+== ML-KEM-768 + ECDSA-P384 (n = 200 sem / 200 com fundo), médias em µs [p99]
+  span_us      sem  12781.5 [ 13176.0]   com  13601.4 [ 14183.2]   Δmédia   +819.9
+  hs_bus_us    sem   5373.5 [  5383.9]   com   5375.1 [  5384.6]   Δmédia     +1.6
+  bg_in_us     sem      0.0 [     0.0]   com   2555.4 [  3390.4]   Δmédia  +2555.4
+  bg_block_us  sem      0.0 [     0.0]   com     81.7 [   359.5]   Δmédia    +81.7
+  ocioso_us    sem   7408.0 [  7804.5]   com   5671.0 [  6169.3]   Δmédia  -1737.1
+  hs_us (host) sem  13602.3 [ 14391.0]   com  14431.2 [ 15270.0]   Δmédia   +828.8
+  -> Δ total +829 µs = barramento (bg_block) +82 µs (10%) + resto (host/USB) +747 µs

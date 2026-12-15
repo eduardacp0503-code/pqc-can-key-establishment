@@ -1,0 +1,4 @@
+state0: name=WFI latency_us=1 disable=0
+state1: name=cpu-sleep latency_us=1500 disable=0
+idle states >= 1 disabled
+idle states restored

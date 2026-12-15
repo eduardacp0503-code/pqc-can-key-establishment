@@ -1,0 +1,15 @@
+=== ML-KEM-768 | passive attacker (Eve) | trials=5 ===
+
+--- LEGITIMATE PARTIES ---
+ECU1 <-> ECU2  SS match: 5/5 trials
+
+--- PASSIVE ATTACKER (EVE) ---
+Captured bytes per handshake:  PK=1184 B  CT=1088 B  (total 2272 B per trial)
+Total bytes captured over 5 trials:  11360 B (11.1 KB)
+Eve attempted decaps with random sk per trial.
+Eve's derived SS matched legitimate SS:  0/5 trials
+Expected match probability with random sk:  ~2^-256 (negligible)
+
+--- CONCLUSION ---
+PASS:  legitimate parties agree; Eve cannot recover SS from observed traffic.
+Security relies on MLWE hardness, not on bus secrecy.

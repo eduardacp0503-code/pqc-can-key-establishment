@@ -1,0 +1,13 @@
+la2_fd_1_2 fio medido (rajadas, sem a pausa)         :   313.6 us/frame +     100 us  (r=1.0000, n=32)
+la2_fd_1_2 modelo sem stuffing                       :   304.5 us/frame +       0 us  (r=1.0000, n=32)
+la2_fd_1_2 hs_us desta captura                       :   240.8 us/frame +   10057 us  (r=0.8159, n=32)
+la2_fd_1_2 E1 (físico - vcan), p50 [ajuste antigo]   :   306.4 us/frame +     978 us  (r=0.9996, n=32)
+la2_fd_1_2 virada p50 (mediana das combos) = 496 us; resto p50 = 955 us; fio/modelo sem stuffing: +3.2% a +9.5%
+la2_fd_1_5 fio medido (rajadas, sem a pausa)         :   143.6 us/frame +      43 us  (r=1.0000, n=32)
+la2_fd_1_5 modelo sem stuffing                       :   139.8 us/frame +       0 us  (r=1.0000, n=32)
+la2_fd_1_5 hs_us desta captura                       :    67.6 us/frame +    9409 us  (r=0.4232, n=32)
+la2_fd_1_5 E1 (físico - vcan), p50 [ajuste antigo]   :   131.3 us/frame +     653 us  (r=0.9995, n=32)
+la2_fd_1_5 virada p50 (mediana das combos) = 347 us; resto p50 = 563 us; fio/modelo sem stuffing: +2.9% a +8.1%
+
+Avisos:
+nenhum

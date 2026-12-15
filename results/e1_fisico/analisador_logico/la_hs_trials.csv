@@ -1,0 +1,11 @@
+tag,kem,sig,transport,cold,warmup,cpu_ecu1,cpu_ecu2,trial,hs_us,keygen_us,sign_us,verify_us,encaps_us,decaps_us,ss_ok,sig_ok,iface,status
+la_fd_1_2,ML-KEM-768,Falcon-512,FD,0,all,0,1,0,17084,146,1230,411,253,287,1,1,can0/can1,ok
+la_fd_1_2,ML-KEM-768,Falcon-512,FD,0,all,0,1,1,18366,231,2061,388,248,268,1,1,can0/can1,ok
+la_fd_1_2,ML-KEM-768,Falcon-512,FD,0,all,0,1,2,17719,248,2008,384,243,255,1,1,can0/can1,ok
+la_fd_1_2,ML-KEM-768,Falcon-512,FD,0,all,0,1,3,16918,210,2043,381,231,283,1,1,can0/can1,ok
+la_fd_1_2,ML-KEM-768,Falcon-512,FD,0,all,0,1,4,17782,204,2032,381,234,252,1,1,can0/can1,ok
+la_fd_1_5,ML-KEM-768,Falcon-512,FD,0,all,0,1,0,8786,143,1222,243,160,181,1,1,can0/can1,ok
+la_fd_1_5,ML-KEM-768,Falcon-512,FD,0,all,0,1,1,8835,133,1248,391,259,256,1,1,can0/can1,ok
+la_fd_1_5,ML-KEM-768,Falcon-512,FD,0,all,0,1,2,9225,211,1601,244,148,297,1,1,can0/can1,ok
+la_fd_1_5,ML-KEM-768,Falcon-512,FD,0,all,0,1,3,8487,213,2141,388,274,257,1,1,can0/can1,ok
+la_fd_1_5,ML-KEM-768,Falcon-512,FD,0,all,0,1,4,8746,208,2045,386,234,254,1,1,can0/can1,ok

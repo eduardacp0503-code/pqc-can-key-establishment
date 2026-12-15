@@ -1,0 +1,38 @@
+=========================================================
+= KEM sweep — NIST security level 5
+= 2025-06-26T15:33:35+00:00
+=========================================================
+
+--- ML-KEM-1024 (PQC) ---
+
+=== ML-KEM-1024 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 1568 B (25 frames)  |  CT 1568 B (25 frames)  |  payload/frame=64 B
+
+=== ML-KEM-1024 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 1568 B (25 frames)  |  CT 1568 B (25 frames)  |  payload/frame=64 B
+SS match: 20/20 trials
+
+Handshake total    n= 20  min= 1050  p50= 1201  avg= 1284  p95= 1666  max= 1666  sd= 222  (us)
+Handshake CPU      n= 20  min=  406  p50=  437  avg=  536  p95=  735  max=  735  sd= 139  (us)
+Contention (w-c)   n= 20  min=  638  p50=  701  avg=  748  p95=  931  max=  931  sd=  93  (us)
+Encaps (ECU1)      n= 20  min=  191  p50=  195  avg=  198  p95=  218  max=  218  sd=   8  (us)
+Decaps (ECU2)      n= 20  min=  213  p50=  215  avg=  219  p95=  240  max=  240  sd=   7  (us)
+
+--- ECDH-P521 (classical) ---
+
+=== ECDH-P521 over CAN FD on vcan0  |  trials=20 ===
+PK 67 B (2 frames)  |  CT 67 B (2 frames)
+
+=== ECDH-P521 over CAN FD on vcan0  |  trials=20 ===
+PK 67 B (2 frames)  |  CT 67 B (2 frames)
+
+SS match: 20/20 trials
+
+Keypair gen        n= 20  min=  17197  p50=  17223  avg=  17264  p95=  18055  max=  18055  sd=   186  (us)
+ECU2 crypto        n= 20  min=  27376  p50=  27437  avg=  27438  p95=  27696  max=  27696  sd=    67  (us)
+ECU1 crypto        n= 20  min=  44575  p50=  44673  avg=  44680  p95=  44972  max=  44972  sd=    81  (us)
+Handshake total    n= 20  min=  72120  p50=  72222  avg=  72255  p95=  72851  max=  72851  sd=   155  (us)
+Handshake CPU      n= 20  min=  27359  p50=  27408  avg=  27416  p95=  27709  max=  27709  sd=    74  (us)
+Contention (w-c)   n= 20  min=  44750  p50=  44831  avg=  44839  p95=  45142  max=  45142  sd=    84  (us)
+
+--- RSA-15360 SKIPPED (--skip-rsa15360) ---

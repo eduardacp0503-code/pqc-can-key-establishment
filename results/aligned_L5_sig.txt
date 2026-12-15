@@ -1,0 +1,27 @@
+=========================================================
+= Signature sweep — NIST security level 5
+= 2025-06-26T15:33:41+00:00
+=========================================================
+
+--- ML-DSA-87 ---
+=== ML-DSA-87 ===
+Public key:  2592 B
+Secret key:  4896 B
+Signature:   4627 B  (fixed)
+CAN FD frames:  PK=41  Sig=73
+CAN XL frames:  PK=2  Sig=3
+Verify success: 20/20
+
+Keypair gen     n= 20  min=    770  p50=    779  avg=    785  p95=    840  max=    840  sd=    16  (us)
+Sign            n= 20  min=    937  p50=   1405  avg=   1710  p95=   3007  max=   3007  sd=   703  (us)
+Verify          n= 20  min=    735  p50=    736  avg=    742  p95=    771  max=    771  sd=    10  (us)
+
+--- ECDSA-P521 ---
+=== ECDSA-P521 (classical) ===
+Signature: 138-139 B (ASN.1 DER, variable)
+CAN FD frames: Sig=3  |  CAN XL frames: Sig=1
+Verify success: 20/20
+
+Keypair gen     n= 20  min=  17210  p50=  17239  avg=  17245  p95=  17317  max=  17317  sd=    32  (us)
+Sign            n= 20  min=  17939  p50=  17981  avg=  18025  p95=  18891  max=  18891  sd=   205  (us)
+Verify          n= 20  min=  13592  p50=  13701  avg=  13712  p95=  13893  max=  13893  sd=    68  (us)

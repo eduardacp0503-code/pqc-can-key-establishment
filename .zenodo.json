@@ -1,0 +1,26 @@
+{
+ "title": "Artifact: post-quantum key establishment over CAN FD and CAN XL (physical bus, microcontrollers, wire-time model)",
+ "upload_type": "software",
+ "license": "MIT",
+ "creators": [
+  {
+   "name": "Pissolatto, Eduarda Cristina",
+   "affiliation": "PUCRS"
+  },
+  {
+   "name": "Branco, Paula",
+   "affiliation": "University of Ottawa"
+  },
+  {
+   "name": "Hessel, Fabiano",
+   "affiliation": "PUCRS"
+  }
+ ],
+ "keywords": [
+  "post-quantum cryptography",
+  "CAN FD",
+  "CAN XL",
+  "ML-KEM",
+  "wire-time model"
+ ]
+}

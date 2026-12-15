@@ -1,0 +1,17 @@
+
+=== Matrix v2: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=XL on vcan0 | cold=1 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=500 | tag=noidle_ondemand_xl ===
+KEM PK 1568 B (1 frames) | KEM CT 1568 B (1 frames) | SIG wire 1464 B (1 frames) | payload/frame=2048 B
+Total handshake frames: 3  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+Handshake total    n= 500  min=  3538  p50=  3584  avg=  3584  p95=  3609  p99=  3633  max=  3778  sd=   18  (us)
+Keygen (ECU2)      n= 500  min=   174  p50=   175  avg=   177  p95=   189  p99=   198  max=   203  sd=    4  (us)
+Sign (ECU2)        n= 500  min=  2453  p50=  2501  avg=  2500  p95=  2524  p99=  2532  max=  2535  sd=   14  (us)
+Verify (ECU1)      n= 500  min=   432  p50=   433  avg=   434  p95=   448  p99=   452  max=   458  sd=    4  (us)
+Encaps (ECU1)      n= 500  min=   188  p50=   189  avg=   191  p95=   206  p99=   212  max=   259  sd=    5  (us)
+Decaps (ECU2)      n= 500  min=   212  p50=   213  avg=   215  p95=   229  p99=   234  max=   237  sd=    4  (us)
+Dumped 500 trials to results/campaign2e/trials.csv
+idle states restored

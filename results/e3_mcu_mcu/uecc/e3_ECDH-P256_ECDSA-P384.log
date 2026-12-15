@@ -1,0 +1,119 @@
+
+=== E3 (ECU1 = G431, ECU2 = G0B1): KEM=ECDH-P256 + SIG=ECDSA-P384 | transport=FD on can0 | warm (keygen+sign fora da janela) | trials=100 | tamper=0 | tag=e3_fd_1_5_uecc ===
+ECU2 ACK: image set 2 (0=mldsa 1=falcon 2=ecc), timer 64000000 Hz, RX filter ok, stack 140936 B
+Waiting for 100 trials (inactivity timeout 120 s)...
+ECU2 long-term ECDSA-P384 keygen: 167.125 ms
+ECU1 READY (cpu 160000000 Hz)
+  trial 1/100  status=0  hs=198.6 ms
+  trial 2/100  status=0  hs=199.1 ms
+  trial 3/100  status=0  hs=198.0 ms
+  trial 4/100  status=0  hs=197.1 ms
+  trial 5/100  status=0  hs=199.0 ms
+  trial 6/100  status=0  hs=200.4 ms
+  trial 7/100  status=0  hs=197.7 ms
+  trial 8/100  status=0  hs=199.3 ms
+  trial 9/100  status=0  hs=198.9 ms
+  trial 10/100  status=0  hs=200.1 ms
+  trial 11/100  status=0  hs=197.8 ms
+  trial 12/100  status=0  hs=198.6 ms
+  trial 13/100  status=0  hs=198.0 ms
+  trial 14/100  status=0  hs=200.2 ms
+  trial 15/100  status=0  hs=198.9 ms
+  trial 16/100  status=0  hs=199.5 ms
+  trial 17/100  status=0  hs=199.1 ms
+  trial 18/100  status=0  hs=200.2 ms
+  trial 19/100  status=0  hs=198.6 ms
+  trial 20/100  status=0  hs=198.0 ms
+  trial 21/100  status=0  hs=199.4 ms
+  trial 22/100  status=0  hs=200.5 ms
+  trial 23/100  status=0  hs=198.4 ms
+  trial 24/100  status=0  hs=199.0 ms
+  trial 25/100  status=0  hs=197.8 ms
+  trial 26/100  status=0  hs=197.5 ms
+  trial 27/100  status=0  hs=200.0 ms
+  trial 28/100  status=0  hs=198.3 ms
+  trial 29/100  status=0  hs=198.5 ms
+  trial 30/100  status=0  hs=199.6 ms
+  trial 31/100  status=0  hs=196.6 ms
+  trial 32/100  status=0  hs=198.9 ms
+  trial 33/100  status=0  hs=196.3 ms
+  trial 34/100  status=0  hs=199.0 ms
+  trial 35/100  status=0  hs=196.2 ms
+  trial 36/100  status=0  hs=199.7 ms
+  trial 37/100  status=0  hs=199.5 ms
+  trial 38/100  status=0  hs=199.6 ms
+  trial 39/100  status=0  hs=199.2 ms
+  trial 40/100  status=0  hs=197.2 ms
+  trial 41/100  status=0  hs=197.5 ms
+  trial 42/100  status=0  hs=197.9 ms
+  trial 43/100  status=0  hs=197.7 ms
+  trial 44/100  status=0  hs=197.9 ms
+  trial 45/100  status=0  hs=199.4 ms
+  trial 46/100  status=0  hs=197.5 ms
+  trial 47/100  status=0  hs=199.3 ms
+  trial 48/100  status=0  hs=197.5 ms
+  trial 49/100  status=0  hs=200.0 ms
+  trial 50/100  status=0  hs=198.4 ms
+  trial 51/100  status=0  hs=199.3 ms
+  trial 52/100  status=0  hs=197.3 ms
+  trial 53/100  status=0  hs=199.0 ms
+  trial 54/100  status=0  hs=199.0 ms
+  trial 55/100  status=0  hs=199.3 ms
+  trial 56/100  status=0  hs=198.8 ms
+  trial 57/100  status=0  hs=198.2 ms
+  trial 58/100  status=0  hs=197.7 ms
+  trial 59/100  status=0  hs=201.6 ms
+  trial 60/100  status=0  hs=197.9 ms
+  trial 61/100  status=0  hs=197.8 ms
+  trial 62/100  status=0  hs=198.5 ms
+  trial 63/100  status=0  hs=200.1 ms
+  trial 64/100  status=0  hs=198.7 ms
+  trial 65/100  status=0  hs=198.6 ms
+  trial 66/100  status=0  hs=199.1 ms
+  trial 67/100  status=0  hs=196.3 ms
+  trial 68/100  status=0  hs=198.8 ms
+  trial 69/100  status=0  hs=198.4 ms
+  trial 70/100  status=0  hs=199.9 ms
+  trial 71/100  status=0  hs=199.2 ms
+  trial 72/100  status=0  hs=199.3 ms
+  trial 73/100  status=0  hs=200.0 ms
+  trial 74/100  status=0  hs=197.5 ms
+  trial 75/100  status=0  hs=199.8 ms
+  trial 76/100  status=0  hs=200.3 ms
+  trial 77/100  status=0  hs=198.8 ms
+  trial 78/100  status=0  hs=195.8 ms
+  trial 79/100  status=0  hs=200.3 ms
+  trial 80/100  status=0  hs=199.8 ms
+  trial 81/100  status=0  hs=197.7 ms
+  trial 82/100  status=0  hs=200.8 ms
+  trial 83/100  status=0  hs=199.6 ms
+  trial 84/100  status=0  hs=198.7 ms
+  trial 85/100  status=0  hs=199.3 ms
+  trial 86/100  status=0  hs=200.8 ms
+  trial 87/100  status=0  hs=198.0 ms
+  trial 88/100  status=0  hs=197.8 ms
+  trial 89/100  status=0  hs=198.9 ms
+  trial 90/100  status=0  hs=198.7 ms
+  trial 91/100  status=0  hs=198.8 ms
+  trial 92/100  status=0  hs=199.7 ms
+  trial 93/100  status=0  hs=197.5 ms
+  trial 94/100  status=0  hs=199.3 ms
+  trial 95/100  status=0  hs=201.1 ms
+  trial 96/100  status=0  hs=199.8 ms
+  trial 97/100  status=0  hs=199.7 ms
+  trial 98/100  status=0  hs=200.5 ms
+  trial 99/100  status=0  hs=198.6 ms
+  trial 100/100  status=0  hs=198.4 ms
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+SS match: 100/100 trials  |  Signature verify: 100/100 trials
+MCU ECU1: clock 160000000 Hz | MCU ECU2: timer 64000000 Hz, RNG fallback (SHAKE256 DRBG, no TRNG) in 100 trials | ECU2 stack high-water 21344 B
+Long-term ECDSA-P384 keygen (ECU2, once): 167.125 ms
+
+-- successful trials (status=ok) --
+Handshake total    n= 100  min=195826  p50=198903  avg=198801  p95=200475  p99=201081  max=201586  sd= 1120  (us)
+Keygen (ECU2)      n= 100  min= 39739  p50= 39914  avg= 39906  p95= 40000  p99= 40035  max= 40062  sd=   59  (us)
+Sign (ECU2)        n= 100  min=174971  p50=175208  avg=175218  p95=175431  p99=175492  max=175561  sd=  121  (us)
+Verify (ECU1)      n= 100  min= 71596  p50= 74681  avg= 74603  p95= 76265  p99= 76859  max= 77252  sd= 1124  (us)
+Encaps (ECU1)      n= 100  min= 16973  p50= 16990  avg= 16989  p95= 17002  p99= 17009  max= 17009  sd=    7  (us)
+Decaps (ECU2)      n= 100  min=106053  p50=106255  avg=106247  p95=106370  p99=106400  max=106423  sd=   70  (us)
+Dumped 100 trials to results/e3_mcu_mcu/uecc/e3_ECDH-P256_ECDSA-P384.csv

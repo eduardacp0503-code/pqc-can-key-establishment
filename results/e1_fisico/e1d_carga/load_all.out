@@ -1,0 +1,4 @@
+nohup: ignoring input
+read: Network is down
+./run_e1d_load.sh: line 20: kill: (2136) - No such process
+ALL_LOAD_DONE 2025-06-26T16:05:23+00:00

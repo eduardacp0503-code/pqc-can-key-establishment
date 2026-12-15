@@ -1,0 +1,83 @@
+=== aes-only over CAN FD  |  N frames = 100 ===
+Handshake time:         0 us
+Data phase total:    3770 us  (100 frames)
+Per-frame data:     37.70 us
+Session total:       3770 us
+Tag failures:           0 / 100
+
+=== aes-only over CAN FD  |  N frames = 1000 ===
+Handshake time:         0 us
+Data phase total:   33148 us  (1000 frames)
+Per-frame data:     33.15 us
+Session total:      33148 us
+Tag failures:           0 / 1000
+
+=== aes-only over CAN FD  |  N frames = 10000 ===
+Handshake time:         0 us
+Data phase total:  314992 us  (10000 frames)
+Per-frame data:     31.50 us
+Session total:     314992 us
+Tag failures:           0 / 10000
+
+=== mlkem-aes over CAN FD  |  N frames = 100 ===
+Handshake time:      1057 us
+Data phase total:    3383 us  (100 frames)
+Per-frame data:     33.83 us
+Session total:       4440 us
+Tag failures:           0 / 100
+
+=== mlkem-aes over CAN FD  |  N frames = 1000 ===
+Handshake time:       880 us
+Data phase total:   32069 us  (1000 frames)
+Per-frame data:     32.07 us
+Session total:      32949 us
+Tag failures:           0 / 1000
+
+=== mlkem-aes over CAN FD  |  N frames = 10000 ===
+Handshake time:       909 us
+Data phase total:  316973 us  (10000 frames)
+Per-frame data:     31.70 us
+Session total:     317882 us
+Tag failures:           0 / 10000
+
+=== aes-only over CAN XL  |  N frames = 100 ===
+Handshake time:         0 us
+Data phase total:    3634 us  (100 frames)
+Per-frame data:     36.34 us
+Session total:       3634 us
+Tag failures:           0 / 100
+
+=== aes-only over CAN XL  |  N frames = 1000 ===
+Handshake time:         0 us
+Data phase total:   31115 us  (1000 frames)
+Per-frame data:     31.11 us
+Session total:      31115 us
+Tag failures:           0 / 1000
+
+=== aes-only over CAN XL  |  N frames = 10000 ===
+Handshake time:         0 us
+Data phase total:  300148 us  (10000 frames)
+Per-frame data:     30.01 us
+Session total:     300148 us
+Tag failures:           0 / 10000
+
+=== mlkem-aes over CAN XL  |  N frames = 100 ===
+Handshake time:       411 us
+Data phase total:    3413 us  (100 frames)
+Per-frame data:     34.13 us
+Session total:       3824 us
+Tag failures:           0 / 100
+
+=== mlkem-aes over CAN XL  |  N frames = 1000 ===
+Handshake time:       406 us
+Data phase total:   31462 us  (1000 frames)
+Per-frame data:     31.46 us
+Session total:      31868 us
+Tag failures:           0 / 1000
+
+=== mlkem-aes over CAN XL  |  N frames = 10000 ===
+Handshake time:       509 us
+Data phase total:  300050 us  (10000 frames)
+Per-frame data:     30.00 us
+Session total:     300559 us
+Tag failures:           0 / 10000

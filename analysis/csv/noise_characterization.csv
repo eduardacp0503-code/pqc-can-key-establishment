@@ -1,0 +1,9 @@
+metric,synthetic_uniform,SynCAN_full
+avg_fps,100 or 1000 or 5000 or 20000 or 50000 or 100000,477.7
+peak_fps_estimate,= avg_fps (uniform),477.7
+distinct_ids,256,10
+id_distribution,uniform,structured per-ID periodic
+periodicity,fixed inter-frame interval = 1/fps,ID-specific (real ECU-like)
+duration_s,set by test,62104
+total_events,= fps * duration,29669726
+bus_utilization_est_pct_@1Mbps,0.01 per kfps,3.82

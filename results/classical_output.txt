@@ -1,0 +1,19 @@
+=== ECDH-P256 over CAN FD on vcan0  |  trials=20 ===
+PK 33 B (1 frames)  |  CT 33 B (1 frames)
+
+SS match: 20/20 trials
+
+Keypair gen        n= 20  min=    265  p50=    432  avg=    401  p95=    469  max=    469  sd=    68  (us)
+ECU2 crypto        n= 20  min=   1230  p50=   1987  avg=   1898  p95=   2046  max=   2046  sd=   255  (us)
+ECU1 crypto        n= 20  min=   1525  p50=   2508  avg=   2331  p95=   2561  max=   2561  sd=   376  (us)
+Handshake total    n= 20  min=   2811  p50=   5646  avg=   5098  p95=   5713  max=   5713  sd=   924  (us)
+
+=== RSA-2048 over CAN FD on vcan0  |  trials=20 ===
+PK 294 B (5 frames)  |  CT 256 B (4 frames)
+
+SS match: 20/20 trials
+
+Keypair gen        n= 20  min= 901328  p50=1902317  avg=2055502  p95=3744892  max=3744892  sd=821430  (us)
+ECU2 crypto        n= 20  min=  11533  p50=  11688  avg=  12195  p95=  17271  max=  17271  sd=  1623  (us)
+ECU1 crypto        n= 20  min=   3295  p50=   3401  avg=   3439  p95=   4007  max=   4007  sd=   141  (us)
+Handshake total    n= 20  min=  15635  p50=  16239  avg=  16732  p95=  22440  max=  22440  sd=  1758  (us)

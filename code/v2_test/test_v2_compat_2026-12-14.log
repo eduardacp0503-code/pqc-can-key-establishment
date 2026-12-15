@@ -1,0 +1,47 @@
+﻿# python -I -X utf8 test_v2_compat.py --bin <v2_vectors gcc 7.5 WSL> --runner "wsl -d WSL --"  (2026-12-14T16:18:53)
+oqs (liboqs-python) instalado: NÃO -> KEM/assinatura: dublês determinísticos com os tamanhos reais
+1) primitivas (SHA-256 / HMAC / HKDF) e v2_selftest
+   32 comparações
+2) handshakes completos (frames no fio, ann_body, ks)
+  ML-KEM-512+ML-DSA-44 e=1           ANN  53 fr  REQ 14 fr  RSP 1 fr  ok
+  ML-KEM-512+ML-DSA-44 e=300         ANN  53 fr  REQ 14 fr  RSP 1 fr  ok
+  ML-KEM-512+ML-DSA-65 e=1           ANN  67 fr  REQ 14 fr  RSP 1 fr  ok
+  ML-KEM-512+ML-DSA-65 e=300         ANN  67 fr  REQ 14 fr  RSP 1 fr  ok
+  ML-KEM-512+ML-DSA-87 e=1           ANN  88 fr  REQ 14 fr  RSP 1 fr  ok
+  ML-KEM-512+ML-DSA-87 e=300         ANN  88 fr  REQ 14 fr  RSP 1 fr  ok
+  ML-KEM-512+Falcon-512 e=1          ANN  26 fr  REQ 14 fr  RSP 1 fr  ok
+  ML-KEM-512+Falcon-512 e=300        ANN  26 fr  REQ 14 fr  RSP 1 fr  ok
+  ML-KEM-512+Falcon-1024 e=1         ANN  37 fr  REQ 14 fr  RSP 1 fr  ok
+  ML-KEM-512+Falcon-1024 e=300       ANN  37 fr  REQ 14 fr  RSP 1 fr  ok
+  ML-KEM-768+ML-DSA-44 e=1           ANN  59 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+ML-DSA-44 e=300         ANN  59 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+ML-DSA-65 e=1           ANN  73 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+ML-DSA-65 e=300         ANN  73 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+ML-DSA-87 e=1           ANN  94 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+ML-DSA-87 e=300         ANN  94 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+Falcon-512 e=1          ANN  32 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+Falcon-512 e=300        ANN  32 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+Falcon-1024 e=1         ANN  43 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+Falcon-1024 e=300       ANN  43 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-1024+ML-DSA-44 e=1          ANN  65 fr  REQ 26 fr  RSP 1 fr  ok
+  ML-KEM-1024+ML-DSA-44 e=300        ANN  65 fr  REQ 26 fr  RSP 1 fr  ok
+  ML-KEM-1024+ML-DSA-65 e=1          ANN  79 fr  REQ 26 fr  RSP 1 fr  ok
+  ML-KEM-1024+ML-DSA-65 e=300        ANN  79 fr  REQ 26 fr  RSP 1 fr  ok
+  ML-KEM-1024+ML-DSA-87 e=1          ANN 101 fr  REQ 26 fr  RSP 1 fr  ok
+  ML-KEM-1024+ML-DSA-87 e=300        ANN 101 fr  REQ 26 fr  RSP 1 fr  ok
+  ML-KEM-1024+Falcon-512 e=1         ANN  38 fr  REQ 26 fr  RSP 1 fr  ok
+  ML-KEM-1024+Falcon-512 e=300       ANN  38 fr  REQ 26 fr  RSP 1 fr  ok
+  ML-KEM-1024+Falcon-1024 e=1        ANN  49 fr  REQ 26 fr  RSP 1 fr  ok
+  ML-KEM-1024+Falcon-1024 e=300      ANN  49 fr  REQ 26 fr  RSP 1 fr  ok
+  ML-KEM-768+ECDSA-P256 e=1          ANN  21 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+ECDSA-P256 e=300        ANN  21 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+ECDSA-P384 e=1          ANN  21 fr  REQ 19 fr  RSP 1 fr  ok
+  ML-KEM-768+ECDSA-P384 e=300        ANN  21 fr  REQ 19 fr  RSP 1 fr  ok
+  ECDH-P256+ECDSA-P256 e=1           ANN   3 fr  REQ  2 fr  RSP 1 fr  ok
+  ECDH-P256+ECDSA-P256 e=300         ANN   3 fr  REQ  2 fr  RSP 1 fr  ok
+  ECDH-P256+ECDSA-P384 e=1           ANN   3 fr  REQ  2 fr  RSP 1 fr  ok
+  ECDH-P256+ECDSA-P384 e=300         ANN   3 fr  REQ  2 fr  RSP 1 fr  ok
+3) remontagem com perturbações (v2_recv x v2_rx_push)
+   300 sequências
+
+OK: 32 primitivas, 38 handshakes, 300 remontagens; nenhum byte diferente do pqcan.py

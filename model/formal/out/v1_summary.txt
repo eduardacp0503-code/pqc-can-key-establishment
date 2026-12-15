@@ -1,0 +1,12 @@
+summary of summaries:
+
+analyzed: pqcan_v1_as_measured.spthy
+
+  processing time: 0.61s
+  
+  secrecy_variant_A (all-traces): falsified - found trace (7 steps)
+  secrecy_variant_B (all-traces): verified (9 steps)
+  agreement_variant_B (all-traces): falsified - found trace (5 steps)
+  injectivity_variant_B (all-traces): falsified - found trace (7 steps)
+
+==============================================================================

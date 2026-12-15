@@ -1,0 +1,1369 @@
+date: 2025-06-26T15:20:25+00:00 tag=e1d_bg250_fd_1_5 trials=10000 dbitrate=5000000
+9: can0: <NOARP,UP,LOWER_UP,ECHO> mtu 72 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000
+    link/can  promiscuity 0  allmulti 0 minmtu 0 maxmtu 0 
+    can <FD> state ERROR-ACTIVE restart-ms 100 
+	  bitrate 1000000 sample-point 0.750
+	  tq 6 prop-seg 59 phase-seg1 60 phase-seg2 40 sjw 20 brp 1
+	  gs_usb: tseg1 1..256 tseg2 1..128 sjw 1..128 brp 1..512 brp_inc 1
+	  dbitrate 5000000 dsample-point 0.750
+	  dtq 6 dprop-seg 11 dphase-seg1 12 dphase-seg2 8 dsjw 4 dbrp 1
+	  gs_usb: dtseg1 1..32 dtseg2 1..16 dsjw 1..16 dbrp 1..32 dbrp_inc 1
+	  clock 160000000 
+	  re-started bus-errors arbit-lost error-warn error-pass bus-off
+	  0          0          0          0          0          0         numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 parentbus usb parentdev 1-1.1:1.0 
+    RX:  bytes  packets errors dropped  missed   mcast           
+     617641729 13771299      0       0       0       0 
+    TX:  bytes  packets errors dropped carrier collsns           
+     130560010  2040005      0       0       0       0 
+### e1d_bg250_fd_1_5_b01 ML-KEM-512 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b01 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 27  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+FAILED: e1d_bg250_fd_1_5_b01 ML-KEM-512 ECDSA-P384
+### e1d_bg250_fd_1_5_b02 ML-KEM-512 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b02 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 27  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=979 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=21 (of 1000)
+SS match: 979/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=21 | encaps=0 verify=0 comm_ecu1=3
+
+-- successful trials (status=ok) --
+Handshake total    n= 979  min= 12804  p50= 13662  avg= 13694  p95= 14530  p99= 14886  max= 15111  sd=  465  (us)
+Keygen (ECU2)      n= 979  min=    80  p50=    84  avg=    84  p95=    92  p99=    97  max=   121  sd=    3  (us)
+Sign (ECU2)        n= 979  min=  8066  p50=  8111  avg=  8113  p95=  8146  p99=  8164  max=  8342  sd=   18  (us)
+Verify (ECU1)      n= 979  min=  7813  p50=  8255  avg=  8273  p95=  8573  p99=  8703  max=  8798  sd=  165  (us)
+Encaps (ECU1)      n= 979  min=   104  p50=   118  avg=   138  p95=   201  p99=   220  max=   247  sd=   32  (us)
+Decaps (ECU2)      n= 979  min=   102  p50=   111  avg=   111  p95=   117  p99=   126  max=   132  sd=    3  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b03 ML-KEM-512 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b03 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 27  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12827  p50= 13740  avg= 13744  p95= 14514  p99= 14759  max= 15097  sd=  455  (us)
+Keygen (ECU2)      n=1000  min=    79  p50=    83  avg=    83  p95=    88  p99=    98  max=   131  sd=    3  (us)
+Sign (ECU2)        n=1000  min=  8075  p50=  8114  avg=  8115  p95=  8148  p99=  8173  max=  8481  sd=   21  (us)
+Verify (ECU1)      n=1000  min=  7891  p50=  8285  avg=  8302  p95=  8620  p99=  8708  max=  8781  sd=  168  (us)
+Encaps (ECU1)      n=1000  min=   103  p50=   120  avg=   140  p95=   202  p99=   219  max=   265  sd=   32  (us)
+Decaps (ECU2)      n=1000  min=   102  p50=   111  avg=   111  p95=   118  p99=   127  max=   150  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b04 ML-KEM-512 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b04 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 27  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12802  p50= 13648  avg= 13692  p95= 14474  p99= 14848  max= 15123  sd=  454  (us)
+Keygen (ECU2)      n=1000  min=    80  p50=    83  avg=    83  p95=    90  p99=    98  max=   126  sd=    3  (us)
+Sign (ECU2)        n=1000  min=  8077  p50=  8117  avg=  8119  p95=  8150  p99=  8169  max=  8187  sd=   17  (us)
+Verify (ECU1)      n=1000  min=  7892  p50=  8274  avg=  8288  p95=  8581  p99=  8710  max=  8904  sd=  168  (us)
+Encaps (ECU1)      n=1000  min=   104  p50=   118  avg=   138  p95=   197  p99=   219  max=   238  sd=   31  (us)
+Decaps (ECU2)      n=1000  min=   102  p50=   113  avg=   113  p95=   119  p99=   128  max=   137  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b05 ML-KEM-512 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b05 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 27  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12840  p50= 13616  avg= 13659  p95= 14434  p99= 14771  max= 14966  sd=  439  (us)
+Keygen (ECU2)      n=1000  min=    81  p50=    86  avg=    86  p95=    91  p99=    99  max=   141  sd=    3  (us)
+Sign (ECU2)        n=1000  min=  8072  p50=  8111  avg=  8112  p95=  8143  p99=  8155  max=  8213  sd=   16  (us)
+Verify (ECU1)      n=1000  min=  7825  p50=  8268  avg=  8279  p95=  8572  p99=  8707  max=  8886  sd=  165  (us)
+Encaps (ECU1)      n=1000  min=   108  p50=   122  avg=   143  p95=   204  p99=   218  max=   250  sd=   31  (us)
+Decaps (ECU2)      n=1000  min=   104  p50=   112  avg=   112  p95=   118  p99=   126  max=   145  sd=    3  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b06 ML-KEM-512 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b06 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 27  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12820  p50= 13705  avg= 13744  p95= 14497  p99= 14825  max= 15495  sd=  449  (us)
+Keygen (ECU2)      n=1000  min=    80  p50=    83  avg=    84  p95=    90  p99=    98  max=   131  sd=    3  (us)
+Sign (ECU2)        n=1000  min=  8075  p50=  8115  avg=  8116  p95=  8148  p99=  8166  max=  8280  sd=   17  (us)
+Verify (ECU1)      n=1000  min=  7830  p50=  8288  avg=  8307  p95=  8600  p99=  8705  max=  8845  sd=  165  (us)
+Encaps (ECU1)      n=1000  min=   105  p50=   121  avg=   143  p95=   207  p99=   223  max=   262  sd=   32  (us)
+Decaps (ECU2)      n=1000  min=   102  p50=   110  avg=   110  p95=   117  p99=   127  max=   142  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b07 ML-KEM-512 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b07 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 27  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12785  p50= 13703  avg= 13731  p95= 14512  p99= 14758  max= 15225  sd=  465  (us)
+Keygen (ECU2)      n=1000  min=    82  p50=    86  avg=    86  p95=    91  p99=   102  max=   125  sd=    3  (us)
+Sign (ECU2)        n=1000  min=  8069  p50=  8112  avg=  8113  p95=  8143  p99=  8162  max=  8244  sd=   17  (us)
+Verify (ECU1)      n=1000  min=  7798  p50=  8282  avg=  8295  p95=  8578  p99=  8705  max=  8814  sd=  161  (us)
+Encaps (ECU1)      n=1000  min=   106  p50=   125  avg=   141  p95=   201  p99=   217  max=   254  sd=   32  (us)
+Decaps (ECU2)      n=1000  min=   103  p50=   110  avg=   110  p95=   116  p99=   125  max=   139  sd=    3  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b08 ML-KEM-512 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b08 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 27  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12793  p50= 13629  avg= 13706  p95= 14563  p99= 14913  max= 15105  sd=  483  (us)
+Keygen (ECU2)      n=1000  min=    80  p50=    83  avg=    84  p95=    92  p99=   100  max=   131  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  8060  p50=  8104  avg=  8106  p95=  8138  p99=  8160  max=  8487  sd=   23  (us)
+Verify (ECU1)      n=1000  min=  7776  p50=  8284  avg=  8298  p95=  8609  p99=  8741  max=  8894  sd=  172  (us)
+Encaps (ECU1)      n=1000  min=   105  p50=   122  avg=   141  p95=   201  p99=   218  max=   252  sd=   31  (us)
+Decaps (ECU2)      n=1000  min=   103  p50=   115  avg=   115  p95=   122  p99=   132  max=   167  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b09 ML-KEM-512 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b09 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 27  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12775  p50= 13754  avg= 13749  p95= 14492  p99= 14753  max= 15089  sd=  447  (us)
+Keygen (ECU2)      n=1000  min=    79  p50=    82  avg=    82  p95=    87  p99=    98  max=   123  sd=    3  (us)
+Sign (ECU2)        n=1000  min=  8074  p50=  8111  avg=  8112  p95=  8141  p99=  8158  max=  8203  sd=   16  (us)
+Verify (ECU1)      n=1000  min=  7817  p50=  8278  avg=  8289  p95=  8563  p99=  8715  max=  8838  sd=  160  (us)
+Encaps (ECU1)      n=1000  min=   105  p50=   121  avg=   139  p95=   201  p99=   217  max=   245  sd=   31  (us)
+Decaps (ECU2)      n=1000  min=   102  p50=   109  avg=   109  p95=   116  p99=   124  max=   139  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b10 ML-KEM-512 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b10 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 27  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12822  p50= 13793  avg= 13786  p95= 14525  p99= 14826  max= 15250  sd=  445  (us)
+Keygen (ECU2)      n=1000  min=    80  p50=    85  avg=    85  p95=    92  p99=    99  max=   121  sd=    3  (us)
+Sign (ECU2)        n=1000  min=  8074  p50=  8112  avg=  8112  p95=  8144  p99=  8159  max=  8185  sd=   16  (us)
+Verify (ECU1)      n=1000  min=  7874  p50=  8282  avg=  8295  p95=  8588  p99=  8694  max=  8827  sd=  164  (us)
+Encaps (ECU1)      n=1000  min=   102  p50=   121  avg=   139  p95=   201  p99=   219  max=   261  sd=   33  (us)
+Decaps (ECU2)      n=1000  min=   103  p50=   112  avg=   112  p95=   119  p99=   127  max=   141  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b01 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b01 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12141  p50= 12641  avg= 12790  p95= 13593  p99= 13822  max= 14080  sd=  415  (us)
+Keygen (ECU2)      n=1000  min=   123  p50=   131  avg=   131  p95=   140  p99=   150  max=   156  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   394  p50=   649  avg=   787  p95=  1674  p99=  2337  max=  2948  sd=  424  (us)
+Verify (ECU1)      n=1000  min=   384  p50=   491  avg=   499  p95=   589  p99=   633  max=   682  sd=   52  (us)
+Encaps (ECU1)      n=1000  min=   182  p50=   241  avg=   245  p95=   294  p99=   348  max=   429  sd=   28  (us)
+Decaps (ECU2)      n=1000  min=   151  p50=   160  avg=   161  p95=   170  p99=   181  max=   192  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b02 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b02 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12190  p50= 12593  avg= 12746  p95= 13528  p99= 13778  max= 14259  sd=  401  (us)
+Keygen (ECU2)      n=1000  min=   121  p50=   128  avg=   129  p95=   138  p99=   148  max=   158  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   395  p50=   655  avg=   798  p95=  1630  p99=  2349  max=  3423  sd=  435  (us)
+Verify (ECU1)      n=1000  min=   402  p50=   511  avg=   513  p95=   605  p99=   638  max=   677  sd=   53  (us)
+Encaps (ECU1)      n=1000  min=   175  p50=   237  avg=   240  p95=   294  p99=   326  max=   398  sd=   29  (us)
+Decaps (ECU2)      n=1000  min=   150  p50=   156  avg=   157  p95=   165  p99=   175  max=   194  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b03 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b03 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12235  p50= 12651  avg= 12777  p95= 13556  p99= 13809  max= 14093  sd=  397  (us)
+Keygen (ECU2)      n=1000  min=   123  p50=   129  avg=   129  p95=   140  p99=   149  max=   162  sd=    5  (us)
+Sign (ECU2)        n=1000  min=   393  p50=   649  avg=   783  p95=  1680  p99=  2376  max=  3388  sd=  427  (us)
+Verify (ECU1)      n=1000  min=   370  p50=   516  avg=   517  p95=   603  p99=   644  max=   703  sd=   52  (us)
+Encaps (ECU1)      n=1000  min=   182  p50=   237  avg=   240  p95=   292  p99=   333  max=   416  sd=   29  (us)
+Decaps (ECU2)      n=1000  min=   150  p50=   158  avg=   159  p95=   167  p99=   180  max=   213  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b04 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b04 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12229  p50= 12613  avg= 12778  p95= 13621  p99= 13796  max= 14057  sd=  420  (us)
+Keygen (ECU2)      n=1000  min=   124  p50=   129  avg=   130  p95=   139  p99=   146  max=   156  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   393  p50=   651  avg=   790  p95=  1683  p99=  2285  max=  3223  sd=  420  (us)
+Verify (ECU1)      n=1000  min=   405  p50=   514  avg=   516  p95=   608  p99=   646  max=   727  sd=   53  (us)
+Encaps (ECU1)      n=1000  min=   180  p50=   239  avg=   242  p95=   293  p99=   351  max=   446  sd=   29  (us)
+Decaps (ECU2)      n=1000  min=   150  p50=   157  avg=   158  p95=   168  p99=   176  max=   196  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b05 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b05 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12202  p50= 12655  avg= 12798  p95= 13562  p99= 13914  max= 14241  sd=  407  (us)
+Keygen (ECU2)      n=1000  min=   122  p50=   128  avg=   128  p95=   137  p99=   144  max=   159  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   392  p50=   672  avg=   811  p95=  1707  p99=  2372  max=  3203  sd=  444  (us)
+Verify (ECU1)      n=1000  min=   408  p50=   516  avg=   519  p95=   612  p99=   648  max=   715  sd=   52  (us)
+Encaps (ECU1)      n=1000  min=   181  p50=   242  avg=   247  p95=   300  p99=   354  max=   406  sd=   29  (us)
+Decaps (ECU2)      n=1000  min=   150  p50=   155  avg=   156  p95=   165  p99=   175  max=   196  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b06 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b06 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12187  p50= 12817  avg= 12855  p95= 13640  p99= 13864  max= 14343  sd=  422  (us)
+Keygen (ECU2)      n=1000  min=   122  p50=   129  avg=   129  p95=   139  p99=   148  max=   161  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   394  p50=   647  avg=   793  p95=  1774  p99=  2428  max=  4065  sd=  459  (us)
+Verify (ECU1)      n=1000  min=   406  p50=   507  avg=   512  p95=   606  p99=   652  max=   683  sd=   53  (us)
+Encaps (ECU1)      n=1000  min=   180  p50=   238  avg=   240  p95=   289  p99=   338  max=   407  sd=   27  (us)
+Decaps (ECU2)      n=1000  min=   150  p50=   156  avg=   157  p95=   164  p99=   177  max=   218  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b07 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b07 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12193  p50= 12664  avg= 12795  p95= 13586  p99= 13823  max= 14236  sd=  412  (us)
+Keygen (ECU2)      n=1000  min=   122  p50=   128  avg=   129  p95=   139  p99=   148  max=   158  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   392  p50=   652  avg=   804  p95=  1779  p99=  2495  max=  3698  sd=  467  (us)
+Verify (ECU1)      n=1000  min=   399  p50=   504  avg=   508  p95=   599  p99=   633  max=   683  sd=   52  (us)
+Encaps (ECU1)      n=1000  min=   179  p50=   240  avg=   243  p95=   291  p99=   342  max=   422  sd=   28  (us)
+Decaps (ECU2)      n=1000  min=   151  p50=   158  avg=   158  p95=   167  p99=   177  max=   199  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b08 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b08 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12173  p50= 12828  avg= 12858  p95= 13604  p99= 13865  max= 14073  sd=  420  (us)
+Keygen (ECU2)      n=1000  min=   122  p50=   127  avg=   128  p95=   136  p99=   146  max=   156  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   394  p50=   664  avg=   800  p95=  1702  p99=  2474  max=  3597  sd=  446  (us)
+Verify (ECU1)      n=1000  min=   401  p50=   502  avg=   508  p95=   603  p99=   644  max=   688  sd=   53  (us)
+Encaps (ECU1)      n=1000  min=   181  p50=   239  avg=   242  p95=   292  p99=   361  max=   453  sd=   30  (us)
+Decaps (ECU2)      n=1000  min=   150  p50=   159  avg=   159  p95=   168  p99=   178  max=   202  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b09 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b09 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12229  p50= 12833  avg= 12870  p95= 13628  p99= 13872  max= 14234  sd=  426  (us)
+Keygen (ECU2)      n=1000  min=   122  p50=   128  avg=   128  p95=   137  p99=   147  max=   153  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   393  p50=   648  avg=   804  p95=  1677  p99=  2403  max=  3589  sd=  459  (us)
+Verify (ECU1)      n=1000  min=   401  p50=   504  avg=   510  p95=   600  p99=   634  max=   686  sd=   51  (us)
+Encaps (ECU1)      n=1000  min=   181  p50=   239  avg=   243  p95=   294  p99=   350  max=   437  sd=   29  (us)
+Decaps (ECU2)      n=1000  min=   150  p50=   160  avg=   160  p95=   171  p99=   181  max=   192  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b10 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b10 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12180  p50= 12679  avg= 12780  p95= 13536  p99= 13772  max= 14109  sd=  406  (us)
+Keygen (ECU2)      n=1000  min=   124  p50=   129  avg=   130  p95=   141  p99=   148  max=   193  sd=    5  (us)
+Sign (ECU2)        n=1000  min=   394  p50=   645  avg=   790  p95=  1719  p99=  2448  max=  3102  sd=  442  (us)
+Verify (ECU1)      n=1000  min=   399  p50=   496  avg=   502  p95=   591  p99=   626  max=   703  sd=   52  (us)
+Encaps (ECU1)      n=1000  min=   179  p50=   237  avg=   240  p95=   295  p99=   345  max=   403  sd=   28  (us)
+Decaps (ECU2)      n=1000  min=   150  p50=   159  avg=   159  p95=   168  p99=   178  max=   209  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b01 ML-KEM-1024 Falcon-1024
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b01 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames) | payload/frame=64 B
+Total handshake frames: 73  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12419  p50= 12927  avg= 13064  p95= 13961  p99= 14329  max= 14545  sd=  464  (us)
+Keygen (ECU2)      n=1000  min=   175  p50=   180  avg=   181  p95=   194  p99=   207  max=   214  sd=    5  (us)
+Sign (ECU2)        n=1000  min=  2490  p50=  2535  avg=  2534  p95=  2562  p99=  2573  max=  2594  sd=   16  (us)
+Verify (ECU1)      n=1000  min=   604  p50=   697  avg=   705  p95=   791  p99=   815  max=   867  sd=   45  (us)
+Encaps (ECU1)      n=1000  min=   246  p50=   331  avg=   329  p95=   370  p99=   393  max=   439  sd=   28  (us)
+Decaps (ECU2)      n=1000  min=   216  p50=   225  avg=   225  p95=   236  p99=   243  max=   271  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b02 ML-KEM-1024 Falcon-1024
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b02 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames) | payload/frame=64 B
+Total handshake frames: 73  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12414  p50= 12943  avg= 13072  p95= 13902  p99= 14386  max= 14569  sd=  463  (us)
+Keygen (ECU2)      n=1000  min=   176  p50=   180  avg=   181  p95=   193  p99=   201  max=   217  sd=    5  (us)
+Sign (ECU2)        n=1000  min=  2480  p50=  2543  avg=  2543  p95=  2573  p99=  2585  max=  2613  sd=   17  (us)
+Verify (ECU1)      n=1000  min=   587  p50=   700  avg=   707  p95=   798  p99=   834  max=   888  sd=   49  (us)
+Encaps (ECU1)      n=1000  min=   249  p50=   332  avg=   329  p95=   373  p99=   398  max=   492  sd=   28  (us)
+Decaps (ECU2)      n=1000  min=   216  p50=   226  avg=   226  p95=   238  p99=   248  max=   282  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b03 ML-KEM-1024 Falcon-1024
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b03 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames) | payload/frame=64 B
+Total handshake frames: 73  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12422  p50= 12889  avg= 13048  p95= 13869  p99= 14208  max= 14460  sd=  449  (us)
+Keygen (ECU2)      n=1000  min=   176  p50=   180  avg=   181  p95=   192  p99=   201  max=   216  sd=    5  (us)
+Sign (ECU2)        n=1000  min=  2490  p50=  2543  avg=  2541  p95=  2569  p99=  2578  max=  2590  sd=   16  (us)
+Verify (ECU1)      n=1000  min=   607  p50=   698  avg=   704  p95=   792  p99=   815  max=   856  sd=   46  (us)
+Encaps (ECU1)      n=1000  min=   277  p50=   333  avg=   331  p95=   372  p99=   399  max=   451  sd=   27  (us)
+Decaps (ECU2)      n=1000  min=   215  p50=   224  avg=   225  p95=   236  p99=   249  max=   259  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b04 ML-KEM-1024 Falcon-1024
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b04 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames) | payload/frame=64 B
+Total handshake frames: 73  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12430  p50= 13117  avg= 13164  p95= 14048  p99= 14385  max= 14537  sd=  484  (us)
+Keygen (ECU2)      n=1000  min=   177  p50=   183  avg=   184  p95=   198  p99=   207  max=   232  sd=    6  (us)
+Sign (ECU2)        n=1000  min=  2477  p50=  2528  avg=  2528  p95=  2554  p99=  2569  max=  2586  sd=   17  (us)
+Verify (ECU1)      n=1000  min=   610  p50=   695  avg=   701  p95=   793  p99=   813  max=   878  sd=   45  (us)
+Encaps (ECU1)      n=1000  min=   256  p50=   331  avg=   329  p95=   375  p99=   398  max=   433  sd=   28  (us)
+Decaps (ECU2)      n=1000  min=   216  p50=   224  avg=   225  p95=   238  p99=   246  max=   257  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b05 ML-KEM-1024 Falcon-1024
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b05 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames) | payload/frame=64 B
+Total handshake frames: 73  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12446  p50= 12959  avg= 13083  p95= 13947  p99= 14368  max= 14516  sd=  479  (us)
+Keygen (ECU2)      n=1000  min=   177  p50=   181  avg=   182  p95=   197  p99=   207  max=   226  sd=    6  (us)
+Sign (ECU2)        n=1000  min=  2483  p50=  2534  avg=  2534  p95=  2562  p99=  2577  max=  2626  sd=   17  (us)
+Verify (ECU1)      n=1000  min=   608  p50=   695  avg=   700  p95=   788  p99=   815  max=   874  sd=   47  (us)
+Encaps (ECU1)      n=1000  min=   261  p50=   335  avg=   333  p95=   378  p99=   404  max=   538  sd=   29  (us)
+Decaps (ECU2)      n=1000  min=   216  p50=   226  avg=   227  p95=   240  p99=   251  max=   286  sd=    6  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b06 ML-KEM-1024 Falcon-1024
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b06 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames) | payload/frame=64 B
+Total handshake frames: 73  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12432  p50= 13148  avg= 13198  p95= 14019  p99= 14357  max= 14590  sd=  485  (us)
+Keygen (ECU2)      n=1000  min=   174  p50=   179  avg=   180  p95=   195  p99=   203  max=   220  sd=    5  (us)
+Sign (ECU2)        n=1000  min=  2500  p50=  2553  avg=  2552  p95=  2581  p99=  2594  max=  2617  sd=   17  (us)
+Verify (ECU1)      n=1000  min=   613  p50=   700  avg=   708  p95=   798  p99=   830  max=   870  sd=   47  (us)
+Encaps (ECU1)      n=1000  min=   279  p50=   335  avg=   332  p95=   378  p99=   402  max=   463  sd=   28  (us)
+Decaps (ECU2)      n=1000  min=   217  p50=   225  avg=   225  p95=   238  p99=   249  max=   263  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b07 ML-KEM-1024 Falcon-1024
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b07 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames) | payload/frame=64 B
+Total handshake frames: 73  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12441  p50= 12836  avg= 13000  p95= 13867  p99= 14296  max= 14602  sd=  441  (us)
+Keygen (ECU2)      n=1000  min=   175  p50=   179  avg=   180  p95=   190  p99=   201  max=   210  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  2484  p50=  2527  avg=  2527  p95=  2554  p99=  2565  max=  2580  sd=   16  (us)
+Verify (ECU1)      n=1000  min=   605  p50=   695  avg=   700  p95=   790  p99=   813  max=   875  sd=   45  (us)
+Encaps (ECU1)      n=1000  min=   252  p50=   328  avg=   325  p95=   365  p99=   389  max=   418  sd=   26  (us)
+Decaps (ECU2)      n=1000  min=   216  p50=   223  avg=   223  p95=   233  p99=   243  max=   258  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b08 ML-KEM-1024 Falcon-1024
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b08 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames) | payload/frame=64 B
+Total handshake frames: 73  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12445  p50= 12834  avg= 13010  p95= 13863  p99= 14322  max= 14612  sd=  445  (us)
+Keygen (ECU2)      n=1000  min=   175  p50=   178  avg=   179  p95=   191  p99=   200  max=   234  sd=    5  (us)
+Sign (ECU2)        n=1000  min=  2490  p50=  2536  avg=  2535  p95=  2561  p99=  2571  max=  2584  sd=   15  (us)
+Verify (ECU1)      n=1000  min=   612  p50=   697  avg=   703  p95=   792  p99=   834  max=   889  sd=   45  (us)
+Encaps (ECU1)      n=1000  min=   244  p50=   332  avg=   330  p95=   375  p99=   408  max=   439  sd=   29  (us)
+Decaps (ECU2)      n=1000  min=   217  p50=   227  avg=   228  p95=   240  p99=   251  max=   257  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b09 ML-KEM-1024 Falcon-1024
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b09 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames) | payload/frame=64 B
+Total handshake frames: 73  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12440  p50= 12950  avg= 13065  p95= 13905  p99= 14363  max= 14624  sd=  458  (us)
+Keygen (ECU2)      n=1000  min=   175  p50=   178  avg=   179  p95=   190  p99=   200  max=   215  sd=    5  (us)
+Sign (ECU2)        n=1000  min=  2498  p50=  2547  avg=  2547  p95=  2575  p99=  2586  max=  2593  sd=   16  (us)
+Verify (ECU1)      n=1000  min=   610  p50=   696  avg=   702  p95=   785  p99=   815  max=   858  sd=   44  (us)
+Encaps (ECU1)      n=1000  min=   276  p50=   335  avg=   334  p95=   380  p99=   407  max=   442  sd=   28  (us)
+Decaps (ECU2)      n=1000  min=   216  p50=   223  avg=   224  p95=   238  p99=   246  max=   258  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b10 ML-KEM-1024 Falcon-1024
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-1024 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b10 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames) | payload/frame=64 B
+Total handshake frames: 73  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12430  p50= 12831  avg= 13001  p95= 13887  p99= 14353  max= 14537  sd=  450  (us)
+Keygen (ECU2)      n=1000  min=   175  p50=   180  avg=   181  p95=   193  p99=   200  max=   227  sd=    5  (us)
+Sign (ECU2)        n=1000  min=  2492  p50=  2541  avg=  2540  p95=  2568  p99=  2578  max=  2600  sd=   16  (us)
+Verify (ECU1)      n=1000  min=   613  p50=   697  avg=   704  p95=   795  p99=   818  max=   865  sd=   46  (us)
+Encaps (ECU1)      n=1000  min=   273  p50=   331  avg=   329  p95=   372  p99=   395  max=   434  sd=   27  (us)
+Decaps (ECU2)      n=1000  min=   215  p50=   224  avg=   225  p95=   238  p99=   244  max=   259  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b01 ML-KEM-512 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b01 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12812  p50= 13347  avg= 13460  p95= 14214  p99= 14375  max= 15213  sd=  417  (us)
+Keygen (ECU2)      n=1000  min=    79  p50=    83  avg=    83  p95=    90  p99=   101  max=   120  sd=    3  (us)
+Sign (ECU2)        n=1000  min=   595  p50=  1035  avg=  1227  p95=  2664  p99=  3716  max=  5085  sd=  691  (us)
+Verify (ECU1)      n=1000  min=   650  p50=   779  avg=   782  p95=   904  p99=   943  max=   980  sd=   62  (us)
+Encaps (ECU1)      n=1000  min=   110  p50=   172  avg=   173  p95=   213  p99=   237  max=   340  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   101  p50=   107  avg=   108  p95=   114  p99=   128  max=   159  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b02 ML-KEM-512 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b02 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12782  p50= 13242  avg= 13408  p95= 14171  p99= 14422  max= 14788  sd=  411  (us)
+Keygen (ECU2)      n=1000  min=    80  p50=    84  avg=    84  p95=    90  p99=   102  max=   118  sd=    3  (us)
+Sign (ECU2)        n=1000  min=   587  p50=   991  avg=  1212  p95=  2570  p99=  3478  max=  5471  sd=  682  (us)
+Verify (ECU1)      n=1000  min=   646  p50=   774  avg=   775  p95=   886  p99=   933  max=   982  sd=   61  (us)
+Encaps (ECU1)      n=1000  min=   106  p50=   174  avg=   173  p95=   210  p99=   228  max=   364  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   101  p50=   108  avg=   108  p95=   114  p99=   127  max=   158  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b03 ML-KEM-512 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b03 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12776  p50= 13261  avg= 13418  p95= 14140  p99= 14426  max= 15091  sd=  410  (us)
+Keygen (ECU2)      n=1000  min=    78  p50=    83  avg=    83  p95=    90  p99=    99  max=   105  sd=    3  (us)
+Sign (ECU2)        n=1000  min=   587  p50=  1032  avg=  1254  p95=  2732  p99=  3986  max=  5178  sd=  722  (us)
+Verify (ECU1)      n=1000  min=   649  p50=   785  avg=   784  p95=   898  p99=   928  max=   987  sd=   62  (us)
+Encaps (ECU1)      n=1000  min=   103  p50=   164  avg=   167  p95=   206  p99=   224  max=   266  sd=   23  (us)
+Decaps (ECU2)      n=1000  min=   100  p50=   105  avg=   105  p95=   111  p99=   123  max=   140  sd=    3  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b04 ML-KEM-512 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b04 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12734  p50= 13204  avg= 13371  p95= 14158  p99= 14421  max= 15129  sd=  408  (us)
+Keygen (ECU2)      n=1000  min=    79  p50=    83  avg=    83  p95=    89  p99=    99  max=   107  sd=    3  (us)
+Sign (ECU2)        n=1000  min=   589  p50=  1016  avg=  1230  p95=  2707  p99=  4146  max=  5614  sd=  738  (us)
+Verify (ECU1)      n=1000  min=   637  p50=   769  avg=   774  p95=   895  p99=   931  max=   971  sd=   64  (us)
+Encaps (ECU1)      n=1000  min=   103  p50=   168  avg=   169  p95=   207  p99=   225  max=   279  sd=   23  (us)
+Decaps (ECU2)      n=1000  min=   100  p50=   108  avg=   108  p95=   115  p99=   127  max=   149  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b05 ML-KEM-512 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b05 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12773  p50= 13209  avg= 13377  p95= 14177  p99= 14401  max= 14878  sd=  405  (us)
+Keygen (ECU2)      n=1000  min=    80  p50=    84  avg=    84  p95=    90  p99=   100  max=   106  sd=    3  (us)
+Sign (ECU2)        n=1000  min=   590  p50=  1060  avg=  1245  p95=  2592  p99=  4433  max=  6677  sd=  733  (us)
+Verify (ECU1)      n=1000  min=   643  p50=   769  avg=   774  p95=   894  p99=   930  max=   967  sd=   61  (us)
+Encaps (ECU1)      n=1000  min=   103  p50=   170  avg=   171  p95=   211  p99=   234  max=   293  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   102  p50=   108  avg=   109  p95=   115  p99=   130  max=   143  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b06 ML-KEM-512 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b06 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12712  p50= 13214  avg= 13387  p95= 14209  p99= 14484  max= 14737  sd=  419  (us)
+Keygen (ECU2)      n=1000  min=    79  p50=    83  avg=    84  p95=    89  p99=   102  max=   111  sd=    3  (us)
+Sign (ECU2)        n=1000  min=   594  p50=  1031  avg=  1210  p95=  2564  p99=  3661  max=  6741  sd=  688  (us)
+Verify (ECU1)      n=1000  min=   641  p50=   772  avg=   774  p95=   895  p99=   946  max=   985  sd=   64  (us)
+Encaps (ECU1)      n=1000  min=   105  p50=   168  avg=   170  p95=   211  p99=   236  max=   284  sd=   25  (us)
+Decaps (ECU2)      n=1000  min=   102  p50=   108  avg=   108  p95=   115  p99=   128  max=   134  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b07 ML-KEM-512 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b07 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12758  p50= 13218  avg= 13378  p95= 14181  p99= 14539  max= 14964  sd=  413  (us)
+Keygen (ECU2)      n=1000  min=    80  p50=    84  avg=    84  p95=    91  p99=   102  max=   121  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   586  p50=  1029  avg=  1261  p95=  2684  p99=  4038  max=  7457  sd=  756  (us)
+Verify (ECU1)      n=1000  min=   648  p50=   784  avg=   788  p95=   904  p99=   940  max=  1005  sd=   63  (us)
+Encaps (ECU1)      n=1000  min=   106  p50=   167  avg=   169  p95=   209  p99=   237  max=   281  sd=   23  (us)
+Decaps (ECU2)      n=1000  min=   100  p50=   107  avg=   107  p95=   114  p99=   129  max=   152  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b08 ML-KEM-512 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b08 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12761  p50= 13175  avg= 13318  p95= 14127  p99= 14360  max= 15076  sd=  390  (us)
+Keygen (ECU2)      n=1000  min=    80  p50=    84  avg=    85  p95=    91  p99=   101  max=   110  sd=    3  (us)
+Sign (ECU2)        n=1000  min=   587  p50=  1000  avg=  1201  p95=  2490  p99=  3436  max=  7878  sd=  684  (us)
+Verify (ECU1)      n=1000  min=   649  p50=   784  avg=   786  p95=   901  p99=   942  max=  1009  sd=   65  (us)
+Encaps (ECU1)      n=1000  min=   107  p50=   173  avg=   173  p95=   213  p99=   243  max=   322  sd=   25  (us)
+Decaps (ECU2)      n=1000  min=   102  p50=   110  avg=   110  p95=   117  p99=   126  max=   138  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b09 ML-KEM-512 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b09 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12788  p50= 13229  avg= 13402  p95= 14208  p99= 14470  max= 15035  sd=  429  (us)
+Keygen (ECU2)      n=1000  min=    79  p50=    84  avg=    84  p95=    89  p99=   100  max=   105  sd=    3  (us)
+Sign (ECU2)        n=1000  min=   588  p50=   979  avg=  1188  p95=  2519  p99=  3399  max=  5540  sd=  644  (us)
+Verify (ECU1)      n=1000  min=   649  p50=   780  avg=   783  p95=   900  p99=   935  max=   973  sd=   60  (us)
+Encaps (ECU1)      n=1000  min=   102  p50=   161  avg=   166  p95=   205  p99=   222  max=   273  sd=   23  (us)
+Decaps (ECU2)      n=1000  min=   101  p50=   106  avg=   106  p95=   112  p99=   123  max=   154  sd=    3  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b10 ML-KEM-512 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b10 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 12807  p50= 13205  avg= 13376  p95= 14212  p99= 14405  max= 15025  sd=  407  (us)
+Keygen (ECU2)      n=1000  min=    81  p50=    85  avg=    85  p95=    91  p99=   101  max=   110  sd=    3  (us)
+Sign (ECU2)        n=1000  min=   590  p50=   993  avg=  1216  p95=  2609  p99=  3592  max=  5025  sd=  684  (us)
+Verify (ECU1)      n=1000  min=   645  p50=   781  avg=   783  p95=   903  p99=   942  max=  1008  sd=   62  (us)
+Encaps (ECU1)      n=1000  min=   107  p50=   174  avg=   173  p95=   210  p99=   235  max=   258  sd=   22  (us)
+Decaps (ECU2)      n=1000  min=   102  p50=   110  avg=   109  p95=   115  p99=   126  max=   144  sd=    3  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b01 ML-KEM-768 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b01 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 38  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 16255  p50= 17398  avg= 17397  p95= 18267  p99= 18538  max= 18784  sd=  503  (us)
+Keygen (ECU2)      n=1000  min=   126  p50=   132  avg=   133  p95=   143  p99=   150  max=   177  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  8102  p50=  8147  avg=  8147  p95=  8179  p99=  8193  max=  8207  sd=   17  (us)
+Verify (ECU1)      n=1000  min=  9533  p50= 10138  avg= 10128  p95= 10495  p99= 10586  max= 10750  sd=  226  (us)
+Encaps (ECU1)      n=1000  min=   202  p50=   262  avg=   267  p95=   314  p99=   331  max=   353  sd=   25  (us)
+Decaps (ECU2)      n=1000  min=   155  p50=   164  avg=   164  p95=   174  p99=   183  max=   195  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b02 ML-KEM-768 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b02 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 38  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 16138  p50= 17116  avg= 17140  p95= 17926  p99= 18174  max= 18647  sd=  461  (us)
+Keygen (ECU2)      n=1000  min=   125  p50=   131  avg=   131  p95=   140  p99=   148  max=   177  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  8090  p50=  8133  avg=  8134  p95=  8165  p99=  8188  max=  8385  sd=   21  (us)
+Verify (ECU1)      n=1000  min=  9357  p50=  9915  avg=  9924  p95= 10296  p99= 10376  max= 10528  sd=  215  (us)
+Encaps (ECU1)      n=1000  min=   191  p50=   248  avg=   251  p95=   295  p99=   317  max=   337  sd=   23  (us)
+Decaps (ECU2)      n=1000  min=   154  p50=   162  avg=   163  p95=   172  p99=   181  max=   215  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b03 ML-KEM-768 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b03 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 38  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 16144  p50= 17144  avg= 17194  p95= 18029  p99= 18280  max= 18661  sd=  474  (us)
+Keygen (ECU2)      n=1000  min=   125  p50=   132  avg=   133  p95=   141  p99=   151  max=   185  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  8104  p50=  8153  avg=  8153  p95=  8184  p99=  8201  max=  8236  sd=   17  (us)
+Verify (ECU1)      n=1000  min=  9378  p50=  9956  avg=  9953  p95= 10307  p99= 10401  max= 10543  sd=  217  (us)
+Encaps (ECU1)      n=1000  min=   202  p50=   259  avg=   264  p95=   312  p99=   327  max=   341  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   158  p50=   169  avg=   169  p95=   179  p99=   187  max=   209  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b04 ML-KEM-768 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b04 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 38  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 16270  p50= 17356  avg= 17359  p95= 18143  p99= 18448  max= 18657  sd=  475  (us)
+Keygen (ECU2)      n=1000  min=   124  p50=   131  avg=   132  p95=   141  p99=   151  max=   178  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  8096  p50=  8145  avg=  8146  p95=  8175  p99=  8191  max=  8211  sd=   16  (us)
+Verify (ECU1)      n=1000  min=  9570  p50= 10053  avg= 10052  p95= 10363  p99= 10471  max= 10575  sd=  196  (us)
+Encaps (ECU1)      n=1000  min=   200  p50=   257  avg=   262  p95=   306  p99=   323  max=   335  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   154  p50=   164  avg=   164  p95=   173  p99=   184  max=   205  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b05 ML-KEM-768 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b05 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 38  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 16306  p50= 17303  avg= 17325  p95= 18108  p99= 18385  max= 18884  sd=  480  (us)
+Keygen (ECU2)      n=1000  min=   126  p50=   132  avg=   132  p95=   141  p99=   149  max=   174  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  8084  p50=  8137  avg=  8138  p95=  8172  p99=  8193  max=  8228  sd=   19  (us)
+Verify (ECU1)      n=1000  min=  9531  p50= 10062  avg= 10057  p95= 10366  p99= 10482  max= 10589  sd=  189  (us)
+Encaps (ECU1)      n=1000  min=   195  p50=   252  avg=   257  p95=   305  p99=   321  max=   339  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   153  p50=   164  avg=   164  p95=   174  p99=   184  max=   192  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b06 ML-KEM-768 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b06 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 38  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 16188  p50= 17223  avg= 17249  p95= 18080  p99= 18360  max= 18773  sd=  490  (us)
+Keygen (ECU2)      n=1000  min=   126  p50=   133  avg=   133  p95=   145  p99=   154  max=   182  sd=    5  (us)
+Sign (ECU2)        n=1000  min=  8096  p50=  8138  avg=  8139  p95=  8168  p99=  8187  max=  8410  sd=   21  (us)
+Verify (ECU1)      n=1000  min=  9460  p50=  9982  avg= 10000  p95= 10415  p99= 10524  max= 10676  sd=  245  (us)
+Encaps (ECU1)      n=1000  min=   199  p50=   256  avg=   261  p95=   307  p99=   334  max=   380  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   156  p50=   163  avg=   164  p95=   173  p99=   185  max=   221  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b07 ML-KEM-768 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b07 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 38  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 16185  p50= 17166  avg= 17223  p95= 18085  p99= 18369  max= 18850  sd=  477  (us)
+Keygen (ECU2)      n=1000  min=   125  p50=   132  avg=   132  p95=   141  p99=   152  max=   176  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  8098  p50=  8142  avg=  8143  p95=  8176  p99=  8197  max=  8287  sd=   19  (us)
+Verify (ECU1)      n=1000  min=  9524  p50= 10020  avg= 10016  p95= 10322  p99= 10416  max= 10523  sd=  198  (us)
+Encaps (ECU1)      n=1000  min=   194  p50=   252  avg=   255  p95=   300  p99=   322  max=   336  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   156  p50=   167  avg=   167  p95=   177  p99=   186  max=   202  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b08 ML-KEM-768 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b08 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 38  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 16218  p50= 17231  avg= 17283  p95= 18097  p99= 18474  max= 19903  sd=  484  (us)
+Keygen (ECU2)      n=1000  min=   128  p50=   135  avg=   135  p95=   145  p99=   155  max=   174  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  8086  p50=  8147  avg=  8148  p95=  8185  p99=  8209  max=  8445  sd=   24  (us)
+Verify (ECU1)      n=1000  min=  9526  p50= 10059  avg= 10062  p95= 10386  p99= 10463  max= 10699  sd=  196  (us)
+Encaps (ECU1)      n=1000  min=   193  p50=   252  avg=   257  p95=   303  p99=   322  max=   394  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   158  p50=   167  avg=   167  p95=   175  p99=   185  max=   219  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b09 ML-KEM-768 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b09 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 38  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14591  p50= 17139  avg= 17280  p95= 19607  p99= 20074  max= 20701  sd= 1221  (us)
+Keygen (ECU2)      n=1000  min=   126  p50=   132  avg=   133  p95=   142  p99=   151  max=   175  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  8100  p50=  8152  avg=  8153  p95=  8185  p99=  8200  max=  8382  sd=   21  (us)
+Verify (ECU1)      n=1000  min=  7986  p50=  9975  avg=  9992  p95= 11896  p99= 12184  max= 12493  sd= 1067  (us)
+Encaps (ECU1)      n=1000  min=   155  p50=   249  avg=   252  p95=   378  p99=   449  max=   510  sd=   63  (us)
+Decaps (ECU2)      n=1000  min=   156  p50=   165  avg=   166  p95=   176  p99=   183  max=   212  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b10 ML-KEM-768 ECDSA-P384
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ECDSA-P384 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b10 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames) | payload/frame=64 B
+Total handshake frames: 38  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14666  p50= 15889  avg= 15846  p95= 16501  p99= 16778  max= 17319  sd=  452  (us)
+Keygen (ECU2)      n=1000  min=   125  p50=   130  avg=   130  p95=   139  p99=   146  max=   173  sd=    4  (us)
+Sign (ECU2)        n=1000  min=  8086  p50=  8128  avg=  8128  p95=  8156  p99=  8172  max=  8206  sd=   16  (us)
+Verify (ECU1)      n=1000  min=  7951  p50=  8607  avg=  8592  p95=  8902  p99=  9033  max=  9199  sd=  203  (us)
+Encaps (ECU1)      n=1000  min=   154  p50=   163  avg=   177  p95=   247  p99=   282  max=   314  sd=   29  (us)
+Decaps (ECU2)      n=1000  min=   156  p50=   167  avg=   167  p95=   176  p99=   184  max=   202  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b01 ECDH-P256 ML-DSA-87
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ML-DSA-87 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b01 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14872  p50= 15452  avg= 15546  p95= 16277  p99= 16526  max= 16941  sd=  322  (us)
+Keygen (ECU2)      n=1000  min=   233  p50=   242  avg=   242  p95=   251  p99=   260  max=   311  sd=    5  (us)
+Sign (ECU2)        n=1000  min=   988  p50=  1453  avg=  1676  p95=  3238  p99=  4643  max=  7390  sd=  799  (us)
+Verify (ECU1)      n=1000  min=  1101  p50=  1244  avg=  1246  p95=  1380  p99=  1424  max=  1498  sd=   71  (us)
+Encaps (ECU1)      n=1000  min=  1161  p50=  1286  avg=  1287  p95=  1373  p99=  1409  max=  1450  sd=   49  (us)
+Decaps (ECU2)      n=1000  min=   549  p50=   558  avg=   559  p95=   573  p99=   579  max=   593  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b02 ECDH-P256 ML-DSA-87
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ML-DSA-87 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b02 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14807  p50= 15434  avg= 15543  p95= 16255  p99= 16616  max= 17369  sd=  340  (us)
+Keygen (ECU2)      n=1000  min=   232  p50=   238  avg=   239  p95=   249  p99=   258  max=   274  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   975  p50=  1428  avg=  1636  p95=  3210  p99=  4407  max=  6084  sd=  770  (us)
+Verify (ECU1)      n=1000  min=  1083  p50=  1217  avg=  1230  p95=  1363  p99=  1426  max=  1488  sd=   73  (us)
+Encaps (ECU1)      n=1000  min=  1153  p50=  1284  avg=  1285  p95=  1374  p99=  1408  max=  1569  sd=   51  (us)
+Decaps (ECU2)      n=1000  min=   550  p50=   558  avg=   559  p95=   574  p99=   583  max=   601  sd=    6  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b03 ECDH-P256 ML-DSA-87
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ML-DSA-87 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b03 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14825  p50= 15460  avg= 15543  p95= 16209  p99= 16513  max= 16884  sd=  305  (us)
+Keygen (ECU2)      n=1000  min=   233  p50=   241  avg=   241  p95=   253  p99=   261  max=   299  sd=    5  (us)
+Sign (ECU2)        n=1000  min=   973  p50=  1429  avg=  1620  p95=  2921  p99=  3701  max=  6593  sd=  691  (us)
+Verify (ECU1)      n=1000  min=  1096  p50=  1248  avg=  1250  p95=  1389  p99=  1433  max=  1527  sd=   74  (us)
+Encaps (ECU1)      n=1000  min=  1164  p50=  1290  avg=  1293  p95=  1383  p99=  1419  max=  1496  sd=   52  (us)
+Decaps (ECU2)      n=1000  min=   550  p50=   559  avg=   560  p95=   575  p99=   585  max=   598  sd=    6  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b04 ECDH-P256 ML-DSA-87
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ML-DSA-87 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b04 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14836  p50= 15431  avg= 15533  p95= 16219  p99= 16669  max= 17749  sd=  333  (us)
+Keygen (ECU2)      n=1000  min=   228  p50=   236  avg=   236  p95=   249  p99=   258  max=   347  sd=    6  (us)
+Sign (ECU2)        n=1000  min=   973  p50=  1443  avg=  1669  p95=  3202  p99=  4545  max=  5481  sd=  773  (us)
+Verify (ECU1)      n=1000  min=  1087  p50=  1221  avg=  1231  p95=  1370  p99=  1424  max=  1536  sd=   75  (us)
+Encaps (ECU1)      n=1000  min=  1159  p50=  1275  avg=  1280  p95=  1359  p99=  1413  max=  1479  sd=   48  (us)
+Decaps (ECU2)      n=1000  min=   546  p50=   557  avg=   558  p95=   574  p99=   581  max=   601  sd=    7  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b05 ECDH-P256 ML-DSA-87
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ML-DSA-87 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b05 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14738  p50= 15480  avg= 15567  p95= 16249  p99= 16550  max= 17272  sd=  328  (us)
+Keygen (ECU2)      n=1000  min=   231  p50=   238  avg=   238  p95=   248  p99=   260  max=   270  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   954  p50=  1438  avg=  1630  p95=  3075  p99=  4499  max=  6285  sd=  715  (us)
+Verify (ECU1)      n=1000  min=  1085  p50=  1219  avg=  1230  p95=  1372  p99=  1432  max=  1555  sd=   76  (us)
+Encaps (ECU1)      n=1000  min=  1161  p50=  1274  avg=  1276  p95=  1364  p99=  1400  max=  1442  sd=   49  (us)
+Decaps (ECU2)      n=1000  min=   546  p50=   557  avg=   558  p95=   575  p99=   583  max=   597  sd=    7  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b06 ECDH-P256 ML-DSA-87
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ML-DSA-87 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b06 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14869  p50= 15488  avg= 15600  p95= 16309  p99= 16666  max= 17259  sd=  352  (us)
+Keygen (ECU2)      n=1000  min=   232  p50=   240  avg=   240  p95=   251  p99=   261  max=   272  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   985  p50=  1462  avg=  1676  p95=  3179  p99=  4412  max=  5442  sd=  748  (us)
+Verify (ECU1)      n=1000  min=  1072  p50=  1234  avg=  1242  p95=  1382  p99=  1454  max=  1552  sd=   76  (us)
+Encaps (ECU1)      n=1000  min=  1158  p50=  1279  avg=  1280  p95=  1362  p99=  1407  max=  1479  sd=   49  (us)
+Decaps (ECU2)      n=1000  min=   550  p50=   558  avg=   559  p95=   576  p99=   581  max=   600  sd=    6  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b07 ECDH-P256 ML-DSA-87
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ML-DSA-87 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b07 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14810  p50= 15463  avg= 15562  p95= 16247  p99= 16617  max= 17379  sd=  333  (us)
+Keygen (ECU2)      n=1000  min=   233  p50=   240  avg=   240  p95=   252  p99=   261  max=   269  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   982  p50=  1445  avg=  1662  p95=  3036  p99=  4167  max=  6813  sd=  743  (us)
+Verify (ECU1)      n=1000  min=  1074  p50=  1215  avg=  1230  p95=  1371  p99=  1433  max=  1516  sd=   74  (us)
+Encaps (ECU1)      n=1000  min=  1153  p50=  1263  avg=  1268  p95=  1351  p99=  1372  max=  1464  sd=   48  (us)
+Decaps (ECU2)      n=1000  min=   550  p50=   558  avg=   559  p95=   578  p99=   586  max=   599  sd=    7  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b08 ECDH-P256 ML-DSA-87
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ML-DSA-87 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b08 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14829  p50= 15499  avg= 15598  p95= 16253  p99= 16690  max= 17718  sd=  332  (us)
+Keygen (ECU2)      n=1000  min=   232  p50=   240  avg=   241  p95=   252  p99=   262  max=   269  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   989  p50=  1463  avg=  1671  p95=  3141  p99=  4369  max=  7356  sd=  766  (us)
+Verify (ECU1)      n=1000  min=  1104  p50=  1254  avg=  1256  p95=  1388  p99=  1444  max=  1550  sd=   74  (us)
+Encaps (ECU1)      n=1000  min=  1194  p50=  1301  avg=  1302  p95=  1383  p99=  1425  max=  1462  sd=   48  (us)
+Decaps (ECU2)      n=1000  min=   550  p50=   558  avg=   559  p95=   575  p99=   584  max=   600  sd=    6  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b09 ECDH-P256 ML-DSA-87
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ML-DSA-87 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b09 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14886  p50= 15451  avg= 15541  p95= 16224  p99= 16523  max= 16924  sd=  314  (us)
+Keygen (ECU2)      n=1000  min=   230  p50=   238  avg=   238  p95=   246  p99=   259  max=   307  sd=    5  (us)
+Sign (ECU2)        n=1000  min=   967  p50=  1437  avg=  1669  p95=  3237  p99=  4527  max=  8391  sd=  824  (us)
+Verify (ECU1)      n=1000  min=  1087  p50=  1235  avg=  1241  p95=  1379  p99=  1425  max=  1585  sd=   74  (us)
+Encaps (ECU1)      n=1000  min=  1157  p50=  1282  avg=  1286  p95=  1372  p99=  1417  max=  1452  sd=   51  (us)
+Decaps (ECU2)      n=1000  min=   547  p50=   555  avg=   556  p95=   572  p99=   580  max=   603  sd=    6  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b10 ECDH-P256 ML-DSA-87
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ML-DSA-87 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b10 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames) | payload/frame=64 B
+Total handshake frames: 77  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14859  p50= 15431  avg= 15529  p95= 16220  p99= 16554  max= 17343  sd=  326  (us)
+Keygen (ECU2)      n=1000  min=   231  p50=   238  avg=   239  p95=   249  p99=   259  max=   312  sd=    5  (us)
+Sign (ECU2)        n=1000  min=   972  p50=  1444  avg=  1658  p95=  3183  p99=  4202  max=  5750  sd=  745  (us)
+Verify (ECU1)      n=1000  min=  1077  p50=  1213  avg=  1229  p95=  1366  p99=  1460  max=  1539  sd=   78  (us)
+Encaps (ECU1)      n=1000  min=  1164  p50=  1294  avg=  1295  p95=  1382  p99=  1427  max=  1481  sd=   50  (us)
+Decaps (ECU2)      n=1000  min=   547  p50=   556  avg=   557  p95=   573  p99=   580  max=   618  sd=    6  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b01 ML-KEM-768 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b01 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 88  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14492  p50= 15090  avg= 15167  p95= 15916  p99= 16194  max= 16510  sd=  415  (us)
+Keygen (ECU2)      n=1000  min=   124  p50=   131  avg=   131  p95=   141  p99=   147  max=   153  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   602  p50=  1009  avg=  1221  p95=  2610  p99=  3756  max=  6006  sd=  689  (us)
+Verify (ECU1)      n=1000  min=   659  p50=   795  avg=   796  p95=   910  p99=   952  max=  1013  sd=   64  (us)
+Encaps (ECU1)      n=1000  min=   190  p50=   247  avg=   251  p95=   292  p99=   378  max=   469  sd=   28  (us)
+Decaps (ECU2)      n=1000  min=   157  p50=   166  avg=   167  p95=   175  p99=   184  max=   205  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b02 ML-KEM-768 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b02 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 88  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14496  p50= 15108  avg= 15145  p95= 15897  p99= 16131  max= 16451  sd=  419  (us)
+Keygen (ECU2)      n=1000  min=   125  p50=   132  avg=   132  p95=   141  p99=   148  max=   171  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   591  p50=   999  avg=  1220  p95=  2598  p99=  3620  max=  5064  sd=  699  (us)
+Verify (ECU1)      n=1000  min=   631  p50=   776  avg=   780  p95=   897  p99=   939  max=   981  sd=   64  (us)
+Encaps (ECU1)      n=1000  min=   188  p50=   243  avg=   246  p95=   289  p99=   319  max=   446  sd=   26  (us)
+Decaps (ECU2)      n=1000  min=   153  p50=   162  avg=   162  p95=   171  p99=   178  max=   209  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b03 ML-KEM-768 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b03 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 88  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14507  p50= 15157  avg= 15193  p95= 15956  p99= 16164  max= 16329  sd=  418  (us)
+Keygen (ECU2)      n=1000  min=   124  p50=   131  avg=   131  p95=   140  p99=   146  max=   159  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   595  p50=  1037  avg=  1232  p95=  2586  p99=  3630  max=  4772  sd=  672  (us)
+Verify (ECU1)      n=1000  min=   649  p50=   782  avg=   787  p95=   909  p99=   952  max=  1009  sd=   66  (us)
+Encaps (ECU1)      n=1000  min=   187  p50=   242  avg=   245  p95=   289  p99=   323  max=   474  sd=   27  (us)
+Decaps (ECU2)      n=1000  min=   155  p50=   163  avg=   164  p95=   173  p99=   186  max=   205  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b04 ML-KEM-768 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b04 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 88  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14493  p50= 15073  avg= 15126  p95= 15903  p99= 16129  max= 16625  sd=  409  (us)
+Keygen (ECU2)      n=1000  min=   127  p50=   133  avg=   133  p95=   142  p99=   149  max=   165  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   594  p50=  1044  avg=  1250  p95=  2703  p99=  4101  max=  6003  sd=  743  (us)
+Verify (ECU1)      n=1000  min=   662  p50=   795  avg=   796  p95=   909  p99=   951  max=  1049  sd=   64  (us)
+Encaps (ECU1)      n=1000  min=   190  p50=   243  avg=   246  p95=   287  p99=   319  max=   408  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   154  p50=   162  avg=   163  p95=   172  p99=   182  max=   214  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b05 ML-KEM-768 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b05 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 88  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14475  p50= 15230  avg= 15228  p95= 16008  p99= 16255  max= 16637  sd=  431  (us)
+Keygen (ECU2)      n=1000  min=   127  p50=   133  avg=   133  p95=   143  p99=   150  max=   157  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   593  p50=  1062  avg=  1281  p95=  2791  p99=  4441  max=  6707  sd=  790  (us)
+Verify (ECU1)      n=1000  min=   654  p50=   783  avg=   787  p95=   903  p99=   934  max=   973  sd=   62  (us)
+Encaps (ECU1)      n=1000  min=   192  p50=   247  avg=   252  p95=   300  p99=   327  max=   457  sd=   26  (us)
+Decaps (ECU2)      n=1000  min=   155  p50=   163  avg=   163  p95=   173  p99=   183  max=   198  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b06 ML-KEM-768 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b06 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 88  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14479  p50= 15065  avg= 15140  p95= 15926  p99= 16226  max= 16580  sd=  425  (us)
+Keygen (ECU2)      n=1000  min=   124  p50=   130  avg=   130  p95=   139  p99=   146  max=   158  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   596  p50=  1049  avg=  1246  p95=  2628  p99=  3651  max=  5757  sd=  680  (us)
+Verify (ECU1)      n=1000  min=   660  p50=   791  avg=   795  p95=   916  p99=   944  max=  1010  sd=   65  (us)
+Encaps (ECU1)      n=1000  min=   188  p50=   245  avg=   248  p95=   293  p99=   330  max=   466  sd=   27  (us)
+Decaps (ECU2)      n=1000  min=   150  p50=   159  avg=   159  p95=   168  p99=   176  max=   200  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b07 ML-KEM-768 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b07 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 88  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14481  p50= 15140  avg= 15145  p95= 15882  p99= 16166  max= 16702  sd=  405  (us)
+Keygen (ECU2)      n=1000  min=   123  p50=   129  avg=   129  p95=   139  p99=   147  max=   155  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   595  p50=  1040  avg=  1205  p95=  2478  p99=  3384  max=  5324  sd=  634  (us)
+Verify (ECU1)      n=1000  min=   642  p50=   791  avg=   793  p95=   914  p99=   946  max=   989  sd=   64  (us)
+Encaps (ECU1)      n=1000  min=   186  p50=   244  avg=   246  p95=   289  p99=   321  max=   417  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   150  p50=   159  avg=   159  p95=   167  p99=   176  max=   201  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b08 ML-KEM-768 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b08 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 88  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14491  p50= 15044  avg= 15132  p95= 15910  p99= 16216  max= 17050  sd=  430  (us)
+Keygen (ECU2)      n=1000  min=   124  p50=   130  avg=   130  p95=   139  p99=   146  max=   154  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   595  p50=   990  avg=  1229  p95=  2696  p99=  3690  max=  5337  sd=  694  (us)
+Verify (ECU1)      n=1000  min=   659  p50=   797  avg=   799  p95=   916  p99=   965  max=  1031  sd=   65  (us)
+Encaps (ECU1)      n=1000  min=   187  p50=   244  avg=   247  p95=   290  p99=   315  max=   389  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   151  p50=   159  avg=   159  p95=   168  p99=   180  max=   201  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b09 ML-KEM-768 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b09 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 88  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14456  p50= 15088  avg= 15156  p95= 15943  p99= 16185  max= 16586  sd=  421  (us)
+Keygen (ECU2)      n=1000  min=   125  p50=   131  avg=   131  p95=   141  p99=   150  max=   159  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   595  p50=  1047  avg=  1244  p95=  2520  p99=  3440  max=  5430  sd=  675  (us)
+Verify (ECU1)      n=1000  min=   652  p50=   788  avg=   789  p95=   909  p99=   941  max=   964  sd=   63  (us)
+Encaps (ECU1)      n=1000  min=   187  p50=   245  avg=   249  p95=   293  p99=   311  max=   382  sd=   24  (us)
+Decaps (ECU2)      n=1000  min=   153  p50=   161  avg=   161  p95=   170  p99=   179  max=   195  sd=    4  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+### e1d_bg250_fd_1_5_b10 ML-KEM-768 ML-DSA-65
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-65 | transport=FD on can0/can1 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=1000 | abort=1 tamper=0 | tag=e1d_bg250_fd_1_5_b10 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames) | payload/frame=64 B
+Total handshake frames: 88  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+SS match: 1000/1000 trials  |  Signature verify: 1000/1000 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+-- successful trials (status=ok) --
+Handshake total    n=1000  min= 14421  p50= 15022  avg= 15122  p95= 15917  p99= 16140  max= 17045  sd=  425  (us)
+Keygen (ECU2)      n=1000  min=   124  p50=   133  avg=   134  p95=   143  p99=   151  max=   162  sd=    4  (us)
+Sign (ECU2)        n=1000  min=   595  p50=  1037  avg=  1234  p95=  2598  p99=  3772  max=  5888  sd=  713  (us)
+Verify (ECU1)      n=1000  min=   656  p50=   786  avg=   790  p95=   909  p99=   942  max=  1029  sd=   64  (us)
+Encaps (ECU1)      n=1000  min=   187  p50=   244  avg=   246  p95=   291  p99=   318  max=   455  sd=   25  (us)
+Decaps (ECU2)      n=1000  min=   155  p50=   163  avg=   164  p95=   173  p99=   182  max=   212  sd=    5  (us)
+Dumped 1000 trials to /root/fase1/e1d_trials.csv
+== estatísticas dos adaptadores
+9: can0: <NOARP,UP,LOWER_UP,ECHO> mtu 72 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000
+    link/can  promiscuity 0  allmulti 0 minmtu 0 maxmtu 0 
+    can <FD> state ERROR-ACTIVE restart-ms 100 
+	  bitrate 1000000 sample-point 0.750
+	  tq 6 prop-seg 59 phase-seg1 60 phase-seg2 40 sjw 20 brp 1
+	  gs_usb: tseg1 1..256 tseg2 1..128 sjw 1..128 brp 1..512 brp_inc 1
+	  dbitrate 5000000 dsample-point 0.750
+	  dtq 6 dprop-seg 11 dphase-seg1 12 dphase-seg2 8 dsjw 4 dbrp 1
+	  gs_usb: dtseg1 1..32 dtseg2 1..16 dsjw 1..16 dbrp 1..32 dbrp_inc 1
+	  clock 160000000 
+	  re-started bus-errors arbit-lost error-warn error-pass bus-off
+	  0          0          0          0          0          0         numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 parentbus usb parentdev 1-1.1:1.0 
+    RX:  bytes  packets errors dropped  missed   mcast           
+     988498990 28807137      0       0       0       0 
+    TX:  bytes  packets errors dropped carrier collsns           
+     195109772  3048596      0      10       0       0 
+10: can1: <NOARP,UP,LOWER_UP,ECHO> mtu 72 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000
+    link/can  promiscuity 0  allmulti 0 minmtu 0 maxmtu 0 
+    can <FD> state ERROR-ACTIVE restart-ms 100 
+	  bitrate 1000000 sample-point 0.750
+	  tq 6 prop-seg 59 phase-seg1 60 phase-seg2 40 sjw 20 brp 1
+	  gs_usb: tseg1 1..256 tseg2 1..128 sjw 1..128 brp 1..512 brp_inc 1
+	  dbitrate 5000000 dsample-point 0.750
+	  dtq 6 dprop-seg 11 dphase-seg1 12 dphase-seg2 8 dsjw 4 dbrp 1
+	  gs_usb: dtseg1 1..32 dtseg2 1..16 dsjw 1..16 dbrp 1..32 dbrp_inc 1
+	  clock 160000000 
+	  re-started bus-errors arbit-lost error-warn error-pass bus-off
+	  0          0          0          0          0          0         numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 parentbus usb parentdev 1-1.2:1.0 
+    RX:  bytes  packets errors dropped  missed   mcast           
+     988500922 28807289      0       0       0       0 
+    TX:  bytes  packets errors dropped carrier collsns           
+     674967360 10546365      0       0       0       0 

@@ -1,0 +1,4 @@
+escala   0%:       0 frames/s (capturas 0, 0, 0); ocupação   0.0% (0.0–0.0); com intermission   0.0%
+escala 100%:    1955 frames/s (capturas 1950, 1959, 1956); ocupação  22.6% (22.6–22.6); com intermission  23.2%; frame (SOF→ACK) mediana 110.1 µs, 58.1–116.2
+escala 200%:    3905 frames/s (capturas 3909, 3903, 3902); ocupação  45.2% (45.2–45.2); com intermission  46.4%; frame (SOF→ACK) mediana 110.1 µs, 58.1–116.2
+escala 250%:    4880 frames/s (capturas 4879, 4884, 4877); ocupação  56.5% (56.5–56.5); com intermission  57.9%; frame (SOF→ACK) mediana 110.1 µs, 58.0–116.2

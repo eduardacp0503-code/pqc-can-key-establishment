@@ -1,0 +1,33 @@
+KEM          SIG          img                 n      p50      p99      min  verify  decaps     sign
+ML-KEM-512   Falcon-512   falcon(-Os,n100)  100    51.06    51.78    51.05    7.08   33.64   3023.2
+ML-KEM-512   Falcon-1024  falcon(-Os,n100)  100    58.68    59.39    58.67   13.11   33.64   6588.2
+ML-KEM-512   ML-DSA-44    Os(n300)          300    77.36    78.12    77.06   30.17   33.12    412.7
+ML-KEM-512   ML-DSA-65    Os(n300)          300   101.57   102.19   101.33   52.37   33.12    742.6
+ML-KEM-512   ML-DSA-87    Os(n300)          300   142.73   143.51   142.43   90.51   33.12    856.5
+ML-KEM-512   ECDSA-P256   Os(n300)          300    58.14    59.09    57.46   15.69   33.56     48.0
+ML-KEM-512   ECDSA-P384   Os(n300)          300   117.74   120.44   114.60   75.30   33.56    183.2
+ML-KEM-768   Falcon-512   falcon(-Os,n100)  100    74.88    75.59    74.86    7.53   52.12   3024.9
+ML-KEM-768   Falcon-1024  falcon(-Os,n100)  100    82.51    83.23    82.48   13.55   52.12   6588.9
+ML-KEM-768   ML-DSA-44    Os(n300)          300   102.61   103.40   102.37   30.61   53.04    414.2
+ML-KEM-768   ML-DSA-65    Os(n300)          300   126.83   127.60   126.62   52.82   53.04    713.8
+ML-KEM-768   ML-DSA-87    Os(n300)          300   168.01   168.86   167.69   90.97   53.04    899.8
+ML-KEM-768   ECDSA-P256   Os(n300)          300    81.69    82.63    80.97   15.89   51.99     48.9
+ML-KEM-768   ECDSA-P384   Os(n300)          300   141.71   144.35   138.79   75.86   51.99    184.8
+ML-KEM-1024  Falcon-512   falcon(-Os,n100)  100   106.61   107.32   106.57    7.83   76.85   3026.1
+ML-KEM-1024  Falcon-1024  falcon(-Os,n100)  100   114.23   114.94   114.19   13.85   76.85   6591.1
+ML-KEM-1024  ML-DSA-44    Os(n300)          300   134.89   135.72   134.64   31.06   78.17    415.9
+ML-KEM-1024  ML-DSA-65    Os(n300)          300   159.11   160.00   158.89   53.26   78.17    715.4
+ML-KEM-1024  ML-DSA-87    Os(n300)          300   200.25   201.20   200.01   91.38   78.17    860.1
+ML-KEM-1024  ECDSA-P256   Os(n300)          300   113.34   114.41   112.51   16.14   76.67     49.8
+ML-KEM-1024  ECDSA-P384   Os(n300)          300   173.66   176.19   169.70   76.35   76.68    186.3
+ECDH-P256    ECDSA-P256   Os(n300)          300   140.59   141.24   139.77   15.28  107.35     46.2
+ECDH-P256    ECDSA-P384   Os(n300)          300   199.77   202.32   197.23   74.44  107.35    180.2
+
+clássico ECDH-P256+ECDSA-P256 p50 = 140.59 ms
+ML-KEM mais rápidas que o clássico (p50): 15/21; mais lentas: ML-KEM-512+ML-DSA-87 (142.73), ML-KEM-768+ML-DSA-87 (168.01), ML-KEM-768+ECDSA-P384 (141.71), ML-KEM-1024+ML-DSA-65 (159.11), ML-KEM-1024+ML-DSA-87 (200.25), ML-KEM-1024+ECDSA-P384 (173.66)
+p99 < 100 ms: 7/21 -> ML-KEM-512+Falcon-512, ML-KEM-512+Falcon-1024, ML-KEM-512+ML-DSA-44, ML-KEM-512+ECDSA-P256, ML-KEM-768+Falcon-512, ML-KEM-768+Falcon-1024, ML-KEM-768+ECDSA-P256
+p99 < 70 ms: 3/21 -> ML-KEM-512+Falcon-512, ML-KEM-512+Falcon-1024, ML-KEM-512+ECDSA-P256
+p99 - p50: 0.63–2.69 ms; decaps/HS: 23–72%
+decaps maior que verify em 15/21
+decaps ML-KEM (mediana por KEM): ML-KEM-512 33.56, ML-KEM-768 52.12, ML-KEM-1024 76.85
+decaps ECDH: 107.35 ms

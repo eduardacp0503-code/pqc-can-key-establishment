@@ -1,0 +1,41 @@
+la3c off ML-KEM-1024+Falcon-1024: 10 blocos, frames FD/handshake = [73]
+la3c off ML-KEM-512+ECDSA-P384: 10 blocos, frames FD/handshake = [27]
+la3c off ML-KEM-512+ML-DSA-65: 10 blocos, frames FD/handshake = [77]
+la3c off ML-KEM-768+ECDSA-P384: 10 blocos, frames FD/handshake = [33, 38]  ** blocos descartados (FD não múltiplo de 20): [1, 8] **
+la3c on ML-KEM-1024+Falcon-1024: 10 blocos, frames FD/handshake = [73]
+la3c on ML-KEM-512+ECDSA-P384: 10 blocos, frames FD/handshake = [26, 27]  ** blocos descartados (FD não múltiplo de 20): [2, 3] **
+la3c on ML-KEM-512+ML-DSA-65: 10 blocos, frames FD/handshake = [77]  ** blocos descartados (FD não múltiplo de 20): [2, 9] **
+la3c on ML-KEM-768+ECDSA-P384: 10 blocos, frames FD/handshake = [29, 33, 34, 35, 36, 37, 38]  ** blocos descartados (FD não múltiplo de 20): [1, 2, 3, 4, 6, 9, 10] **
+
+== ML-KEM-1024 + Falcon-1024 (n = 200 sem / 200 com fundo), médias em µs [p99]
+  span_us      sem  11574.3 [ 11935.4]   com  12096.5 [ 12768.7]   Δmédia   +522.2
+  hs_bus_us    sem  10344.9 [ 10356.5]   com  10345.4 [ 10358.5]   Δmédia     +0.6
+  bg_in_us     sem      0.0 [     0.0]   com   1484.7 [  2088.3]   Δmédia  +1484.7
+  bg_block_us  sem      0.0 [     0.0]   com    177.4 [   368.6]   Δmédia   +177.4
+  ocioso_us    sem   1229.5 [  1585.7]   com    266.3 [   435.9]   Δmédia   -963.1
+  hs_us (host) sem  12325.0 [ 13261.9]   com  12832.9 [ 13856.2]   Δmédia   +507.9
+  -> Δ total +508 µs = barramento (bg_block) +177 µs (35%) + resto (host/USB) +330 µs
+== ML-KEM-512 + ECDSA-P384 (n = 200 sem / 160 com fundo), médias em µs [p99]
+  span_us      sem  11173.1 [ 11565.9]   com  11899.5 [ 12344.3]   Δmédia   +726.4
+  hs_bus_us    sem   3822.4 [  3832.3]   com   3823.3 [  3830.8]   Δmédia     +0.9
+  bg_in_us     sem      0.0 [     0.0]   com   2314.2 [  2831.2]   Δmédia  +2314.2
+  bg_block_us  sem      0.0 [     0.0]   com     82.2 [   364.8]   Δmédia    +82.2
+  ocioso_us    sem   7350.7 [  7744.9]   com   5762.1 [  6271.6]   Δmédia  -1588.7
+  hs_us (host) sem  12011.7 [ 12778.6]   com  12677.1 [ 13573.0]   Δmédia   +665.4
+  -> Δ total +665 µs = barramento (bg_block) +82 µs (12%) + resto (host/USB) +583 µs
+== ML-KEM-512 + ML-DSA-65 (n = 200 sem / 160 com fundo), médias em µs [p99]
+  span_us      sem  12036.4 [ 12513.4]   com  12537.9 [ 13161.5]   Δmédia   +501.5
+  hs_bus_us    sem  10856.3 [ 10872.2]   com  10859.7 [ 10877.9]   Δmédia     +3.4
+  bg_in_us     sem      0.0 [     0.0]   com   1414.0 [  2021.1]   Δmédia  +1414.0
+  bg_block_us  sem      0.0 [     0.0]   com    161.2 [   365.5]   Δmédia   +161.2
+  ocioso_us    sem   1180.1 [  1648.2]   com    264.3 [   311.4]   Δmédia   -915.8
+  hs_us (host) sem  12645.4 [ 13533.3]   com  13244.5 [ 14214.7]   Δmédia   +599.1
+  -> Δ total +599 µs = barramento (bg_block) +161 µs (27%) + resto (host/USB) +438 µs
+== ML-KEM-768 + ECDSA-P384 (n = 160 sem / 60 com fundo), médias em µs [p99]
+  span_us      sem  12798.2 [ 13193.8]   com  13596.8 [ 14073.0]   Δmédia   +798.6
+  hs_bus_us    sem   5374.3 [  5384.4]   com   5373.7 [  5382.8]   Δmédia     -0.6
+  bg_in_us     sem      0.0 [     0.0]   com   2534.5 [  3234.8]   Δmédia  +2534.5
+  bg_block_us  sem      0.0 [     0.0]   com     83.3 [   288.9]   Δmédia    +83.3
+  ocioso_us    sem   7423.9 [  7822.3]   com   5688.6 [  6381.0]   Δmédia  -1735.3
+  hs_us (host) sem  13671.2 [ 14404.2]   com  14480.1 [ 15494.2]   Δmédia   +808.9
+  -> Δ total +809 µs = barramento (bg_block) +83 µs (10%) + resto (host/USB) +726 µs

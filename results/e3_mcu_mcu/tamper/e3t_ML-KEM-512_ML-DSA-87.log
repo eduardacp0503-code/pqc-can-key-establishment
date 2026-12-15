@@ -1,0 +1,41 @@
+
+=== E3 (ECU1 = G431, ECU2 = G0B1): KEM=ML-KEM-512 + SIG=ML-DSA-87 | transport=FD on can0 | warm (keygen+sign fora da janela) | trials=20 | tamper=2 | tag=e3_tamper ===
+ECU2 ACK: image set 0 (0=mldsa 1=falcon 2=ecc), timer 64000000 Hz, RX filter ok, stack 133016 B
+Waiting for 20 trials (inactivity timeout 120 s)...
+ECU2 long-term ML-DSA-87 keygen: 254.090 ms
+ECU1 READY (cpu 160000000 Hz)
+  trial 1/20  status=2  hs=102.9 ms
+  trial 2/20  status=0  hs=141.6 ms
+  trial 3/20  status=2  hs=103.3 ms
+  trial 4/20  status=0  hs=141.6 ms
+  trial 5/20  status=2  hs=103.1 ms
+  trial 6/20  status=0  hs=141.7 ms
+  trial 7/20  status=2  hs=102.9 ms
+  trial 8/20  status=0  hs=141.6 ms
+  trial 9/20  status=2  hs=103.3 ms
+  trial 10/20  status=0  hs=141.6 ms
+  trial 11/20  status=2  hs=103.1 ms
+  trial 12/20  status=0  hs=141.6 ms
+  trial 13/20  status=2  hs=103.1 ms
+  trial 14/20  status=0  hs=141.5 ms
+  trial 15/20  status=2  hs=103.1 ms
+  trial 16/20  status=0  hs=141.8 ms
+  trial 17/20  status=2  hs=103.1 ms
+  trial 18/20  status=0  hs=142.3 ms
+  trial 19/20  status=2  hs=103.1 ms
+  trial 20/20  status=0  hs=141.7 ms
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)
+SS match: 10/20 trials  |  Signature verify: 10/20 trials
+MCU ECU1: clock 160000000 Hz | MCU ECU2: timer 64000000 Hz, RNG fallback (SHAKE256 DRBG, no TRNG) in 20 trials | ECU2 stack high-water 123392 B
+Long-term ML-DSA-87 keygen (ECU2, once): 254.090 ms
+
+-- successful trials (status=ok) --
+Handshake total    n=  10  min=141478  p50=141639  avg=141692  p95=142299  p99=142299  max=142299  sd=  231  (us)
+Keygen (ECU2)      n=  10  min= 23293  p50= 23306  avg= 23354  p95= 23807  p99= 23807  max= 23807  sd=  159  (us)
+Sign (ECU2)        n=  10  min=408491  p50=866967  avg=779421  p95=1295371  p99=1295371  max=1295371  sd=358164  (us)
+Verify (ECU1)      n=  10  min= 90350  p50= 90517  avg= 90505  p95= 90729  p99= 90729  max= 90729  sd=   96  (us)
+Encaps (ECU1)      n=  10  min=  4917  p50=  4922  avg=  4935  p95=  5073  p99=  5073  max=  5073  sd=   48  (us)
+Decaps (ECU2)      n=  10  min= 32008  p50= 32020  avg= 32068  p95= 32522  p99= 32522  max= 32522  sd=  159  (us)
+-- aborted trials (status=abort_verify): time from t0 to ABORT received --
+Time to abort      n=  10  min=102902  p50=103118  avg=103111  p95=103304  p99=103304  max=103304  sd=  128  (us)
+Dumped 20 trials to results/e3_mcu_mcu/tamper/e3t_ML-KEM-512_ML-DSA-87.csv

@@ -1,0 +1,135 @@
+=========================================================
+= Fuzzy confidence sweep [mode=null]
+= 2000-01-01T00:03:51+00:00
+= CSV:                  datasets/hcrl/hcrl_fuzzy.csv
+= Replayer speed:       0.001  (real-time)
+= Trials per combo:     1000
+= Timeout per recv:     100 ms
+= Replayer duration:    40000 ms
+= Combos:               15
+= Per-trial dump:       results/hybrid_fuzzy_conf_null_trials.csv
+=========================================================
+
+----- [1/15]  ML-KEM-512  +  Falcon-512  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=Falcon-512 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=Falcon-512 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [2/15]  ML-KEM-512  +  Falcon-1024  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=Falcon-1024 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=Falcon-1024 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [3/15]  ML-KEM-512  +  ML-DSA-44  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ML-DSA-44 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ML-DSA-44 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [4/15]  ML-KEM-512  +  ML-DSA-65  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ML-DSA-65 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ML-DSA-65 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [5/15]  ML-KEM-512  +  ECDSA-P256  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ECDSA-P256 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ECDSA-P256 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [6/15]  ML-KEM-768  +  Falcon-512  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=Falcon-512 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=Falcon-512 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [7/15]  ML-KEM-768  +  Falcon-1024  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=Falcon-1024 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=Falcon-1024 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [8/15]  ML-KEM-768  +  ML-DSA-44  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=ML-DSA-44 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=ML-DSA-44 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [9/15]  ML-KEM-768  +  ML-DSA-65  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=ML-DSA-65 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=ML-DSA-65 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [10/15]  ML-KEM-1024  +  Falcon-512  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=Falcon-512 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=Falcon-512 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [11/15]  ML-KEM-1024  +  Falcon-1024  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=Falcon-1024 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=Falcon-1024 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [12/15]  ML-KEM-1024  +  ML-DSA-44  [null] -----
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=ML-DSA-44 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=ML-DSA-44 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [13/15]  ECDH-P256  +  Falcon-512  [null] -----
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=Falcon-512 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=Falcon-512 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [14/15]  ECDH-P256  +  Falcon-1024  [null] -----
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=Falcon-1024 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=Falcon-1024 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+----- [15/15]  ECDH-P256  +  ML-DSA-44  [null] -----
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=ML-DSA-44 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=ML-DSA-44 | trials=1000 | timeout=100 ms | NULL CONTROL (no crypto) ===
+Completed: 1000/1000   Hung: 0/1000
+Dumped 1000 trials to results/hybrid_fuzzy_conf_null_trials.csv
+
+Done (null).
+  Log:            results/hybrid_fuzzy_conf_null.txt
+  Per-trial CSV:  results/hybrid_fuzzy_conf_null_trials.csv (15001 lines)

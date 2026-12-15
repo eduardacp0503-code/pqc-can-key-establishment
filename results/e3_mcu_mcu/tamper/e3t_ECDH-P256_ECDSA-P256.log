@@ -1,0 +1,41 @@
+
+=== E3 (ECU1 = G431, ECU2 = G0B1): KEM=ECDH-P256 + SIG=ECDSA-P256 | transport=FD on can0 | warm (keygen+sign fora da janela) | trials=20 | tamper=2 | tag=e3_tamper_uecc ===
+ECU2 ACK: image set 2 (0=mldsa 1=falcon 2=ecc), timer 64000000 Hz, RX filter ok, stack 140936 B
+Waiting for 20 trials (inactivity timeout 60 s)...
+ECU2 long-term ECDSA-P256 keygen: 39.892 ms
+ECU1 READY (cpu 160000000 Hz)
+  trial 1/20  status=2  hs=0.9 ms
+  trial 2/20  status=0  hs=139.7 ms
+  trial 3/20  status=2  hs=0.9 ms
+  trial 4/20  status=0  hs=139.4 ms
+  trial 5/20  status=2  hs=16.4 ms
+  trial 6/20  status=0  hs=139.8 ms
+  trial 7/20  status=2  hs=0.9 ms
+  trial 8/20  status=0  hs=139.9 ms
+  trial 9/20  status=2  hs=0.9 ms
+  trial 10/20  status=0  hs=139.4 ms
+  trial 11/20  status=2  hs=0.9 ms
+  trial 12/20  status=0  hs=139.1 ms
+  trial 13/20  status=2  hs=0.9 ms
+  trial 14/20  status=0  hs=139.2 ms
+  trial 15/20  status=2  hs=0.9 ms
+  trial 16/20  status=0  hs=139.8 ms
+  trial 17/20  status=2  hs=15.8 ms
+  trial 18/20  status=0  hs=139.8 ms
+  trial 19/20  status=2  hs=0.9 ms
+  trial 20/20  status=0  hs=139.5 ms
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)
+SS match: 10/20 trials  |  Signature verify: 10/20 trials
+MCU ECU1: clock 160000000 Hz | MCU ECU2: timer 64000000 Hz, RNG fallback (SHAKE256 DRBG, no TRNG) in 20 trials | ECU2 stack high-water 21344 B
+Long-term ECDSA-P256 keygen (ECU2, once): 39.892 ms
+
+-- successful trials (status=ok) --
+Handshake total    n=  10  min=139113  p50=139672  avg=139547  p95=139882  p99=139882  max=139882  sd=  272  (us)
+Keygen (ECU2)      n=  10  min= 39801  p50= 39913  avg= 39895  p95= 39991  p99= 39991  max= 39991  sd=   62  (us)
+Sign (ECU2)        n=  10  min= 44312  p50= 44486  avg= 44465  p95= 44558  p99= 44558  max= 44558  sd=   81  (us)
+Verify (ECU1)      n=  10  min= 14900  p50= 15517  avg= 15386  p95= 15663  p99= 15663  max= 15663  sd=  254  (us)
+Encaps (ECU1)      n=  10  min= 16977  p50= 16995  avg= 16990  p95= 16998  p99= 16998  max= 16998  sd=    7  (us)
+Decaps (ECU2)      n=  10  min=106048  p50=106223  avg=106202  p95=106359  p99=106359  max=106359  sd=   90  (us)
+-- aborted trials (status=abort_verify): time from t0 to ABORT received --
+Time to abort      n=  10  min=   904  p50=   908  avg=  3941  p95= 16376  p99= 16376  max= 16376  sd= 6400  (us)
+Dumped 20 trials to results/e3_mcu_mcu/tamper/e3t_ECDH-P256_ECDSA-P256.csv

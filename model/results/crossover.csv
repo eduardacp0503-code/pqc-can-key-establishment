@@ -1,0 +1,17 @@
+config,transport,KEM,SIG,frames,rate_5ms_Mbps,rate_3p5ms_Mbps
+steady,XL,ML-KEM-768,Falcon-512,3,6.36,9.83
+steady,FD,ML-KEM-768,Falcon-512,48,15.44,53.53
+steady,XL,ML-KEM-768,ML-DSA-44,4,10.15,15.95
+steady,FD,ML-KEM-768,ML-DSA-44,74,65.67,inf
+steady,XL,ML-KEM-512,Falcon-512,3,4.81,7.36
+steady,FD,ML-KEM-512,Falcon-512,37,9.15,20.2
+steady,XL,ML-KEM-768,ECDSA-P256,3,6.28,11.38
+steady,FD,ML-KEM-768,ECDSA-P256,38,16.33,330.31
+ondemand,XL,ML-KEM-768,Falcon-512,3,9.62,20.64
+ondemand,FD,ML-KEM-768,Falcon-512,48,45.33,inf
+ondemand,XL,ML-KEM-768,ML-DSA-44,4,40.14,inf
+ondemand,FD,ML-KEM-768,ML-DSA-44,74,inf,inf
+ondemand,XL,ML-KEM-512,Falcon-512,3,7.06,14.37
+ondemand,FD,ML-KEM-512,Falcon-512,37,18.28,inf
+ondemand,XL,ML-KEM-768,ECDSA-P256,3,10.17,36.97
+ondemand,FD,ML-KEM-768,ECDSA-P256,38,52.8,inf

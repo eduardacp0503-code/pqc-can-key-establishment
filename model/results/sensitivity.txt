@@ -1,0 +1,53 @@
+== 1. Bit-exact stuffing on real artifacts (CAN FD, 1/8 Mbit/s, ID 0x100-0x102) ==
+  ML-KEM-512+Falcon-512: no-stuff 3.649 | exact mean 3.798 (max 3.804) | worst-case bound 4.394 ms  -> bound exceeds exact by 13.6 %
+  ML-KEM-512+ML-DSA-44: no-stuff 6.213 | exact mean 6.434 (max 6.443) | worst-case bound 7.481 ms  -> bound exceeds exact by 14.0 %
+  ML-KEM-512+ECDSA-P256: no-stuff 2.663 | exact mean 2.774 (max 2.78) | worst-case bound 3.206 ms  -> bound exceeds exact by 13.5 %
+  ML-KEM-768+Falcon-512: no-stuff 4.734 | exact mean 4.923 (max 4.931) | worst-case bound 5.7 ms  -> bound exceeds exact by 13.6 %
+  ML-KEM-768+ML-DSA-44: no-stuff 7.298 | exact mean 7.559 (max 7.57) | worst-case bound 8.787 ms  -> bound exceeds exact by 14.0 %
+  ML-KEM-768+ECDSA-P256: no-stuff 3.748 | exact mean 3.899 (max 3.907) | worst-case bound 4.513 ms  -> bound exceeds exact by 13.6 %
+  ML-KEM-1024+Falcon-512: no-stuff 6.115 | exact mean 6.358 (max 6.371) | worst-case bound 7.362 ms  -> bound exceeds exact by 13.6 %
+  ML-KEM-1024+ML-DSA-44: no-stuff 8.679 | exact mean 8.994 (max 9.005) | worst-case bound 10.45 ms  -> bound exceeds exact by 13.9 %
+  ML-KEM-1024+ECDSA-P256: no-stuff 5.128 | exact mean 5.335 (max 5.345) | worst-case bound 6.175 ms  -> bound exceeds exact by 13.6 %
+  mean dynamic stuff bits per 64-B frame (bound 133):
+    ML-KEM-768 PK: 19.7
+    ML-KEM-768 CT: 20.4
+    Falcon-512 padded signature: 28.4 (max 103); actual length 650-661 B of 752
+    ML-DSA-44 padded signature: 19.3 (max 84); actual length 2420-2420 B of 2420
+    ECDSA-P256 padded signature: 56.5 (max 95); actual length 70-72 B of 72
+
+== 2. ISO-TP (ISO 15765-2) over CAN FD, TX_DL = 64, BS = 0 ==
+  ML-KEM-768+- 1/8: manual 4.275 ms -> ISO-TP STmin=0 us 4.49 ms (+5.0 %)
+  ML-KEM-768+- 1/8: manual 4.275 ms -> ISO-TP STmin=100 us 7.99 ms (+86.9 %)
+  ML-KEM-768+- 1/8: manual 4.275 ms -> ISO-TP STmin=1000 us 39.49 ms (+823.7 %)
+  ML-KEM-768+Falcon-512 1/8: manual 5.7 ms -> ISO-TP STmin=0 us 5.963 ms (+4.6 %)
+  ML-KEM-768+Falcon-512 1/8: manual 5.7 ms -> ISO-TP STmin=100 us 10.563 ms (+85.3 %)
+  ML-KEM-768+Falcon-512 1/8: manual 5.7 ms -> ISO-TP STmin=1000 us 51.963 ms (+811.6 %)
+  ML-KEM-768+ML-DSA-44 1/8: manual 8.787 ms -> ISO-TP STmin=0 us 9.169 ms (+4.3 %)
+  ML-KEM-768+ML-DSA-44 1/8: manual 8.787 ms -> ISO-TP STmin=100 us 16.469 ms (+87.4 %)
+  ML-KEM-768+ML-DSA-44 1/8: manual 8.787 ms -> ISO-TP STmin=1000 us 82.169 ms (+835.1 %)
+  STmin=0: increase 1.3-7.2 % over manual 64-B fragmentation
+
+== 3. Bus load: busy-period bound of the handshake burst ==
+  U=0% 1/8 ML-KEM-768+-: idle 4.28 ms | lowest-prio bound 4.51 ms | highest-prio bound 4.28 ms
+  U=0% 1/8 ML-KEM-768+Falcon-512: idle 5.7 ms | lowest-prio bound 6.06 ms | highest-prio bound 5.7 ms
+  U=30% 1/8 ML-KEM-768+-: idle 4.28 ms | lowest-prio bound 33.01 ms | highest-prio bound 8.55 ms
+  U=30% 1/8 ML-KEM-768+Falcon-512: idle 5.7 ms | lowest-prio bound 48.81 ms | highest-prio bound 11.4 ms
+  U=50% 1/8 ML-KEM-768+-: idle 4.28 ms | lowest-prio bound 61.16 ms | highest-prio bound 8.55 ms
+  U=50% 1/8 ML-KEM-768+Falcon-512: idle 5.7 ms | lowest-prio bound 90.37 ms | highest-prio bound 11.4 ms
+  U=70% 1/8 ML-KEM-768+-: idle 4.28 ms | lowest-prio bound 95.47 ms | highest-prio bound 8.55 ms
+  U=70% 1/8 ML-KEM-768+Falcon-512: idle 5.7 ms | lowest-prio bound 142.5 ms | highest-prio bound 11.4 ms
+
+== 4. Envelope for ML-KEM-768 + Falcon-512 (steady max 1.26 ms), CAN FD 1/8 ==
+  best case (no dynamic stuffing, SW cost removed): 5.40 ms
+  manuscript upper estimate (worst stuffing): 6.96 ms
+  pessimistic (ISO-TP STmin 100 us + 50 % load, lowest prio + 25 us/frame controller/driver): 97.69 ms
+  pessimistic (ISO-TP STmin 100 us + 50 % load, lowest prio + 50 us/frame controller/driver): 98.89 ms
+  pessimistic (ISO-TP STmin 100 us + 50 % load, lowest prio + 100 us/frame controller/driver): 101.29 ms
+
+== 5. Monte Carlo, random offsets (2000 trials), CAN FD 1/8, ML-KEM-768 + Falcon-512 ==
+  U=30% lowest  priority: wire p50 8.07, p99 9.50, max 9.97 ms (idle 5.70 ms)
+  U=30% highest priority: wire p50 5.70, p99 5.81, max 5.82 ms (idle 5.70 ms)
+  U=50% lowest  priority: wire p50 11.40, p99 14.55, max 15.84 ms (idle 5.70 ms)
+  U=50% highest priority: wire p50 5.70, p99 5.82, max 5.82 ms (idle 5.70 ms)
+  U=70% lowest  priority: wire p50 18.59, p99 25.62, max 28.14 ms (idle 5.70 ms)
+  U=70% highest priority: wire p50 5.73, p99 5.82, max 5.82 ms (idle 5.70 ms)

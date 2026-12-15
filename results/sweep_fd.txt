@@ -1,0 +1,77 @@
+
+=== ML-KEM-512 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 800 B (13 frames)  |  CT 768 B (12 frames)  |  payload/frame=64 B
+
+=== ML-KEM-512 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 800 B (13 frames)  |  CT 768 B (12 frames)  |  payload/frame=64 B
+SS match: 20/20 trials
+
+Handshake total    n= 20  min=  513  p50=  574  avg=  575  p95=  636  max=  636  sd=  27  (us)
+Encaps (ECU1)      n= 20  min=   90  p50=   90  avg=   92  p95=  129  max=  129  sd=   8  (us)
+Decaps (ECU2)      n= 20  min=   98  p50=   99  avg=  100  p95=  124  max=  124  sd=   5  (us)
+
+=== ML-KEM-768 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 1184 B (19 frames)  |  CT 1088 B (17 frames)  |  payload/frame=64 B
+
+=== ML-KEM-768 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 1184 B (19 frames)  |  CT 1088 B (17 frames)  |  payload/frame=64 B
+SS match: 20/20 trials
+
+Handshake total    n= 20  min=  778  p50=  824  avg=  845  p95= 1135  max= 1135  sd=  82  (us)
+Encaps (ECU1)      n= 20  min=  133  p50=  134  avg=  138  p95=  166  max=  166  sd=  10  (us)
+Decaps (ECU2)      n= 20  min=  147  p50=  148  avg=  151  p95=  179  max=  179  sd=   7  (us)
+
+=== ML-KEM-1024 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 1568 B (25 frames)  |  CT 1568 B (25 frames)  |  payload/frame=64 B
+
+=== ML-KEM-1024 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 1568 B (25 frames)  |  CT 1568 B (25 frames)  |  payload/frame=64 B
+SS match: 20/20 trials
+
+Handshake total    n= 20  min=  979  p50= 1131  avg= 1113  p95= 1202  max= 1202  sd=  62  (us)
+Encaps (ECU1)      n= 20  min=  191  p50=  193  avg=  195  p95=  229  max=  229  sd=   8  (us)
+Decaps (ECU2)      n= 20  min=  213  p50=  214  avg=  216  p95=  246  max=  246  sd=   7  (us)
+
+=== HQC-128 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 2249 B (36 frames)  |  CT 4433 B (70 frames)  |  payload/frame=64 B
+
+=== HQC-128 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 2249 B (36 frames)  |  CT 4433 B (70 frames)  |  payload/frame=64 B
+SS match: 20/20 trials
+
+Handshake total    n= 20  min=362912  p50=363042  avg=363630  p95=368685  max=368685  sd=1695  (us)
+Encaps (ECU1)      n= 20  min=137642  p50=137708  avg=138270  p95=143455  max=143455  sd=1718  (us)
+Decaps (ECU2)      n= 20  min=223853  p50=223936  avg=223942  p95=224139  max=224139  sd=  74  (us)
+
+=== HQC-192 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 4522 B (71 frames)  |  CT 8978 B (141 frames)  |  payload/frame=64 B
+
+=== HQC-192 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 4522 B (71 frames)  |  CT 8978 B (141 frames)  |  payload/frame=64 B
+SS match: 20/20 trials
+
+Handshake total    n= 20  min=1073153  p50=1073348  avg=1073376  p95=1073825  max=1073825  sd= 165  (us)
+Encaps (ECU1)      n= 20  min=419338  p50=419394  avg=419391  p95=419451  max=419451  sd=  38  (us)
+Decaps (ECU2)      n= 20  min=651583  p50=651653  avg=651672  p95=651950  max=651950  sd=  84  (us)
+
+=== HQC-256 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 7245 B (114 frames)  |  CT 14421 B (226 frames)  |  payload/frame=64 B
+
+=== HQC-256 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 7245 B (114 frames)  |  CT 14421 B (226 frames)  |  payload/frame=64 B
+SS match: 20/20 trials
+
+Handshake total    n= 20  min=1983336  p50=1983756  avg=1983811  p95=1984750  max=1984750  sd= 326  (us)
+Encaps (ECU1)      n= 20  min=770503  p50=770712  avg=770719  p95=771016  max=771016  sd= 127  (us)
+Decaps (ECU2)      n= 20  min=1208899  p50=1209135  avg=1209162  p95=1209591  max=1209591  sd= 147  (us)
+
+=== BIKE-L1 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 1541 B (25 frames)  |  CT 1573 B (25 frames)  |  payload/frame=64 B
+
+=== BIKE-L1 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 1541 B (25 frames)  |  CT 1573 B (25 frames)  |  payload/frame=64 B
+SS match: 20/20 trials
+
+Handshake total    n= 20  min=87592  p50=87906  avg=88868  p95=93061  max=93061  sd=2102  (us)
+Encaps (ECU1)      n= 20  min= 5226  p50= 5243  avg= 5306  p95= 5860  max= 5860  sd= 160  (us)
+Decaps (ECU2)      n= 20  min=81430  p50=81495  avg=82424  p95=86606  max=86606  sd=1934  (us)

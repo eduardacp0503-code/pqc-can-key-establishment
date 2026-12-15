@@ -1,0 +1,504 @@
+maude tool: 'maude'
+ checking version: WARNING:
+
+ 'maude --version' returned unsupported version '3.2'
+ Please install one of the following versions of Maude: 2.7.1, 3.0, 3.1, 3.2.1, 3.2.2, 3.3, 3.3.1, 3.4, 3.5
+
+Detailed results from testing 'maude'
+ command: maude --version
+ stdin:   
+ stdout:  3.2
+
+ stderr:  
+ checking installation: OK.
+[Theory PQCAN_v2_preannounced] Theory loaded
+[Theory PQCAN_v2_preannounced] Theory translated
+[Theory PQCAN_v2_preannounced] Derivation checks started
+[Theory PQCAN_v2_preannounced] Derivation checks ended
+[Theory PQCAN_v2_preannounced] Theory closed
+[Saturating Sources] Step 1 (Max 5)
+[Saturating Sources] Done
+theory PQCAN_v2_preannounced begin
+
+// Function signature and definition of the equational theory E
+
+builtins: natural-numbers
+functions: fst/1, h/1, kemdec/2, kemenc/2, pair/2, pk/1, pkk/1, sign/2,
+           snd/1, true/0, verify/3
+equations:
+    fst(<x.1, x.2>) = x.1,
+    kemdec(sk, kemenc(pkk(sk), k)) = k,
+    snd(<x.1, x.2>) = x.2,
+    verify(sign(x.1, x.2), x.1, pk(x.2)) = true
+
+
+
+
+
+
+
+
+
+
+
+restriction Eq:
+  "∀ x y #i. (Eq( x, y ) @ #i) ⇒ (x = y)"
+  // safety formula
+
+restriction Smaller:
+  "∀ x y #i. (Smaller( x, y ) @ #i) ⇒ (x ⊏ y)"
+  // safety formula
+
+restriction OneR:
+  "∀ R #i #j. ((OneR( R ) @ #i) ∧ (OneR( R ) @ #j)) ⇒ (#i = #j)"
+  // safety formula
+
+restriction OneI:
+  "∀ I R #i #j. ((OneI( I, R ) @ #i) ∧ (OneI( I, R ) @ #j)) ⇒ (#i = #j)"
+  // safety formula
+
+rule (modulo E) Register_R:
+   [ Fr( ~ltk ) ]
+  --[ OneR( $R ) ]->
+   [ !Ltk( $R, ~ltk ), !Pk( $R, pk(~ltk) ), RCtr( $R, %1 ), Out( pk(~ltk) )
+   ]
+
+  /* has exactly the trivial AC variant */
+
+rule (modulo E) R_Announce:
+   [ RCtr( $R, %e ), Fr( ~esk ), !Ltk( $R, ~ltk ) ]
+  --[ Announce( $R, %e ) ]->
+   [
+   RCtr( $R, (%e%+%1) ),
+   REph( $R, %e, ~esk, sign(<'ANN', $R, %e, pkk(~esk)>, ~ltk) ),
+   Out( <<'ANN', $R, %e, pkk(~esk)>, sign(<'ANN', $R, %e, pkk(~esk)>, ~ltk)>
+   )
+   ]
+
+  // loop breaker: [0]
+  /* has exactly the trivial AC variant */
+
+rule (modulo E) I_Start:
+   [ !Pk( $R, pkR ) ] --[ OneI( $I, $R ) ]-> [ ILast( $I, $R, 'none' ) ]
+
+  /* has exactly the trivial AC variant */
+
+rule (modulo E) I_Request_first:
+   [
+   ILast( $I, $R, 'none' ), !Pk( $R, pkR ), In( <<'ANN', $R, %e, epk>, s> ),
+   Fr( ~k ), Fr( ~n )
+   ]
+  --[
+  Eq( verify(s, <'ANN', $R, %e, epk>, pkR), true ),
+  IRunning( $I, $R, %e,
+            h(<'s', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)
+  )
+  ]->
+   [
+   ILast( $I, $R, %e ),
+   IWait( $I, $R, %e, ~k,
+          h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>),
+          h(<'s', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)
+   ),
+   Out( <$I, ~n, kemenc(epk, ~k), 
+         h(<'c1', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)>
+   )
+   ]
+
+  /*
+  rule (modulo AC) I_Request_first:
+     [
+     ILast( $I, $R, 'none' ), !Pk( $R, pkR ), In( <<'ANN', $R, %e, epk>, s> ),
+     Fr( ~k ), Fr( ~n )
+     ]
+    --[
+    Eq( z, true ),
+    IRunning( $I, $R, %e,
+              h(<'s', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)
+    )
+    ]->
+     [
+     ILast( $I, $R, %e ),
+     IWait( $I, $R, %e, ~k,
+            h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>),
+            h(<'s', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)
+     ),
+     Out( <$I, ~n, kemenc(epk, ~k), 
+           h(<'c1', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)>
+     )
+     ]
+    variants (modulo AC)
+    1. $R    = $R.21
+       epk   = epk.24
+       pkR   = pkR.25
+       s     = s.26
+       z     = verify(s.26, <'ANN', $R.21, %e.27, epk.24>, pkR.25)
+       %e    = %e.27
+    
+    2. $R    = $R.55
+       epk   = epk.58
+       pkR   = pk(x.107)
+       s     = sign(<'ANN', $R.55, %e.61, epk.58>, x.107)
+       z     = true
+       %e    = %e.61
+  */
+
+rule (modulo E) I_Request_next:
+   [
+   ILast( $I, $R, %l ), !Pk( $R, pkR ), In( <<'ANN', $R, %e, epk>, s> ),
+   Fr( ~k ), Fr( ~n )
+   ]
+  --[
+  Eq( verify(s, <'ANN', $R, %e, epk>, pkR), true ), Smaller( %l, %e ),
+  IRunning( $I, $R, %e,
+            h(<'s', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)
+  )
+  ]->
+   [
+   ILast( $I, $R, %e ),
+   IWait( $I, $R, %e, ~k,
+          h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>),
+          h(<'s', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)
+   ),
+   Out( <$I, ~n, kemenc(epk, ~k), 
+         h(<'c1', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)>
+   )
+   ]
+
+  // loop breaker: [0]
+  /*
+  rule (modulo AC) I_Request_next:
+     [
+     ILast( $I, $R, %l ), !Pk( $R, pkR ), In( <<'ANN', $R, %e, epk>, s> ),
+     Fr( ~k ), Fr( ~n )
+     ]
+    --[
+    Eq( z, true ), Smaller( %l, %e ),
+    IRunning( $I, $R, %e,
+              h(<'s', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)
+    )
+    ]->
+     [
+     ILast( $I, $R, %e ),
+     IWait( $I, $R, %e, ~k,
+            h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>),
+            h(<'s', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)
+     ),
+     Out( <$I, ~n, kemenc(epk, ~k), 
+           h(<'c1', ~k, h(<<'ANN', $R, %e, epk>, s, $I, ~n, kemenc(epk, ~k)>)>)>
+     )
+     ]
+    variants (modulo AC)
+    1. $R    = $R.21
+       epk   = epk.24
+       pkR   = pkR.25
+       s     = s.26
+       z     = verify(s.26, <'ANN', $R.21, %e.27, epk.24>, pkR.25)
+       %e    = %e.27
+    
+    2. $R    = $R.43
+       epk   = epk.46
+       pkR   = pk(x.83)
+       s     = sign(<'ANN', $R.43, %e.49, epk.46>, x.83)
+       z     = true
+       %e    = %e.49
+    // loop breaker: [0]
+  */
+
+rule (modulo E) R_Respond:
+   [ REph( $R, %e, ~esk, sig ), In( <I, n, ct, t1> ) ]
+  --[
+  Eq( t1,
+      h(<'c1', kemdec(~esk, ct), h(<<'ANN', $R, %e, pkk(~esk)>, sig, I, n, ct>)
+        >)
+  ),
+  RAccept( $R, I, %e,
+           h(<'s', kemdec(~esk, ct), h(<<'ANN', $R, %e, pkk(~esk)>, sig, I, n, ct>)
+             >),
+           h(<<'ANN', $R, %e, pkk(~esk)>, sig, I, n, ct>)
+  )
+  ]->
+   [
+   !Used( $R, %e, ~esk ),
+   Out( h(<'c2', kemdec(~esk, ct), 
+           h(<<'ANN', $R, %e, pkk(~esk)>, sig, I, n, ct>)>)
+   )
+   ]
+
+  /*
+  rule (modulo AC) R_Respond:
+     [ REph( $R, %e, ~esk, sig ), In( <I, n, ct, t1> ) ]
+    --[
+    Eq( t1, h(<'c1', z, h(<<'ANN', $R, %e, pkk(~esk)>, sig, I, n, ct>)>) ),
+    RAccept( $R, I, %e,
+             h(<'s', z, h(<<'ANN', $R, %e, pkk(~esk)>, sig, I, n, ct>)>),
+             h(<<'ANN', $R, %e, pkk(~esk)>, sig, I, n, ct>)
+    )
+    ]->
+     [
+     !Used( $R, %e, ~esk ),
+     Out( h(<'c2', z, h(<<'ANN', $R, %e, pkk(~esk)>, sig, I, n, ct>)>) )
+     ]
+    variants (modulo AC)
+    1. ~esk  = ~esk.14
+       ct    = ct.16
+       z     = kemdec(~esk.14, ct.16)
+    
+    2. ~esk  = ~esk.20
+       ct    = kemenc(pkk(~esk.20), z.28)
+       z     = z.28
+  */
+
+rule (modulo E) I_Finish:
+   [ IWait( $I, $R, %e, ~k, tr, ks ), In( t2 ) ]
+  --[ Eq( t2, h(<'c2', ~k, tr>) ), IAccept( $I, $R, %e, ks, tr ) ]->
+   [ ]
+
+  /* has exactly the trivial AC variant */
+
+rule (modulo E) Reveal_Ltk:
+   [ !Ltk( $R, ltk ) ] --[ RevLtk( $R ) ]-> [ Out( ltk ) ]
+
+  /* has exactly the trivial AC variant */
+
+rule (modulo E) Reveal_Eph:
+   [ !Used( $R, %e, esk ) ] --[ RevEph( $R, %e ) ]-> [ Out( esk ) ]
+
+  /* has exactly the trivial AC variant */
+
+lemma executable:
+  exists-trace
+  "∃ I R e ks tr #i.
+    ((IAccept( I, R, e, ks, tr ) @ #i) ∧ (¬(∃ A #j. RevLtk( A ) @ #j))) ∧
+    (¬(∃ A e2 #j. RevEph( A, e2 ) @ #j))"
+/*
+guarded formula characterizing all satisfying traces:
+"∃ I R e ks tr #i.
+  (IAccept( I, R, e, ks, tr ) @ #i)
+ ∧
+  (∀ A #j. (RevLtk( A ) @ #j) ⇒ ⊥) ∧
+  (∀ A e2 #j. (RevEph( A, e2 ) @ #j) ⇒ ⊥)"
+*/
+by sorry
+
+lemma key_secrecy:
+  all-traces
+  "∀ I R e ks tr #i.
+    (IAccept( I, R, e, ks, tr ) @ #i) ⇒
+    (((¬(∃ #k. K( ks ) @ #k)) ∨ (∃ #j. (RevLtk( R ) @ #j) ∧ (#j < #i))) ∨
+     (∃ #j. RevEph( R, e ) @ #j))"
+/*
+guarded formula characterizing all counter-examples:
+"∃ I R e ks tr #i.
+  (IAccept( I, R, e, ks, tr ) @ #i)
+ ∧
+  (∃ #k. (K( ks ) @ #k)) ∧
+  (∀ #j. (RevLtk( R ) @ #j) ⇒ ¬(#j < #i)) ∧
+  (∀ #j. (RevEph( R, e ) @ #j) ⇒ ⊥)"
+*/
+by sorry
+
+lemma injective_agreement:
+  all-traces
+  "∀ I R e ks tr #i.
+    (IAccept( I, R, e, ks, tr ) @ #i) ⇒
+    ((((∃ #j. (RAccept( R, I, e, ks, tr ) @ #j) ∧ (#j < #i)) ∧
+       (¬(∃ I2 R2 e2 #i2.
+           (IAccept( I2, R2, e2, ks, tr ) @ #i2) ∧ (¬(#i2 = #i))))) ∨
+      (∃ #j. (RevLtk( R ) @ #j) ∧ (#j < #i))) ∨
+     (∃ #j. RevEph( R, e ) @ #j))"
+/*
+guarded formula characterizing all counter-examples:
+"∃ I R e ks tr #i.
+  (IAccept( I, R, e, ks, tr ) @ #i)
+ ∧
+  (((∀ #j. (RAccept( R, I, e, ks, tr ) @ #j) ⇒ ¬(#j < #i)) ∨
+    (∃ I2 R2 e2 #i2. (IAccept( I2, R2, e2, ks, tr ) @ #i2) ∧ ¬(#i2 = #i)))) ∧
+  (∀ #j. (RevLtk( R ) @ #j) ⇒ ¬(#j < #i)) ∧
+  (∀ #j. (RevEph( R, e ) @ #j) ⇒ ⊥)"
+*/
+simplify
+solve( (∀ #j. (RAccept( $R, $I, %e, ks, tr ) @ #j) ⇒ ¬(#j < #i))  ∥
+       (∃ I2 R2 e2 #i2. (IAccept( I2, R2, e2, ks, tr ) @ #i2) ∧ ¬(#i2 = #i)) )
+  case case_1
+  solve( IWait( $I, $R, %e, ~k, tr, ks ) ▶₀ #i )
+    case I_Request_first
+    solve( !KU( sign(<'ANN', $R, %e, epk>, ~ltk) ) @ #vk.9 )
+      case R_Announce
+      solve( !KU( h(<'c2', ~k, 
+                     h(<<'ANN', $R, %e, pkk(~esk)>, sign(<'ANN', $R, %e, pkk(~esk)>, ~ltk), 
+                        $I, ~n, kemenc(pkk(~esk), ~k)>)
+                    >)
+             ) @ #vk.1 )
+        case R_Respond
+        by contradiction /* from formulas */
+      next
+        case c_h
+        solve( !KU( ~k ) @ #vk.13 )
+          case I_Request_first
+          solve( !KU( ~esk ) @ #vk.15 )
+            case Reveal_Eph
+            by contradiction /* from formulas */
+          qed
+        qed
+      qed
+    next
+      case c_sign
+      solve( !KU( ~ltk ) @ #vk.10 )
+        case Reveal_Ltk
+        by contradiction /* from formulas */
+      qed
+    qed
+  next
+    case I_Request_next
+    solve( !KU( sign(<'ANN', $R, %e, epk>, ~ltk) ) @ #vk.9 )
+      case R_Announce
+      solve( !KU( h(<'c2', ~k, 
+                     h(<<'ANN', $R, %e, pkk(~esk)>, sign(<'ANN', $R, %e, pkk(~esk)>, ~ltk), 
+                        $I, ~n, kemenc(pkk(~esk), ~k)>)
+                    >)
+             ) @ #vk.1 )
+        case R_Respond
+        by contradiction /* from formulas */
+      next
+        case c_h
+        solve( !KU( ~k ) @ #vk.13 )
+          case I_Request_next
+          solve( !KU( ~esk ) @ #vk.15 )
+            case Reveal_Eph
+            by contradiction /* from formulas */
+          qed
+        qed
+      qed
+    next
+      case c_sign
+      solve( !KU( ~ltk ) @ #vk.10 )
+        case Reveal_Ltk
+        by contradiction /* from formulas */
+      qed
+    qed
+  qed
+next
+  case case_2
+  solve( (#i2 < #i)  ∥ (#i < #i2) )
+    case case_1
+    solve( IWait( $I, $R, %e, ~k, tr, ks ) ▶₀ #i )
+      case I_Request_first
+      solve( IWait( $I.1, $R.1, %e.1, ~k.1,
+                    h(<<'ANN', $R, %e, epk>, sign(<'ANN', $R, %e, epk>, ~ltk), $I, ~n, 
+                       kemenc(epk, ~k)>),
+                    h(<'s', ~k, 
+                       h(<<'ANN', $R, %e, epk>, sign(<'ANN', $R, %e, epk>, ~ltk), $I, ~n, 
+                          kemenc(epk, ~k)>)
+                      >)
+             ) ▶₀ #i2 )
+        case I_Request_first
+        by contradiction /* cyclic */
+      qed
+    next
+      case I_Request_next
+      solve( IWait( $I.1, $R.1, %e.1, ~k.1,
+                    h(<<'ANN', $R, %e, epk>, sign(<'ANN', $R, %e, epk>, ~ltk), $I, ~n, 
+                       kemenc(epk, ~k)>),
+                    h(<'s', ~k, 
+                       h(<<'ANN', $R, %e, epk>, sign(<'ANN', $R, %e, epk>, ~ltk), $I, ~n, 
+                          kemenc(epk, ~k)>)
+                      >)
+             ) ▶₀ #i2 )
+        case I_Request_next
+        by contradiction /* cyclic */
+      qed
+    qed
+  next
+    case case_2
+    solve( IWait( $I, $R, %e, ~k, tr, ks ) ▶₀ #i )
+      case I_Request_first
+      solve( IWait( $I.1, $R.1, %e.1, ~k.1,
+                    h(<<'ANN', $R, %e, epk>, sign(<'ANN', $R, %e, epk>, ~ltk), $I, ~n, 
+                       kemenc(epk, ~k)>),
+                    h(<'s', ~k, 
+                       h(<<'ANN', $R, %e, epk>, sign(<'ANN', $R, %e, epk>, ~ltk), $I, ~n, 
+                          kemenc(epk, ~k)>)
+                      >)
+             ) ▶₀ #i2 )
+        case I_Request_first
+        by contradiction /* cyclic */
+      qed
+    next
+      case I_Request_next
+      solve( IWait( $I.1, $R.1, %e.1, ~k.1,
+                    h(<<'ANN', $R, %e, epk>, sign(<'ANN', $R, %e, epk>, ~ltk), $I, ~n, 
+                       kemenc(epk, ~k)>),
+                    h(<'s', ~k, 
+                       h(<<'ANN', $R, %e, epk>, sign(<'ANN', $R, %e, epk>, ~ltk), $I, ~n, 
+                          kemenc(epk, ~k)>)
+                      >)
+             ) ▶₀ #i2 )
+        case I_Request_next
+        by contradiction /* cyclic */
+      qed
+    qed
+  qed
+qed
+
+lemma no_epoch_replay:
+  all-traces
+  "∀ I R e k1 k2 #i #j.
+    ((IRunning( I, R, e, k1 ) @ #i) ∧ (IRunning( I, R, e, k2 ) @ #j)) ⇒
+    (#i = #j)"
+/*
+guarded formula characterizing all counter-examples:
+"∃ I R e k1 k2 #i #j.
+  (IRunning( I, R, e, k1 ) @ #i) ∧ (IRunning( I, R, e, k2 ) @ #j)
+ ∧
+  ¬(#i = #j)"
+*/
+by sorry
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* All wellformedness checks were successful. */
+
+/*
+Generated from:
+Tamarin version 1.10.0
+Maude version 3.2 (unsupported)
+Git revision: cb62c305f8c8b8c1e664152aa33c95b7b8d5ef32, branch: master
+Compiled at: 2024-10-30 11:11:02.432289291 UTC
+*/
+
+end
+
+==============================================================================
+summary of summaries:
+
+analyzed: pqcan_v2.spthy
+
+  processing time: 1.57s
+  
+  executable (exists-trace): analysis incomplete (1 steps)
+  key_secrecy (all-traces): analysis incomplete (1 steps)
+  injective_agreement (all-traces): verified (30 steps)
+  no_epoch_replay (all-traces): analysis incomplete (1 steps)
+
+==============================================================================

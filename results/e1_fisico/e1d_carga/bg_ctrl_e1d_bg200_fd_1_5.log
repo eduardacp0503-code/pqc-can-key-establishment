@@ -1,0 +1,23 @@
+=== Applying isolation ===
+  stopped: cron
+  stopped: systemd-timesyncd
+  stopped: wpa_supplicant
+  governor: performance on all cores
+  vcan0: up, MTU=72
+  WARNING: MTU is 72, expected 2060 for CAN XL.
+    fix with: ip link set vcan0 down && ip link set vcan0 mtu 2060 && ip link set vcan0 up
+
+State saved to /tmp/isolate_state/ — run './isolate.sh --restore' to undo.
+bg start scale=200 2025-06-26T14:58:43+00:00
+bg stop 2025-06-26T15:20:23+00:00
+ (1750949923.478869)  can1  7F1   [8]  01 C8 00 00 00 00 00 00
+=== Restoring previous state ===
+  started: cron
+  started: systemd-timesyncd
+  started: wpa_supplicant
+  /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor -> performance
+  /sys/devices/system/cpu/cpu1/cpufreq/scaling_governor -> performance
+  /sys/devices/system/cpu/cpu2/cpufreq/scaling_governor -> performance
+  /sys/devices/system/cpu/cpu3/cpufreq/scaling_governor -> performance
+restored.
+E1D_LOAD_DONE e1d_bg200_fd_1_5 2025-06-26T15:20:24+00:00

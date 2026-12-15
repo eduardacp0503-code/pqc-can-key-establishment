@@ -1,0 +1,62 @@
+== 1. Per-frame bit counts vs. Linux include/linux/can/length.h ==
+  CAN FD  8 B: no stuffing 126 bits, worst 147 bits
+  CAN FD 16 B: no stuffing 190 bits, worst 227 bits
+  CAN FD 64 B: no stuffing 579 bits, worst 712 bits
+  manuscript: '579-712 bits per 64-B frame'  -> reproduced exactly
+  64-B frame, 1/5 Mbit/s, worst stuffing: 169.60 us (no stuffing 139.80 us)
+  64-B frame, 1/8 Mbit/s, worst stuffing: 118.75 us (no stuffing 98.62 us)
+  Independent reconstruction: ~118 us (1/8) and 169 us (1/5); manuscript cites 170 us at 1/5 vs 164 us in Lee et al.
+
+== 2. Frame counts (64-B CAN FD fragments; 2048-B CAN XL frames) ==
+  ML-KEM-768 + None: FD/XL frames (36, 2)  (Fig. 4 legend: 36/2) OK
+  ECDH-P256 + None: FD/XL frames (4, 2)  (Fig. 4 legend: 4/2) OK
+  ML-KEM-768 + Falcon-512: FD/XL frames (48, 3)  (Fig. 4 legend: 48/3) OK
+  ML-KEM-768 + ML-DSA-44: FD/XL frames (74, 4)  (Fig. 4 legend: 74/4) OK
+  ECDH-P256 + Falcon-512: FD/XL frames (16, 3)  (Fig. 4 legend: 16/3) OK
+  ECDH-P256 + ECDSA-P256: FD/XL frames (6, 3)  (Fig. 4 legend: 6/3) OK
+  bytes ML-KEM-768+Falcon-512: 3026 (reference: 3026)
+  bytes ML-KEM-768+ML-DSA-44: 4694 (reference: 4694)
+  bytes ML-KEM-512+Falcon-512: 2322 (reference: 2322)
+
+== 3. Table 8 reproduced from Table 6 maxima ==
+  FD 1/5 : 100ms 24/24 [OK]  20ms 19-20/12-13 [differs (paper 19-20/13)]  10ms 5/3 [OK]  5ms 0/0 [OK]
+  FD 1/8 : 100ms 24/24 [OK]  20ms 22/16-19 [OK]  10ms 8-10/6-7 [OK]  5ms 0-2/0 [OK]
+  XL 10  : 100ms 24/24 [OK]  20ms 24/21 [OK]  10ms 20/13 [OK]  5ms 9/3-4 [OK]
+  XL 20  : 100ms 24/24 [OK]  20ms 24/21 [OK]  10ms 21/16 [OK]  5ms 17-18/7 [OK]
+  proc FD: 24/24  24/21  21/18  17/11
+  proc XL: 24/24  24/21  21/18  18/13
+
+== 4. Spot checks of quoted estimates ==
+  ML-KEM-512+Falcon-512 FD 1/8: 4.94-5.39 ms (paper 4.9-5.4)
+  ML-KEM-512+ECDSA-P256 FD 1/8: 4.94-5.28 ms (paper 4.9-5.3)
+  ML-KEM-768+Falcon-512 FD 1/8 upper: 6.96 ms (paper 7.0)
+  ECDH-P256+Falcon-512 FD 1/8 upper: 3.75 ms (paper 3.8)
+  pre-sent key path, ML-KEM-768 CT, FD 1/8: wire 2.02 ms + 17x12 us SW = 2.22 ms + Encaps/Decaps (paper total 2.6 ms)
+  ... 1/5: wire 2.88 ms (paper total 3.4 ms)
+
+== 5. Minimum data-phase rate to meet 5 / 3.5 ms (upper estimate, 1 Mbit/s arb.) ==
+  steady   XL ML-KEM-768+Falcon-512 [3 fr., 3026 B]: 5 ms -> 6.4, 3.5 ms -> 9.8 Mbit/s
+  steady   FD ML-KEM-768+Falcon-512 [48 fr., 3026 B]: 5 ms -> 15.4, 3.5 ms -> 53.5 Mbit/s
+  steady   XL ML-KEM-768+ML-DSA-44 [4 fr., 4694 B]: 5 ms -> 10.1, 3.5 ms -> 16.0 Mbit/s
+  steady   FD ML-KEM-768+ML-DSA-44 [74 fr., 4694 B]: 5 ms -> 65.7, 3.5 ms -> inf Mbit/s
+  steady   XL ML-KEM-512+Falcon-512 [3 fr., 2322 B]: 5 ms -> 4.8, 3.5 ms -> 7.4 Mbit/s
+  steady   FD ML-KEM-512+Falcon-512 [37 fr., 2322 B]: 5 ms -> 9.1, 3.5 ms -> 20.2 Mbit/s
+  steady   XL ML-KEM-768+ECDSA-P256 [3 fr., 2346 B]: 5 ms -> 6.3, 3.5 ms -> 11.4 Mbit/s
+  steady   FD ML-KEM-768+ECDSA-P256 [38 fr., 2346 B]: 5 ms -> 16.3, 3.5 ms -> 330.3 Mbit/s
+  ondemand XL ML-KEM-768+Falcon-512 [3 fr., 3026 B]: 5 ms -> 9.6, 3.5 ms -> 20.6 Mbit/s
+  ondemand FD ML-KEM-768+Falcon-512 [48 fr., 3026 B]: 5 ms -> 45.3, 3.5 ms -> inf Mbit/s
+  ondemand XL ML-KEM-768+ML-DSA-44 [4 fr., 4694 B]: 5 ms -> 40.1, 3.5 ms -> inf Mbit/s
+  ondemand FD ML-KEM-768+ML-DSA-44 [74 fr., 4694 B]: 5 ms -> inf, 3.5 ms -> inf Mbit/s
+  ondemand XL ML-KEM-512+Falcon-512 [3 fr., 2322 B]: 5 ms -> 7.1, 3.5 ms -> 14.4 Mbit/s
+  ondemand FD ML-KEM-512+Falcon-512 [37 fr., 2322 B]: 5 ms -> 18.3, 3.5 ms -> inf Mbit/s
+  ondemand XL ML-KEM-768+ECDSA-P256 [3 fr., 2346 B]: 5 ms -> 10.2, 3.5 ms -> 37.0 Mbit/s
+  ondemand FD ML-KEM-768+ECDSA-P256 [38 fr., 2346 B]: 5 ms -> 52.8, 3.5 ms -> inf Mbit/s
+
+== 6. Verdict robustness: slack to each budget vs. 0.53 ms inter-campaign spread ==
+  192 (config x transport x rate x combination) cells; indeterminate within +-0.53 ms: 100 ms: 0, 20 ms: 10, 10 ms: 15, 5 ms: 13
+  5 ms, steady   FD  8 Mbit/s: meets 0, indeterminate 2, misses 22
+  5 ms, steady   XL 10 Mbit/s: meets 8, indeterminate 4, misses 12
+  5 ms, steady   XL 20 Mbit/s: meets 16, indeterminate 2, misses 6
+  5 ms, ondemand FD  8 Mbit/s: meets 0, indeterminate 0, misses 24
+  5 ms, ondemand XL 10 Mbit/s: meets 2, indeterminate 2, misses 20
+  5 ms, ondemand XL 20 Mbit/s: meets 6, indeterminate 3, misses 15

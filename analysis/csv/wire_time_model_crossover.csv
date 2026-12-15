@@ -1,0 +1,89 @@
+config,group,transport,stat,stuffing,nominal_mbps,n_frames,req_data_mbps_5ms,req_data_mbps_3p5ms,floor_ms
+ML-KEM-768,KEM-only,CAN FD,avg_us,no_stuff,0.5,36,9.91,39.93,3.005
+ML-KEM-768,KEM-only,CAN FD,avg_us,no_stuff,1.0,36,6.43,12.55,1.925
+ML-KEM-768,KEM-only,CAN FD,avg_us,worst_stuff,0.5,36,14.3,117.91,3.293
+ML-KEM-768,KEM-only,CAN FD,avg_us,worst_stuff,1.0,36,8.33,17.06,2.069
+ML-KEM-768,KEM-only,CAN FD,max_us,no_stuff,0.5,36,11.59,96.41,3.295
+ML-KEM-768,KEM-only,CAN FD,max_us,no_stuff,1.0,36,7.1,15.38,2.215
+ML-KEM-768,KEM-only,CAN FD,max_us,worst_stuff,0.5,36,17.23,inf,3.583
+ML-KEM-768,KEM-only,CAN FD,max_us,worst_stuff,1.0,36,9.24,21.39,2.359
+ECDH-P256,KEM-only,CAN FD,avg_us,no_stuff,0.5,2,inf,inf,5.218
+ECDH-P256,KEM-only,CAN FD,avg_us,no_stuff,1.0,2,inf,inf,5.158
+ECDH-P256,KEM-only,CAN FD,avg_us,worst_stuff,0.5,2,inf,inf,5.234
+ECDH-P256,KEM-only,CAN FD,avg_us,worst_stuff,1.0,2,inf,inf,5.166
+ECDH-P256,KEM-only,CAN FD,max_us,no_stuff,0.5,2,inf,inf,5.833
+ECDH-P256,KEM-only,CAN FD,max_us,no_stuff,1.0,2,inf,inf,5.773
+ECDH-P256,KEM-only,CAN FD,max_us,worst_stuff,0.5,2,inf,inf,5.849
+ECDH-P256,KEM-only,CAN FD,max_us,worst_stuff,1.0,2,inf,inf,5.781
+ML-KEM-768 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,no_stuff,0.5,48,42.37,inf,4.378
+ML-KEM-768 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,no_stuff,1.0,48,12.78,46.89,2.938
+ML-KEM-768 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,worst_stuff,0.5,48,136.74,inf,4.762
+ML-KEM-768 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,worst_stuff,1.0,48,17.4,87.96,3.13
+ML-KEM-768 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,no_stuff,0.5,48,58.3,inf,4.548
+ML-KEM-768 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,no_stuff,1.0,48,13.93,67.22,3.108
+ML-KEM-768 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,worst_stuff,0.5,48,478.59,inf,4.932
+ML-KEM-768 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,worst_stuff,1.0,48,19.14,162.72,3.3
+ML-KEM-768 + ML-DSA-44,Hybrid 4x8 (FD),CAN FD,avg_us,no_stuff,0.5,74,inf,inf,6.43
+ML-KEM-768 + ML-DSA-44,Hybrid 4x8 (FD),CAN FD,avg_us,no_stuff,1.0,74,51.43,inf,4.21
+ML-KEM-768 + ML-DSA-44,Hybrid 4x8 (FD),CAN FD,avg_us,worst_stuff,0.5,74,inf,inf,7.022
+ML-KEM-768 + ML-DSA-44,Hybrid 4x8 (FD),CAN FD,avg_us,worst_stuff,1.0,74,101.56,inf,4.506
+ML-KEM-768 + ML-DSA-44,Hybrid 4x8 (FD),CAN FD,max_us,no_stuff,0.5,74,inf,inf,6.824
+ML-KEM-768 + ML-DSA-44,Hybrid 4x8 (FD),CAN FD,max_us,no_stuff,1.0,74,102.59,inf,4.604
+ML-KEM-768 + ML-DSA-44,Hybrid 4x8 (FD),CAN FD,max_us,worst_stuff,0.5,74,inf,inf,7.416
+ML-KEM-768 + ML-DSA-44,Hybrid 4x8 (FD),CAN FD,max_us,worst_stuff,1.0,74,501.72,inf,4.9
+ML-KEM-512 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,no_stuff,0.5,37,12.16,118.79,3.329
+ML-KEM-512 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,no_stuff,1.0,37,7.3,15.86,2.219
+ML-KEM-512 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,worst_stuff,0.5,37,18.24,inf,3.625
+ML-KEM-512 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,worst_stuff,1.0,37,9.53,22.14,2.367
+ML-KEM-512 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,no_stuff,0.5,37,14.65,inf,3.613
+ML-KEM-512 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,no_stuff,1.0,37,8.13,20.37,2.503
+ML-KEM-512 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,worst_stuff,0.5,37,22.99,inf,3.909
+ML-KEM-512 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,worst_stuff,1.0,37,10.68,29.55,2.651
+ECDH-P256 + ECDSA-P256,Hybrid 4x8 (FD),CAN FD,avg_us,no_stuff,0.5,6,1.64,6.41,2.986
+ECDH-P256 + ECDSA-P256,Hybrid 4x8 (FD),CAN FD,avg_us,no_stuff,1.0,6,1.5,4.75,2.806
+ECDH-P256 + ECDSA-P256,Hybrid 4x8 (FD),CAN FD,avg_us,worst_stuff,0.5,6,2.07,8.73,3.034
+ECDH-P256 + ECDSA-P256,Hybrid 4x8 (FD),CAN FD,avg_us,worst_stuff,1.0,6,1.87,6.07,2.83
+ECDH-P256 + ECDSA-P256,Hybrid 4x8 (FD),CAN FD,max_us,no_stuff,0.5,6,7.3,inf,4.549
+ECDH-P256 + ECDSA-P256,Hybrid 4x8 (FD),CAN FD,max_us,no_stuff,1.0,6,5.22,inf,4.369
+ECDH-P256 + ECDSA-P256,Hybrid 4x8 (FD),CAN FD,max_us,worst_stuff,0.5,6,10.09,inf,4.597
+ECDH-P256 + ECDSA-P256,Hybrid 4x8 (FD),CAN FD,max_us,worst_stuff,1.0,6,6.7,inf,4.393
+ECDH-P256 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,no_stuff,0.5,16,4.13,14.03,2.874
+ECDH-P256 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,no_stuff,1.0,16,3.37,7.94,2.394
+ECDH-P256 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,worst_stuff,0.5,16,5.43,21.78,3.002
+ECDH-P256 + Falcon-512,Hybrid 4x8 (FD),CAN FD,avg_us,worst_stuff,1.0,16,4.27,10.41,2.458
+ECDH-P256 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,no_stuff,0.5,16,4.6,21.53,3.092
+ECDH-P256 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,no_stuff,1.0,16,3.68,9.89,2.612
+ECDH-P256 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,worst_stuff,0.5,16,6.09,38.74,3.22
+ECDH-P256 + Falcon-512,Hybrid 4x8 (FD),CAN FD,max_us,worst_stuff,1.0,16,4.67,13.17,2.676
+ML-KEM-768,KEM-only,CAN XL,avg_us,no_stuff,0.5,2,4.47,6.69,0.474
+ML-KEM-768,KEM-only,CAN XL,avg_us,no_stuff,1.0,2,4.41,6.54,0.406
+ML-KEM-768,KEM-only,CAN XL,avg_us,worst_stuff,0.5,2,4.48,6.72,0.486
+ML-KEM-768,KEM-only,CAN XL,avg_us,worst_stuff,1.0,2,4.41,6.56,0.412
+ML-KEM-768,KEM-only,CAN XL,max_us,no_stuff,0.5,2,4.56,6.89,0.56
+ML-KEM-768,KEM-only,CAN XL,max_us,no_stuff,1.0,2,4.49,6.73,0.492
+ML-KEM-768,KEM-only,CAN XL,max_us,worst_stuff,0.5,2,4.57,6.91,0.572
+ML-KEM-768,KEM-only,CAN XL,max_us,worst_stuff,1.0,2,4.5,6.74,0.498
+ML-KEM-768 + Falcon-512,Hybrid 3x3 (XL),CAN XL,avg_us,no_stuff,0.5,3,8.19,15.01,1.701
+ML-KEM-768 + Falcon-512,Hybrid 3x3 (XL),CAN XL,avg_us,no_stuff,1.0,3,7.94,14.21,1.599
+ML-KEM-768 + Falcon-512,Hybrid 3x3 (XL),CAN XL,avg_us,worst_stuff,0.5,3,8.23,15.16,1.719
+ML-KEM-768 + Falcon-512,Hybrid 3x3 (XL),CAN XL,avg_us,worst_stuff,1.0,3,7.96,14.27,1.608
+ML-KEM-768 + Falcon-512,Hybrid 3x3 (XL),CAN XL,max_us,no_stuff,0.5,3,9.71,21.08,2.219
+ML-KEM-768 + Falcon-512,Hybrid 3x3 (XL),CAN XL,max_us,no_stuff,1.0,3,9.37,19.53,2.117
+ML-KEM-768 + Falcon-512,Hybrid 3x3 (XL),CAN XL,max_us,worst_stuff,0.5,3,9.77,21.38,2.237
+ML-KEM-768 + Falcon-512,Hybrid 3x3 (XL),CAN XL,max_us,worst_stuff,1.0,3,9.4,19.66,2.126
+ML-KEM-768 + ML-DSA-44,Hybrid 3x3 (XL),CAN XL,avg_us,no_stuff,0.5,4,10.27,16.27,0.93
+ML-KEM-768 + ML-DSA-44,Hybrid 3x3 (XL),CAN XL,avg_us,no_stuff,1.0,4,9.94,15.45,0.794
+ML-KEM-768 + ML-DSA-44,Hybrid 3x3 (XL),CAN XL,avg_us,worst_stuff,0.5,4,10.33,16.42,0.954
+ML-KEM-768 + ML-DSA-44,Hybrid 3x3 (XL),CAN XL,avg_us,worst_stuff,1.0,4,9.97,15.52,0.806
+ML-KEM-768 + ML-DSA-44,Hybrid 3x3 (XL),CAN XL,max_us,no_stuff,0.5,4,10.51,16.86,1.02
+ML-KEM-768 + ML-DSA-44,Hybrid 3x3 (XL),CAN XL,max_us,no_stuff,1.0,4,10.16,15.98,0.884
+ML-KEM-768 + ML-DSA-44,Hybrid 3x3 (XL),CAN XL,max_us,worst_stuff,0.5,4,10.57,17.02,1.044
+ML-KEM-768 + ML-DSA-44,Hybrid 3x3 (XL),CAN XL,max_us,worst_stuff,1.0,4,10.19,16.06,0.896
+ML-KEM-768 + ECDSA-P256,Hybrid 3x3 (XL),CAN XL,avg_us,no_stuff,0.5,3,6.57,12.36,1.799
+ML-KEM-768 + ECDSA-P256,Hybrid 3x3 (XL),CAN XL,avg_us,no_stuff,1.0,3,6.36,11.66,1.697
+ML-KEM-768 + ECDSA-P256,Hybrid 3x3 (XL),CAN XL,avg_us,worst_stuff,0.5,3,6.6,12.49,1.817
+ML-KEM-768 + ECDSA-P256,Hybrid 3x3 (XL),CAN XL,avg_us,worst_stuff,1.0,3,6.38,11.72,1.706
+ML-KEM-768 + ECDSA-P256,Hybrid 3x3 (XL),CAN XL,max_us,no_stuff,0.5,3,11.54,65.29,3.178
+ML-KEM-768 + ECDSA-P256,Hybrid 3x3 (XL),CAN XL,max_us,no_stuff,1.0,3,10.93,49.58,3.076
+ML-KEM-768 + ECDSA-P256,Hybrid 3x3 (XL),CAN XL,max_us,worst_stuff,0.5,3,11.65,69.15,3.196
+ML-KEM-768 + ECDSA-P256,Hybrid 3x3 (XL),CAN XL,max_us,worst_stuff,1.0,3,10.98,50.66,3.085

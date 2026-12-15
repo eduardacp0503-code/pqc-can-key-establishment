@@ -1,0 +1,18 @@
+scenario,version,signature,outcome,count,runs
+S1 honest,v2,ML-DSA-44,success,100,100
+S1 honest,v1,ML-DSA-44,success,100,100
+S2 PK substitution (MITM),v2,ML-DSA-44,abort:signature,100,100
+S2 PK substitution (MITM),v1,ML-DSA-44,attacker-key/verify=False,100,100
+S3 replay of old announcement,v2,ML-DSA-44,abort:stale-epoch,100,100
+S3 replay of old offer,v1,ML-DSA-44,accepted-replay/verify=True,100,100
+S4 replay of session request,v2,ML-DSA-44,abort:unknown-or-used-epoch,100,100
+S5 ciphertext bit flip,v2,ML-DSA-44,abort:key-confirmation,100,100
+S5 ciphertext bit flip,v1,ML-DSA-44,silent-mismatch,100,100
+S6 single injected fragment (random),v1,ML-DSA-44,success,539,100
+S6 single injected fragment (random),v1,ML-DSA-44,verify-fail+encaps-rejected,461,100
+"S6 injected fragment, random",v2,ML-DSA-44,success,1000,100
+"S6 injected fragment, targeted header",v2,ML-DSA-44,attempt-abort:ann-reassembly,20,100
+"S6 injected fragment, targeted header",v2,ML-DSA-44,success,980,100
+"S6 injected fragment, targeted header",v2,ML-DSA-44,success-after-retry,20,100
+frames_per_handshake,v1,ML-DSA-44,frames,74,1
+frames_per_handshake,v2,ML-DSA-44,frames,79,1

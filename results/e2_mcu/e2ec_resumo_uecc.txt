@@ -1,0 +1,22 @@
+E2, ECC no MCU: micro-ecc v2.1 × mbedTLS 3.6.8, sem fundo, 500/comb. ms p50. Fontes e2uc_trials.csv, e2ec_trials.csv
+ML-KEM-512 + ECDSA-P256: ok 500/500 | hs 25.73 (p99 26.34) vs mbed 308.08 | verify 15.66 vs 297.99 | encaps 4.92 vs 4.92
+ML-KEM-512 + ECDSA-P384: ok 500/500 | hs 85.57 (p99 88.19) vs mbed 636.50 | verify 75.55 vs 626.46 | encaps 4.92 vs 4.92
+ML-KEM-768 + ECDSA-P256: ok 500/500 | hs 30.86 (p99 31.55) vs mbed 313.10 | verify 15.91 vs 298.11 | encaps 8.24 vs 8.24
+ML-KEM-768 + ECDSA-P384: ok 500/500 | hs 90.86 (p99 93.35) vs mbed 641.80 | verify 75.98 vs 626.84 | encaps 8.24 vs 8.24
+ML-KEM-1024 + ECDSA-P256: ok 500/500 | hs 38.01 (p99 38.81) vs mbed 320.35 | verify 16.14 vs 298.48 | encaps 12.90 vs 12.90
+ML-KEM-1024 + ECDSA-P384: ok 500/500 | hs 98.20 (p99 100.62) vs mbed 649.12 | verify 76.42 vs 627.30 | encaps 12.90 vs 12.90
+ECDH-P256 + ECDSA-P256: ok 500/500 | hs 34.94 (p99 35.52) vs mbed 569.58 | verify 15.29 vs 297.50 | encaps 16.99 vs 269.41
+ECDH-P256 + ECDSA-P384: ok 500/500 | hs 94.32 (p99 97.04) vs mbed 897.76 | verify 74.68 vs 625.69 | encaps 16.99 vs 269.41
+ECDH-P256 + ML-DSA-44: ok 500/500 | hs 54.10 (p99 54.29) vs mbed 306.54 | verify 29.27 vs 29.29 | encaps 16.99 vs 269.42
+ECDH-P256 + ML-DSA-65: ok 500/500 | hs 78.32 (p99 78.57) vs mbed 330.76 | verify 51.48 vs 51.50 | encaps 16.99 vs 269.41
+ECDH-P256 + ML-DSA-87: ok 500/500 | hs 119.51 (p99 119.86) vs mbed 371.96 | verify 89.62 vs 89.66 | encaps 16.99 vs 269.42
+ECDH-P256 + Falcon-512: ok 500/500 | hs 27.29 (p99 27.39) vs mbed 279.72 | verify 6.20 vs 6.20 | encaps 16.99 vs 269.41
+ECDH-P256 + Falcon-1024: ok 500/500 | hs 34.92 (p99 35.01) vs mbed 287.35 | verify 12.22 vs 12.22 | encaps 16.99 vs 269.42
+
+Adulteração (1 em cada 2 tentativas):
+### tamper ML-KEM-512 ECDSA-P256
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)
+### tamper ML-KEM-512 ECDSA-P384
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)
+### tamper ECDH-P256 ECDSA-P256
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)

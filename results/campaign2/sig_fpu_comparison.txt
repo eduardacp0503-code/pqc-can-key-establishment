@@ -1,0 +1,221 @@
+=========================================================
+= Signature sweep: HW-FPU vs soft-FPU
+= 2026-10-02T19:16:44+00:00
+= Trials per configuration: 200
+=========================================================
+
+### Falcon-512  (Level 1, PQC)
+### ---------------------------------------
+
+----- HW-FPU baseline -----
+=== Falcon-512 ===
+Public key:  897 B
+Secret key:  1281 B
+Signature:   649-659 B  (variable, max 752 B)
+CAN FD frames:  PK=15  Sig=11
+CAN XL frames:  PK=1  Sig=1
+Verify success: 100/100
+
+Keypair gen     n=100  min=  29148  p50=  36004  avg=  39225  p95=  67040  max=  88651  sd= 11435  (us)
+Sign            n=100  min=   1191  p50=   1212  avg=   1214  p95=   1233  max=   1373  sd=    19  (us)
+Verify          n=100  min=    215  p50=    216  avg=    216  p95=    227  max=    230  sd=     3  (us)
+
+----- Soft-FPU (no NEON) -----
+=== Falcon-512 ===
+Public key:  897 B
+Secret key:  1281 B
+Signature:   651-661 B  (variable, max 752 B)
+CAN FD frames:  PK=15  Sig=11
+CAN XL frames:  PK=1  Sig=1
+Verify success: 100/100
+
+Keypair gen     n=100  min=  29147  p50=  36145  avg=  40479  p95=  63721  max=  93313  sd= 12293  (us)
+Sign            n=100  min=   1186  p50=   1209  avg=   1211  p95=   1228  max=   1292  sd=    12  (us)
+Verify          n=100  min=    215  p50=    216  avg=    216  p95=    227  max=    227  sd=     3  (us)
+
+### ML-DSA-44  (Level 1, PQC)
+### ---------------------------------------
+
+----- HW-FPU baseline -----
+=== ML-DSA-44 ===
+Public key:  1312 B
+Secret key:  2560 B
+Signature:   2420 B  (fixed)
+CAN FD frames:  PK=21  Sig=38
+CAN XL frames:  PK=1  Sig=2
+Verify success: 100/100
+
+Keypair gen     n=100  min=    266  p50=    274  avg=    278  p95=    295  max=    509  sd=    24  (us)
+Sign            n=100  min=    372  p50=    612  avg=    776  p95=   1677  max=   2415  sd=   425  (us)
+Verify          n=100  min=    260  p50=    261  avg=    261  p95=    275  max=    281  sd=     4  (us)
+
+----- Soft-FPU (no NEON) -----
+=== ML-DSA-44 ===
+Public key:  1312 B
+Secret key:  2560 B
+Signature:   2420 B  (fixed)
+CAN FD frames:  PK=21  Sig=38
+CAN XL frames:  PK=1  Sig=2
+Verify success: 100/100
+
+Keypair gen     n=100  min=    268  p50=    275  avg=    276  p95=    291  max=    301  sd=     5  (us)
+Sign            n=100  min=    370  p50=    580  avg=    775  p95=   2160  max=   4610  sd=   648  (us)
+Verify          n=100  min=    260  p50=    261  avg=    261  p95=    262  max=    281  sd=     3  (us)
+
+### ECDSA-P256  (Level 1, classical)
+### ---------------------------------------
+
+----- HW-FPU baseline -----
+=== ECDSA-P256 (classical) ===
+Signature: 70-72 B (ASN.1 DER, variable)
+CAN FD frames: Sig=2  |  CAN XL frames: Sig=1
+Verify success: 100/100
+
+Keypair gen     n=100  min=    259  p50=    261  avg=    262  p95=    275  max=    295  sd=     5  (us)
+Sign            n=100  min=    226  p50=    227  avg=    237  p95=    243  max=   1175  sd=    94  (us)
+Verify          n=100  min=    588  p50=    590  avg=    595  p95=    610  max=    764  sd=    20  (us)
+
+----- Soft-FPU (no NEON) -----
+=== ECDSA-P256 (classical) ===
+Signature: 70-72 B (ASN.1 DER, variable)
+CAN FD frames: Sig=2  |  CAN XL frames: Sig=1
+Verify success: 100/100
+
+Keypair gen     n=100  min=    258  p50=    261  avg=    263  p95=    277  max=    313  sd=     7  (us)
+Sign            n=100  min=    226  p50=    227  avg=    238  p95=    248  max=   1160  sd=    93  (us)
+Verify          n=100  min=    588  p50=    590  avg=    596  p95=    610  max=    774  sd=    23  (us)
+
+### ML-DSA-65  (Level 3, PQC)
+### ---------------------------------------
+
+----- HW-FPU baseline -----
+=== ML-DSA-65 ===
+Public key:  1952 B
+Secret key:  4032 B
+Signature:   3309 B  (fixed)
+CAN FD frames:  PK=31  Sig=52
+CAN XL frames:  PK=1  Sig=2
+Verify success: 100/100
+
+Keypair gen     n=100  min=    458  p50=    459  avg=    461  p95=    474  max=    481  sd=     5  (us)
+Sign            n=100  min=    570  p50=    981  avg=   1181  p95=   2787  max=   4325  sd=   714  (us)
+Verify          n=100  min=    426  p50=    427  avg=    431  p95=    441  max=    625  sd=    20  (us)
+
+----- Soft-FPU (no NEON) -----
+=== ML-DSA-65 ===
+Public key:  1952 B
+Secret key:  4032 B
+Signature:   3309 B  (fixed)
+CAN FD frames:  PK=31  Sig=52
+CAN XL frames:  PK=1  Sig=2
+Verify success: 100/100
+
+Keypair gen     n=100  min=    458  p50=    460  avg=    461  p95=    474  max=    482  sd=     5  (us)
+Sign            n=100  min=    569  p50=    892  avg=   1166  p95=   2576  max=   3215  sd=   666  (us)
+Verify          n=100  min=    427  p50=    428  avg=    430  p95=    445  max=    489  sd=     8  (us)
+
+### Falcon-1024  (Level 3, PQC)
+### ---------------------------------------
+
+----- HW-FPU baseline -----
+=== Falcon-1024 ===
+Public key:  1793 B
+Secret key:  2305 B
+Signature:   1263-1276 B  (variable, max 1462 B)
+CAN FD frames:  PK=29  Sig=20
+CAN XL frames:  PK=1  Sig=1
+Verify success: 100/100
+
+Keypair gen     n=100  min=  87394  p50= 104015  avg= 113991  p95= 171838  max= 214723  sd= 27196  (us)
+Sign            n=100  min=   2460  p50=   2484  avg=   2486  p95=   2514  max=   2596  sd=    17  (us)
+Verify          n=100  min=    414  p50=    415  avg=    416  p95=    427  max=    453  sd=     5  (us)
+
+----- Soft-FPU (no NEON) -----
+=== Falcon-1024 ===
+Public key:  1793 B
+Secret key:  2305 B
+Signature:   1263-1278 B  (variable, max 1462 B)
+CAN FD frames:  PK=29  Sig=20
+CAN XL frames:  PK=1  Sig=1
+Verify success: 100/100
+
+Keypair gen     n=100  min=  87402  p50=  97077  avg= 106479  p95= 157625  max= 276639  sd= 28060  (us)
+Sign            n=100  min=   2461  p50=   2494  avg=   2494  p95=   2520  max=   2627  sd=    19  (us)
+Verify          n=100  min=    414  p50=    416  avg=    417  p95=    429  max=    439  sd=     4  (us)
+
+### ECDSA-P384  (Level 3, classical)
+### ---------------------------------------
+
+----- HW-FPU baseline -----
+=== ECDSA-P384 (classical) ===
+Signature: 102-104 B (ASN.1 DER, variable)
+CAN FD frames: Sig=2  |  CAN XL frames: Sig=1
+Verify success: 100/100
+
+Keypair gen     n=100  min=   7139  p50=   7158  avg=   7163  p95=   7185  max=   7528  sd=    38  (us)
+Sign            n=100  min=   7360  p50=   7381  avg=   7390  p95=   7399  max=   8325  sd=    95  (us)
+Verify          n=100  min=   5773  p50=   5874  avg=   5874  p95=   5940  max=   6004  sd=    39  (us)
+
+----- Soft-FPU (no NEON) -----
+=== ECDSA-P384 (classical) ===
+Signature: 102-104 B (ASN.1 DER, variable)
+CAN FD frames: Sig=2  |  CAN XL frames: Sig=1
+Verify success: 100/100
+
+Keypair gen     n=100  min=   7131  p50=   7159  avg=   7160  p95=   7183  max=   7221  sd=    14  (us)
+Sign            n=100  min=   7349  p50=   7377  avg=   7388  p95=   7403  max=   8395  sd=   102  (us)
+Verify          n=100  min=   5807  p50=   5882  avg=   5882  p95=   5939  max=   5993  sd=    33  (us)
+
+### ML-DSA-87  (Level 5, PQC)
+### ---------------------------------------
+
+----- HW-FPU baseline -----
+=== ML-DSA-87 ===
+Public key:  2592 B
+Secret key:  4896 B
+Signature:   4627 B  (fixed)
+CAN FD frames:  PK=41  Sig=73
+CAN XL frames:  PK=2  Sig=3
+Verify success: 100/100
+
+Keypair gen     n=100  min=    764  p50=    776  avg=    780  p95=    792  max=    943  sd=    21  (us)
+Sign            n=100  min=    935  p50=   1381  avg=   1471  p95=   2431  max=   3369  sd=   525  (us)
+Verify          n=100  min=    735  p50=    736  avg=    739  p95=    754  max=    756  sd=     6  (us)
+
+----- Soft-FPU (no NEON) -----
+=== ML-DSA-87 ===
+Public key:  2592 B
+Secret key:  4896 B
+Signature:   4627 B  (fixed)
+CAN FD frames:  PK=41  Sig=73
+CAN XL frames:  PK=2  Sig=3
+Verify success: 100/100
+
+Keypair gen     n=100  min=    762  p50=    776  avg=    777  p95=    794  max=    811  sd=     8  (us)
+Sign            n=100  min=    929  p50=   1372  avg=   1564  p95=   3061  max=   4950  sd=   719  (us)
+Verify          n=100  min=    733  p50=    735  avg=    740  p95=    750  max=   1091  sd=    35  (us)
+
+### ECDSA-P521  (Level 5, classical)
+### ---------------------------------------
+
+----- HW-FPU baseline -----
+=== ECDSA-P521 (classical) ===
+Signature: 137-139 B (ASN.1 DER, variable)
+CAN FD frames: Sig=3  |  CAN XL frames: Sig=1
+Verify success: 100/100
+
+Keypair gen     n=100  min=  17195  p50=  17243  avg=  17249  p95=  17305  max=  17586  sd=    46  (us)
+Sign            n=100  min=  17930  p50=  17981  avg=  17993  p95=  18053  max=  18912  sd=    97  (us)
+Verify          n=100  min=  13479  p50=  13684  avg=  13686  p95=  13788  max=  13812  sd=    66  (us)
+
+----- Soft-FPU (no NEON) -----
+=== ECDSA-P521 (classical) ===
+Signature: 137-139 B (ASN.1 DER, variable)
+CAN FD frames: Sig=3  |  CAN XL frames: Sig=1
+Verify success: 100/100
+
+Keypair gen     n=100  min=  17192  p50=  17254  avg=  17258  p95=  17329  max=  17506  sd=    44  (us)
+Sign            n=100  min=  17920  p50=  17991  avg=  18001  p95=  18050  max=  18892  sd=    95  (us)
+Verify          n=100  min=  13515  p50=  13703  avg=  13701  p95=  13794  max=  13833  sd=    59  (us)
+
+Done. Results in results/sig_fpu_comparison.txt

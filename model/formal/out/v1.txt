@@ -1,0 +1,311 @@
+maude tool: 'maude'
+ checking version: WARNING:
+
+ 'maude --version' returned unsupported version '3.2'
+ Please install one of the following versions of Maude: 2.7.1, 3.0, 3.1, 3.2.1, 3.2.2, 3.3, 3.3.1, 3.4, 3.5
+
+Detailed results from testing 'maude'
+ command: maude --version
+ stdin:   
+ stdout:  3.2
+
+ stderr:  
+ checking installation: OK.
+[Theory PQCAN_v1_as_measured] Theory loaded
+[Theory PQCAN_v1_as_measured] Theory translated
+[Theory PQCAN_v1_as_measured] Derivation checks started
+[Theory PQCAN_v1_as_measured] Derivation checks ended
+[Theory PQCAN_v1_as_measured] Theory closed
+[Saturating Sources] Step 1 (Max 5)
+[Saturating Sources] Done
+theory PQCAN_v1_as_measured begin
+
+// Function signature and definition of the equational theory E
+
+functions: fst/1, h/1, kemdec/2, kemenc/2, pair/2, pk/1, pkk/1, sign/2,
+           snd/1, true/0, verify/3
+equations:
+    fst(<x.1, x.2>) = x.1,
+    kemdec(sk, kemenc(pkk(sk), k)) = k,
+    snd(<x.1, x.2>) = x.2,
+    verify(sign(x.1, x.2), x.1, pk(x.2)) = true
+
+
+
+
+
+
+
+
+
+restriction Eq:
+  "∀ x y #i. (Eq( x, y ) @ #i) ⇒ (x = y)"
+  // safety formula
+
+restriction OneR:
+  "∀ R #i #j. ((OneR( R ) @ #i) ∧ (OneR( R ) @ #j)) ⇒ (#i = #j)"
+  // safety formula
+
+rule (modulo E) Register_R:
+   [ Fr( ~ltk ) ]
+  --[ OneR( $R ) ]->
+   [ !Ltk( $R, ~ltk ), !Pk( $R, pk(~ltk) ), Out( pk(~ltk) ) ]
+
+  /* has exactly the trivial AC variant */
+
+rule (modulo E) R_Offer:
+   [ Fr( ~esk ), !Ltk( $R, ~ltk ) ]
+  --[ Offer( $R, pkk(~esk) ) ]->
+   [ REph( $R, ~esk ), Out( <pkk(~esk), sign(pkk(~esk), ~ltk)> ) ]
+
+  /* has exactly the trivial AC variant */
+
+rule (modulo E) I_Encaps_A:
+   [ !Pk( $R, pkR ), In( <epk, s> ), Fr( ~k ) ]
+  --[ VerifyResult( verify(s, epk, pkR) ), IAcceptA( $I, $R, epk, h(~k) )
+  ]->
+   [ Out( kemenc(epk, ~k) ) ]
+
+  /*
+  rule (modulo AC) I_Encaps_A:
+     [ !Pk( $R, pkR ), In( <epk, s> ), Fr( ~k ) ]
+    --[ VerifyResult( z ), IAcceptA( $I, $R, epk, h(~k) ) ]->
+     [ Out( kemenc(epk, ~k) ) ]
+    variants (modulo AC)
+    1. epk   = epk.8
+       pkR   = pkR.8
+       s     = s.8
+       z     = verify(s.8, epk.8, pkR.8)
+    
+    2. epk   = x.8
+       pkR   = pk(x.9)
+       s     = sign(x.8, x.9)
+       z     = true
+  */
+
+rule (modulo E) I_Encaps_B:
+   [ !Pk( $R, pkR ), In( <epk, s> ), Fr( ~k ) ]
+  --[ Eq( verify(s, epk, pkR), true ), IAcceptB( $I, $R, epk, h(~k) ) ]->
+   [ Out( kemenc(epk, ~k) ) ]
+
+  /*
+  rule (modulo AC) I_Encaps_B:
+     [ !Pk( $R, pkR ), In( <epk, s> ), Fr( ~k ) ]
+    --[ Eq( z, true ), IAcceptB( $I, $R, epk, h(~k) ) ]->
+     [ Out( kemenc(epk, ~k) ) ]
+    variants (modulo AC)
+    1. epk   = epk.8
+       pkR   = pkR.8
+       s     = s.8
+       z     = verify(s.8, epk.8, pkR.8)
+    
+    2. epk   = x.8
+       pkR   = pk(x.9)
+       s     = sign(x.8, x.9)
+       z     = true
+  */
+
+rule (modulo E) R_Decaps:
+   [ REph( $R, ~esk ), In( ct ) ]
+  --[ RAccept( $R, pkk(~esk), h(kemdec(~esk, ct)) ) ]->
+   [ !Used( $R, pkk(~esk), ~esk ) ]
+
+  /*
+  rule (modulo AC) R_Decaps:
+     [ REph( $R, ~esk ), In( ct ) ]
+    --[ RAccept( $R, pkk(~esk), h(z) ) ]->
+     [ !Used( $R, pkk(~esk), ~esk ) ]
+    variants (modulo AC)
+    1. ~esk  = ~esk.5
+       ct    = ct.5
+       z     = kemdec(~esk.5, ct.5)
+    
+    2. ~esk  = ~x.5
+       ct    = kemenc(pkk(~x.5), x.6)
+       z     = x.6
+  */
+
+rule (modulo E) Reveal_Ltk:
+   [ !Ltk( $R, ltk ) ] --[ RevLtk( $R ) ]-> [ Out( ltk ) ]
+
+  /* has exactly the trivial AC variant */
+
+rule (modulo E) Reveal_Eph:
+   [ !Used( $R, epk, esk ) ] --[ RevEph( $R, epk ) ]-> [ Out( esk ) ]
+
+  /* has exactly the trivial AC variant */
+
+lemma secrecy_variant_A:
+  all-traces
+  "∀ I R epk ks #i.
+    (IAcceptA( I, R, epk, ks ) @ #i) ⇒
+    (((¬(∃ #k. K( ks ) @ #k)) ∨ (∃ #j. RevLtk( R ) @ #j)) ∨
+     (∃ #j. RevEph( R, epk ) @ #j))"
+/*
+guarded formula characterizing all counter-examples:
+"∃ I R epk ks #i.
+  (IAcceptA( I, R, epk, ks ) @ #i)
+ ∧
+  (∃ #k. (K( ks ) @ #k)) ∧
+  (∀ #j. (RevLtk( R ) @ #j) ⇒ ⊥) ∧
+  (∀ #j. (RevEph( R, epk ) @ #j) ⇒ ⊥)"
+*/
+simplify
+solve( !Pk( $R, pkR ) ▶₀ #i )
+  case Register_R
+  solve( splitEqs(0) )
+    case split_case_1
+    solve( !KU( h(~k) ) @ #vk.3 )
+      case c_h
+      solve( !KU( ~k ) @ #vk.4 )
+        case I_Encaps_A
+        solve( !KU( pkk(sk) ) @ #vk.3 )
+          case c_pkk
+          SOLVED // trace found
+        qed
+      qed
+    qed
+  qed
+qed
+
+lemma secrecy_variant_B:
+  all-traces
+  "∀ I R epk ks #i.
+    (IAcceptB( I, R, epk, ks ) @ #i) ⇒
+    (((¬(∃ #k. K( ks ) @ #k)) ∨ (∃ #j. RevLtk( R ) @ #j)) ∨
+     (∃ #j. RevEph( R, epk ) @ #j))"
+/*
+guarded formula characterizing all counter-examples:
+"∃ I R epk ks #i.
+  (IAcceptB( I, R, epk, ks ) @ #i)
+ ∧
+  (∃ #k. (K( ks ) @ #k)) ∧
+  (∀ #j. (RevLtk( R ) @ #j) ⇒ ⊥) ∧
+  (∀ #j. (RevEph( R, epk ) @ #j) ⇒ ⊥)"
+*/
+simplify
+solve( !Pk( $R, pk(x) ) ▶₀ #i )
+  case Register_R
+  solve( !KU( h(~k) ) @ #vk.3 )
+    case c_h
+    solve( !KU( ~k ) @ #vk.4 )
+      case I_Encaps_B
+      solve( !KU( sign(pkk(sk), ~ltk) ) @ #vk.4 )
+        case R_Offer
+        solve( !KU( ~esk ) @ #vk.5 )
+          case Reveal_Eph
+          by contradiction /* from formulas */
+        qed
+      next
+        case c_sign
+        solve( !KU( ~ltk ) @ #vk.6 )
+          case Reveal_Ltk
+          by contradiction /* from formulas */
+        qed
+      qed
+    qed
+  qed
+qed
+
+lemma agreement_variant_B:
+  all-traces
+  "∀ I R epk ks #i.
+    (IAcceptB( I, R, epk, ks ) @ #i) ⇒
+    ((∃ #j. RAccept( R, epk, ks ) @ #j) ∨ (∃ #j. RevLtk( R ) @ #j))"
+/*
+guarded formula characterizing all counter-examples:
+"∃ I R epk ks #i.
+  (IAcceptB( I, R, epk, ks ) @ #i)
+ ∧
+  (∀ #j. (RAccept( R, epk, ks ) @ #j) ⇒ ⊥) ∧
+  (∀ #j. (RevLtk( R ) @ #j) ⇒ ⊥)"
+*/
+simplify
+solve( !Pk( $R, pk(x) ) ▶₀ #i )
+  case Register_R
+  solve( !KU( sign(epk, ~ltk) ) @ #vk.2 )
+    case R_Offer
+    solve( !KU( pkk(~esk) ) @ #vk.2 )
+      case R_Offer
+      SOLVED // trace found
+    qed
+  qed
+qed
+
+lemma injectivity_variant_B:
+  all-traces
+  "∀ I R epk k1 k2 #i #j.
+    ((IAcceptB( I, R, epk, k1 ) @ #i) ∧ (IAcceptB( I, R, epk, k2 ) @ #j)) ⇒
+    (#i = #j)"
+/*
+guarded formula characterizing all counter-examples:
+"∃ I R epk k1 k2 #i #j.
+  (IAcceptB( I, R, epk, k1 ) @ #i) ∧ (IAcceptB( I, R, epk, k2 ) @ #j)
+ ∧
+  ¬(#i = #j)"
+*/
+simplify
+solve( (#i < #j)  ∥ (#j < #i) )
+  case case_1
+  solve( !Pk( $R, pk(x) ) ▶₀ #i )
+    case Register_R
+    solve( !Pk( $R, pk(x) ) ▶₀ #j )
+      case Register_R
+      solve( !KU( sign(epk, ~ltk) ) @ #vk.2 )
+        case R_Offer
+        solve( !KU( pkk(~esk) ) @ #vk.2 )
+          case R_Offer
+          SOLVED // trace found
+        qed
+      qed
+    qed
+  qed
+qed
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* All wellformedness checks were successful. */
+
+/*
+Generated from:
+Tamarin version 1.10.0
+Maude version 3.2 (unsupported)
+Git revision: cb62c305f8c8b8c1e664152aa33c95b7b8d5ef32, branch: master
+Compiled at: 2024-10-30 11:11:02.432289291 UTC
+*/
+
+end
+
+==============================================================================
+summary of summaries:
+
+analyzed: pqcan_v1_as_measured.spthy
+
+  processing time: 0.61s
+  
+  secrecy_variant_A (all-traces): falsified - found trace (7 steps)
+  secrecy_variant_B (all-traces): verified (9 steps)
+  agreement_variant_B (all-traces): falsified - found trace (5 steps)
+  injectivity_variant_B (all-traces): falsified - found trace (7 steps)
+
+==============================================================================

@@ -1,0 +1,119 @@
+theory PQCAN_v2_preannounced
+begin
+
+/*
+  Revised protocol (pre-announced, signed, epoch-bound ephemeral ML-KEM key,
+  fail-closed verification, transcript-bound key schedule, explicit key
+  confirmation).  Symbolic (Dolev-Yao) model; the KEM is modelled by the
+  equation kemdec(sk, kemenc(pkk(sk), k)) = k, signatures by Tamarin's
+  built-in EUF-CMA signing theory, HKDF/HMAC by the random-oracle hash h.
+
+  R = responder ECU (ECU2, holds identity key), I = initiator ECU (ECU1).
+  Authentication is unilateral (I authenticates R), as in the manuscript.
+*/
+
+builtins: signing, hashing, natural-numbers
+functions: pkk/1, kemenc/2, kemdec/2
+equations: kemdec(sk, kemenc(pkk(sk), k)) = k
+
+restriction Eq:       "All x y #i. Eq(x, y) @ #i ==> x = y"
+restriction Smaller:  "All x y #i. Smaller(x, y) @ #i ==> x << y"
+restriction OneR:     "All R #i #j. OneR(R) @ #i & OneR(R) @ #j ==> #i = #j"
+restriction OneI:     "All I R #i #j. OneI(I, R) @ #i & OneI(I, R) @ #j ==> #i = #j"
+
+// identity key provisioned at manufacturing; epoch counter starts at 1
+rule Register_R:
+  [ Fr(~ltk) ] --[ OneR($R) ]->
+  [ !Ltk($R, ~ltk), !Pk($R, pk(~ltk)), RCtr($R, %1), Out(pk(~ltk)) ]
+
+// ECU2 announces its next signed ephemeral key ahead of any session request
+rule R_Announce:
+  let ann = <'ANN', $R, %e, pkk(~esk)>
+      sig = sign(ann, ~ltk)
+  in
+  [ RCtr($R, %e), Fr(~esk), !Ltk($R, ~ltk) ]
+  --[ Announce($R, %e) ]->
+  [ RCtr($R, %e %+ %1), REph($R, %e, ~esk, sig), Out(<ann, sig>) ]
+
+rule I_Start:
+  [ !Pk($R, pkR) ] --[ OneI($I, $R) ]-> [ ILast($I, $R, 'none') ]
+
+// ECU1: verify (abort if invalid), check epoch freshness, encapsulate,
+// derive keys from the shared secret AND the transcript, send key-confirm tag
+rule I_Request_first:
+  let ann = <'ANN', $R, %e, epk>
+      ct  = kemenc(epk, ~k)
+      tr  = h(<ann, s, $I, ~n, ct>)
+      ks  = h(<'s', ~k, tr>)
+  in
+  [ ILast($I, $R, 'none'), !Pk($R, pkR), In(<ann, s>), Fr(~k), Fr(~n) ]
+  --[ Eq(verify(s, ann, pkR), true), IRunning($I, $R, %e, ks) ]->
+  [ ILast($I, $R, %e), IWait($I, $R, %e, ~k, tr, ks),
+    Out(<$I, ~n, ct, h(<'c1', ~k, tr>)>) ]
+
+rule I_Request_next:
+  let ann = <'ANN', $R, %e, epk>
+      ct  = kemenc(epk, ~k)
+      tr  = h(<ann, s, $I, ~n, ct>)
+      ks  = h(<'s', ~k, tr>)
+  in
+  [ ILast($I, $R, %l), !Pk($R, pkR), In(<ann, s>), Fr(~k), Fr(~n) ]
+  --[ Eq(verify(s, ann, pkR), true), Smaller(%l, %e), IRunning($I, $R, %e, ks) ]->
+  [ ILast($I, $R, %e), IWait($I, $R, %e, ~k, tr, ks),
+    Out(<$I, ~n, ct, h(<'c1', ~k, tr>)>) ]
+
+// ECU2: one-time use of the epoch key, decapsulate, check the tag (abort if
+// invalid), answer with its own key-confirmation tag
+rule R_Respond:
+  let ann = <'ANN', $R, %e, pkk(~esk)>
+      k   = kemdec(~esk, ct)
+      tr  = h(<ann, sig, I, n, ct>)
+      ks  = h(<'s', k, tr>)
+  in
+  [ REph($R, %e, ~esk, sig), In(<I, n, ct, t1>) ]
+  --[ Eq(t1, h(<'c1', k, tr>)), RAccept($R, I, %e, ks, tr) ]->
+  [ !Used($R, %e, ~esk), Out(h(<'c2', k, tr>)) ]
+
+rule I_Finish:
+  [ IWait($I, $R, %e, ~k, tr, ks), In(t2) ]
+  --[ Eq(t2, h(<'c2', ~k, tr>)), IAccept($I, $R, %e, ks, tr) ]->
+  [ ]
+
+// adversary capabilities: long-term key compromise at any time, and leakage
+// of an ephemeral key after the responder has used it
+rule Reveal_Ltk: [ !Ltk($R, ltk) ] --[ RevLtk($R) ]-> [ Out(ltk) ]
+rule Reveal_Eph: [ !Used($R, %e, esk) ] --[ RevEph($R, %e) ]-> [ Out(esk) ]
+
+lemma executable:
+  exists-trace
+  "Ex I R e ks tr #i. IAccept(I, R, e, ks, tr) @ #i
+     & not (Ex A #j. RevLtk(A) @ #j) & not (Ex A e2 #j. RevEph(A, e2) @ #j)"
+
+// session-key secrecy with forward secrecy w.r.t. the identity key: a
+// later compromise of R's identity key does not reveal past session keys
+lemma key_secrecy:
+  "All I R e ks tr #i. IAccept(I, R, e, ks, tr) @ #i ==>
+      (not (Ex #k. K(ks) @ #k))
+    | (Ex #j. RevLtk(R) @ #j & #j < #i)
+    | (Ex #j. RevEph(R, e) @ #j)"
+
+// I authenticates R: R ran the same session (same epoch, key and transcript)
+// with I, and each such session is accepted by I at most once
+lemma injective_agreement:
+  "All I R e ks tr #i. IAccept(I, R, e, ks, tr) @ #i ==>
+      ((Ex #j. RAccept(R, I, e, ks, tr) @ #j & #j < #i)
+       & not (Ex I2 R2 e2 #i2. IAccept(I2, R2, e2, ks, tr) @ #i2 & not (#i2 = #i)))
+    | (Ex #j. RevLtk(R) @ #j & #j < #i)
+    | (Ex #j. RevEph(R, e) @ #j)"
+
+// helper invariant: an initiator's accepted epochs strictly increase
+lemma epochs_increase [reuse, use_induction]:
+  "All I R e1 e2 k1 k2 #i #j. IRunning(I, R, e1, k1) @ #i & IRunning(I, R, e2, k2) @ #j
+     & #i < #j ==> e1 << e2"
+
+// replay of announcements: one initiator never accepts the same epoch twice
+lemma no_epoch_replay:
+  "All I R e k1 k2 #i #j. IRunning(I, R, e, k1) @ #i & IRunning(I, R, e, k2) @ #j
+     ==> #i = #j"
+
+end

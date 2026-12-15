@@ -1,0 +1,11 @@
+tag,kem,sig,transport,cold,warmup,cpu_ecu1,cpu_ecu2,trial,hs_us,keygen_us,sign_us,verify_us,encaps_us,decaps_us,ss_ok,sig_ok,iface,status
+none,ML-KEM-512,ML-DSA-44,FD,0,keygen,-1,-1,0,76960,23803,311810,30236,5072,32518,1,1,mcu/mcu,ok
+none,ML-KEM-512,ML-DSA-44,FD,0,keygen,-1,-1,1,76334,23300,642838,30264,4919,32015,1,1,mcu/mcu,ok
+none,ML-KEM-512,ML-DSA-44,FD,0,keygen,-1,-1,2,76230,23305,260291,30149,4921,32020,1,1,mcu/mcu,ok
+none,ML-KEM-512,ML-DSA-44,FD,0,keygen,-1,-1,3,76424,23300,177631,30366,4919,32015,1,1,mcu/mcu,ok
+none,ML-KEM-512,ML-DSA-44,FD,0,keygen,-1,-1,4,76284,23308,260344,30203,4922,32022,1,1,mcu/mcu,ok
+none,ML-KEM-512,ML-DSA-44,FD,0,keygen,-1,-1,5,76176,23298,177626,30104,4919,32013,1,1,mcu/mcu,ok
+none,ML-KEM-512,ML-DSA-44,FD,0,keygen,-1,-1,6,76346,23309,627866,30254,4922,32023,1,1,mcu/mcu,ok
+none,ML-KEM-512,ML-DSA-44,FD,0,keygen,-1,-1,7,76133,23308,327335,30052,4922,32023,1,1,mcu/mcu,ok
+none,ML-KEM-512,ML-DSA-44,FD,0,keygen,-1,-1,8,76236,23304,260258,30169,4920,32019,1,1,mcu/mcu,ok
+none,ML-KEM-512,ML-DSA-44,FD,0,keygen,-1,-1,9,76246,23301,879752,30176,4920,32016,1,1,mcu/mcu,ok

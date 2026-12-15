@@ -1,0 +1,41 @@
+pqm4 cycle counts used (AVG / MAX):
+  ML-KEM-512   keygen     392,423/    392,614  op1     390,881/    391,073  op2   428,167/  428,357
+  ML-KEM-768   keygen     642,096/    651,103  op1     658,754/    667,769  op2   707,827/  716,842
+  ML-KEM-1024  keygen   1,018,976/  1,026,934  op1   1,031,565/  1,039,544  op2 1,094,008/1,101,987
+  Falcon-512   keygen  67,693,338/ 81,542,705  op1  22,469,685/ 22,594,542  op2   396,949/  406,553
+  Falcon-1024  keygen 308,608,613/763,483,542  op1  48,321,135/ 48,398,718  op2   793,856/  799,182
+  ML-DSA-44    keygen   1,426,025/  1,466,529  op1   3,943,121/ 17,009,165  op2 1,421,623/1,422,362
+  ML-DSA-65    keygen   2,516,006/  2,517,453  op1   6,193,171/ 26,008,621  op2 2,415,944/2,416,730
+  ML-DSA-87    keygen   4,275,859/  4,340,256  op1   7,947,380/ 29,357,607  op2 4,193,104/4,194,249
+
+Projected Cortex-M4 handshake (lower bound on processing; CAN FD 1/8, worst stuffing):
+  120 MHz ML-KEM-768+Falcon-512  avg: proc precomp   14.70 | on-demand  207.29 | +wire:   20.40 /  212.99 ms
+  120 MHz ML-KEM-768+Falcon-512  max: proc precomp   14.93 | on-demand  208.64 | +wire:   20.63 /  214.34 ms
+  120 MHz ML-KEM-768+Falcon-1024 avg: proc precomp   18.00 | on-demand  426.03 | +wire:   25.01 /  433.04 ms
+  120 MHz ML-KEM-768+Falcon-1024 max: proc precomp   18.20 | on-demand  426.95 | +wire:   25.20 /  433.95 ms
+  120 MHz ML-KEM-768+ML-DSA-44   avg: proc precomp   23.24 | on-demand   61.45 | +wire:   32.02 /   70.23 ms
+  120 MHz ML-KEM-768+ML-DSA-44   max: proc precomp   23.39 | on-demand  170.56 | +wire:   32.18 /  179.35 ms
+  120 MHz ML-KEM-768+ML-DSA-65   avg: proc precomp   31.52 | on-demand   88.48 | +wire:   41.97 /   98.93 ms
+  120 MHz ML-KEM-768+ML-DSA-65   max: proc precomp   31.68 | on-demand  253.84 | +wire:   42.13 /  264.29 ms
+  120 MHz ML-KEM-768+ML-DSA-87   avg: proc precomp   46.33 | on-demand  117.91 | +wire:   59.27 /  130.85 ms
+  120 MHz ML-KEM-768+ML-DSA-87   max: proc precomp   46.49 | on-demand  296.56 | +wire:   59.43 /  309.51 ms
+  168 MHz ML-KEM-768+Falcon-512  avg: proc precomp   10.50 | on-demand  148.07 | +wire:   16.20 /  153.77 ms
+  168 MHz ML-KEM-768+Falcon-512  max: proc precomp   10.66 | on-demand  149.03 | +wire:   16.36 /  154.73 ms
+  168 MHz ML-KEM-768+Falcon-1024 avg: proc precomp   12.86 | on-demand  304.31 | +wire:   19.87 /  311.31 ms
+  168 MHz ML-KEM-768+Falcon-1024 max: proc precomp   13.00 | on-demand  304.96 | +wire:   20.01 /  311.97 ms
+  168 MHz ML-KEM-768+ML-DSA-44   avg: proc precomp   16.60 | on-demand   43.89 | +wire:   25.38 /   52.68 ms
+  168 MHz ML-KEM-768+ML-DSA-44   max: proc precomp   16.71 | on-demand  121.83 | +wire:   25.50 /  130.62 ms
+  168 MHz ML-KEM-768+ML-DSA-65   avg: proc precomp   22.52 | on-demand   63.20 | +wire:   32.97 /   73.65 ms
+  168 MHz ML-KEM-768+ML-DSA-65   max: proc precomp   22.63 | on-demand  181.32 | +wire:   33.08 /  191.77 ms
+  168 MHz ML-KEM-768+ML-DSA-87   avg: proc precomp   33.09 | on-demand   84.22 | +wire:   46.04 /   97.16 ms
+  168 MHz ML-KEM-768+ML-DSA-87   max: proc precomp   33.21 | on-demand  211.83 | +wire:   46.15 /  224.77 ms
+  100 ms @ 120 MHz (max cycles, FD 1/8): precomputed 15/15, on demand 0/15
+  100 ms @ 168 MHz (max cycles, FD 1/8): precomputed 15/15, on demand 0/15
+   20 ms @ 120 MHz (max cycles, FD 1/8): precomputed 2/15, on demand 0/15
+   20 ms @ 168 MHz (max cycles, FD 1/8): precomputed 3/15, on demand 0/15
+   10 ms @ 120 MHz (max cycles, FD 1/8): precomputed 0/15, on demand 0/15
+   10 ms @ 168 MHz (max cycles, FD 1/8): precomputed 0/15, on demand 0/15
+    5 ms @ 120 MHz (max cycles, FD 1/8): precomputed 0/15, on demand 0/15
+    5 ms @ 168 MHz (max cycles, FD 1/8): precomputed 0/15, on demand 0/15
+
+pqm4 commit: 0dd10ee5c4572bcf3abb80f46b997edc3055d48c Mon Nov 9 13:05:58 2026 -0500

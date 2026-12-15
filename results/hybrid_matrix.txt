@@ -1,0 +1,563 @@
+=========================================================
+= Hybrid handshake matrix — viable KEMs × every signature
+= 2025-06-26T15:26:51+00:00
+= Trials per combo: 20   |   Total combos: 32
+=========================================================
+
+### KEM: ML-KEM-512
+### ---------------------------------------
+
+----- [1/32]  ML-KEM-512  +  ECDSA-P256 -----
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ECDSA-P256 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 74 B (2 frames)
+Total handshake frames: 27  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ECDSA-P256 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 74 B (2 frames)
+Total handshake frames: 27  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1673  p50=  1818  avg=  1869  p95=  3398  max=  3398  sd=  370  (us)
+Sign (ECU2)        n= 20  min=   727  p50=   759  avg=   895  p95=  3521  max=  3521  sd=  618  (us)
+Verify (ECU1)      n= 20  min=  1063  p50=  1082  avg=  1155  p95=  2454  max=  2454  sd=  306  (us)
+Encaps (ECU1)      n= 20  min=   106  p50=   111  avg=   114  p95=   154  max=   154  sd=   11  (us)
+Decaps (ECU2)      n= 20  min=   102  p50=   105  avg=   106  p95=   133  max=   133  sd=    6  (us)
+
+----- [2/32]  ML-KEM-512  +  ECDSA-P384 -----
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ECDSA-P384 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames)
+Total handshake frames: 27  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ECDSA-P384 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 106 B (2 frames)
+Total handshake frames: 27  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  7296  p50=  7537  avg=  7596  p95=  9162  max=  9162  sd=  377  (us)
+Sign (ECU2)        n= 20  min=  8061  p50=  8083  avg=  8160  p95=  9588  max=  9588  sd=  336  (us)
+Verify (ECU1)      n= 20  min=  6546  p50=  6580  avg=  6654  p95=  8041  max=  8041  sd=  327  (us)
+Encaps (ECU1)      n= 20  min=    96  p50=   104  avg=   106  p95=   142  max=   142  sd=   10  (us)
+Decaps (ECU2)      n= 20  min=   101  p50=   105  avg=   106  p95=   131  max=   131  sd=    6  (us)
+
+----- [3/32]  ML-KEM-512  +  ECDSA-P521 -----
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ECDSA-P521 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 141 B (3 frames)
+Total handshake frames: 28  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ECDSA-P521 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 141 B (3 frames)
+Total handshake frames: 28  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min= 15769  p50= 15873  avg= 15960  p95= 17390  max= 17390  sd=  341  (us)
+Sign (ECU2)        n= 20  min= 19132  p50= 19164  avg= 19242  p95= 20718  max= 20718  sd=  348  (us)
+Verify (ECU1)      n= 20  min= 14810  p50= 14919  avg= 14975  p95= 16297  max= 16297  sd=  315  (us)
+Encaps (ECU1)      n= 20  min=    96  p50=   102  avg=   104  p95=   145  max=   145  sd=   10  (us)
+Decaps (ECU2)      n= 20  min=   101  p50=   106  avg=   106  p95=   129  max=   129  sd=    6  (us)
+
+----- [4/32]  ML-KEM-512  +  Falcon-512 -----
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=Falcon-512 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 754 B (12 frames)
+Total handshake frames: 37  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=Falcon-512 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 754 B (12 frames)
+Total handshake frames: 37  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=   888  p50=  1158  avg=  1109  p95=  1393  max=  1393  sd=  165  (us)
+Sign (ECU2)        n= 20  min=  1205  p50=  1229  avg=  1234  p95=  1314  max=  1314  sd=   22  (us)
+Verify (ECU1)      n= 20  min=   227  p50=   228  avg=   229  p95=   242  max=   242  sd=    3  (us)
+Encaps (ECU1)      n= 20  min=    89  p50=    90  avg=    92  p95=   115  max=   115  sd=    6  (us)
+Decaps (ECU2)      n= 20  min=    98  p50=    99  avg=    99  p95=   114  max=   114  sd=    4  (us)
+
+----- [5/32]  ML-KEM-512  +  Falcon-1024 -----
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=Falcon-1024 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 1464 B (23 frames)
+Total handshake frames: 48  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=Falcon-1024 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 1464 B (23 frames)
+Total handshake frames: 48  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1256  p50=  1685  avg=  1593  p95=  1836  max=  1836  sd=  186  (us)
+Sign (ECU2)        n= 20  min=  2460  p50=  2486  avg=  2496  p95=  2701  max=  2701  sd=   49  (us)
+Verify (ECU1)      n= 20  min=   425  p50=   426  avg=   428  p95=   444  max=   444  sd=    5  (us)
+Encaps (ECU1)      n= 20  min=    89  p50=    92  avg=    94  p95=   122  max=   122  sd=    7  (us)
+Decaps (ECU2)      n= 20  min=    98  p50=    98  avg=    99  p95=   111  max=   111  sd=    3  (us)
+
+----- [6/32]  ML-KEM-512  +  ML-DSA-44 -----
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ML-DSA-44 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 2422 B (38 frames)
+Total handshake frames: 63  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ML-DSA-44 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 2422 B (38 frames)
+Total handshake frames: 63  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1256  p50=  1983  avg=  1814  p95=  2224  max=  2224  sd=  338  (us)
+Sign (ECU2)        n= 20  min=   381  p50=   745  avg=   781  p95=  1715  max=  1715  sd=  403  (us)
+Verify (ECU1)      n= 20  min=   275  p50=   278  avg=   281  p95=   313  max=   313  sd=    9  (us)
+Encaps (ECU1)      n= 20  min=    89  p50=    93  avg=    96  p95=   127  max=   127  sd=    9  (us)
+Decaps (ECU2)      n= 20  min=    98  p50=   100  avg=   103  p95=   122  max=   122  sd=    7  (us)
+
+----- [7/32]  ML-KEM-512  +  ML-DSA-65 -----
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ML-DSA-65 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames)
+Total handshake frames: 77  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ML-DSA-65 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 3311 B (52 frames)
+Total handshake frames: 77  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1483  p50=  2419  avg=  2116  p95=  2602  max=  2602  sd=  405  (us)
+Sign (ECU2)        n= 20  min=   581  p50=  1003  avg=  1289  p95=  4904  max=  4904  sd=  984  (us)
+Verify (ECU1)      n= 20  min=   442  p50=   447  avg=   451  p95=   493  max=   493  sd=   11  (us)
+Encaps (ECU1)      n= 20  min=    89  p50=    93  avg=    94  p95=   121  max=   121  sd=    7  (us)
+Decaps (ECU2)      n= 20  min=    98  p50=   101  avg=   101  p95=   110  max=   110  sd=    2  (us)
+
+----- [8/32]  ML-KEM-512  +  ML-DSA-87 -----
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ML-DSA-87 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 4629 B (73 frames)
+Total handshake frames: 98  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-512 + SIG=ML-DSA-87 | CAN FD on vcan0 | trials=20 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 4629 B (73 frames)
+Total handshake frames: 98  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  2139  p50=  3068  avg=  3003  p95=  3580  max=  3580  sd=  468  (us)
+Sign (ECU2)        n= 20  min=   952  p50=  1702  avg=  1702  p95=  3199  max=  3199  sd=  614  (us)
+Verify (ECU1)      n= 20  min=   754  p50=   766  avg=   767  p95=   805  max=   805  sd=   12  (us)
+Encaps (ECU1)      n= 20  min=    90  p50=    99  avg=   106  p95=   245  max=   245  sd=   32  (us)
+Decaps (ECU2)      n= 20  min=    99  p50=   103  avg=   103  p95=   118  max=   118  sd=    4  (us)
+
+### KEM: ML-KEM-768
+### ---------------------------------------
+
+----- [9/32]  ML-KEM-768  +  ECDSA-P256 -----
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ECDSA-P256 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 74 B (2 frames)
+Total handshake frames: 38  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ECDSA-P256 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 74 B (2 frames)
+Total handshake frames: 38  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1855  p50=  2188  avg=  2228  p95=  3766  max=  3766  sd=  385  (us)
+Sign (ECU2)        n= 20  min=   711  p50=   747  avg=   865  p95=  3124  max=  3124  sd=  532  (us)
+Verify (ECU1)      n= 20  min=  1061  p50=  1086  avg=  1156  p95=  2486  max=  2486  sd=  313  (us)
+Encaps (ECU1)      n= 20  min=   137  p50=   147  avg=   152  p95=   201  max=   201  sd=   16  (us)
+Decaps (ECU2)      n= 20  min=   152  p50=   159  avg=   160  p95=   188  max=   188  sd=    9  (us)
+
+----- [10/32]  ML-KEM-768  +  ECDSA-P384 -----
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ECDSA-P384 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames)
+Total handshake frames: 38  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ECDSA-P384 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 106 B (2 frames)
+Total handshake frames: 38  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  7556  p50=  7919  avg=  7953  p95=  9660  max=  9660  sd=  434  (us)
+Sign (ECU2)        n= 20  min=  8056  p50=  8098  avg=  8187  p95=  9673  max=  9673  sd=  352  (us)
+Verify (ECU1)      n= 20  min=  6499  p50=  6612  avg=  6667  p95=  8128  max=  8128  sd=  349  (us)
+Encaps (ECU1)      n= 20  min=   139  p50=   145  avg=   148  p95=   193  max=   193  sd=   12  (us)
+Decaps (ECU2)      n= 20  min=   150  p50=   153  avg=   156  p95=   199  max=   199  sd=   10  (us)
+
+----- [11/32]  ML-KEM-768  +  ECDSA-P521 -----
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ECDSA-P521 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 141 B (3 frames)
+Total handshake frames: 39  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ECDSA-P521 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 141 B (3 frames)
+Total handshake frames: 39  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min= 15673  p50= 15800  avg= 15896  p95= 17458  max= 17458  sd=  384  (us)
+Sign (ECU2)        n= 20  min= 19131  p50= 19180  avg= 19257  p95= 20616  max= 20616  sd=  323  (us)
+Verify (ECU1)      n= 20  min= 14800  p50= 14916  avg= 15007  p95= 16245  max= 16245  sd=  312  (us)
+Encaps (ECU1)      n= 20  min=   141  p50=   148  avg=   152  p95=   195  max=   195  sd=   14  (us)
+Decaps (ECU2)      n= 20  min=   153  p50=   159  avg=   160  p95=   185  max=   185  sd=    6  (us)
+
+----- [12/32]  ML-KEM-768  +  Falcon-512 -----
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=Falcon-512 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 754 B (12 frames)
+Total handshake frames: 48  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=Falcon-512 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 754 B (12 frames)
+Total handshake frames: 48  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1154  p50=  1545  avg=  1498  p95=  1668  max=  1668  sd=  128  (us)
+Sign (ECU2)        n= 20  min=  1209  p50=  1231  avg=  1233  p95=  1337  max=  1337  sd=   26  (us)
+Verify (ECU1)      n= 20  min=   231  p50=   232  avg=   234  p95=   246  max=   246  sd=    4  (us)
+Encaps (ECU1)      n= 20  min=   132  p50=   134  avg=   135  p95=   161  max=   161  sd=    6  (us)
+Decaps (ECU2)      n= 20  min=   148  p50=   148  avg=   149  p95=   158  max=   158  sd=    2  (us)
+
+----- [13/32]  ML-KEM-768  +  Falcon-1024 -----
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=Falcon-1024 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 1464 B (23 frames)
+Total handshake frames: 59  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=Falcon-1024 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 1464 B (23 frames)
+Total handshake frames: 59  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1381  p50=  2007  avg=  1922  p95=  2211  max=  2211  sd=  216  (us)
+Sign (ECU2)        n= 20  min=  2475  p50=  2507  avg=  2512  p95=  2632  max=  2632  sd=   32  (us)
+Verify (ECU1)      n= 20  min=   430  p50=   431  avg=   434  p95=   449  max=   449  sd=    6  (us)
+Encaps (ECU1)      n= 20  min=   132  p50=   137  avg=   138  p95=   162  max=   162  sd=    6  (us)
+Decaps (ECU2)      n= 20  min=   147  p50=   148  avg=   150  p95=   165  max=   165  sd=    4  (us)
+
+----- [14/32]  ML-KEM-768  +  ML-DSA-44 -----
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ML-DSA-44 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames)
+Total handshake frames: 74  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ML-DSA-44 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames)
+Total handshake frames: 74  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1467  p50=  2205  avg=  1990  p95=  2384  max=  2384  sd=  347  (us)
+Sign (ECU2)        n= 20  min=   389  p50=   632  avg=   792  p95=  1924  max=  1924  sd=  443  (us)
+Verify (ECU1)      n= 20  min=   279  p50=   281  avg=   286  p95=   317  max=   317  sd=   11  (us)
+Encaps (ECU1)      n= 20  min=   131  p50=   135  avg=   137  p95=   156  max=   156  sd=    6  (us)
+Decaps (ECU2)      n= 20  min=   147  p50=   150  avg=   152  p95=   175  max=   175  sd=    7  (us)
+
+----- [15/32]  ML-KEM-768  +  ML-DSA-65 -----
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ML-DSA-65 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames)
+Total handshake frames: 88  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ML-DSA-65 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 3311 B (52 frames)
+Total handshake frames: 88  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1768  p50=  2800  avg=  2484  p95=  3212  max=  3212  sd=  515  (us)
+Sign (ECU2)        n= 20  min=   594  p50=  1110  avg=  1295  p95=  2979  max=  2979  sd=  728  (us)
+Verify (ECU1)      n= 20  min=   446  p50=   450  avg=   454  p95=   477  max=   477  sd=    9  (us)
+Encaps (ECU1)      n= 20  min=   133  p50=   140  avg=   141  p95=   176  max=   176  sd=    9  (us)
+Decaps (ECU2)      n= 20  min=   148  p50=   152  avg=   153  p95=   165  max=   165  sd=    4  (us)
+
+----- [16/32]  ML-KEM-768  +  ML-DSA-87 -----
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ML-DSA-87 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 4629 B (73 frames)
+Total handshake frames: 109  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-768 + SIG=ML-DSA-87 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 4629 B (73 frames)
+Total handshake frames: 109  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  2390  p50=  3772  avg=  3341  p95=  4027  max=  4027  sd=  651  (us)
+Sign (ECU2)        n= 20  min=   961  p50=  1241  avg=  1471  p95=  2830  max=  2830  sd=  545  (us)
+Verify (ECU1)      n= 20  min=   765  p50=   784  avg=   784  p95=   820  max=   820  sd=   17  (us)
+Encaps (ECU1)      n= 20  min=   140  p50=   150  avg=   149  p95=   171  max=   171  sd=    8  (us)
+Decaps (ECU2)      n= 20  min=   149  p50=   155  avg=   158  p95=   193  max=   193  sd=   11  (us)
+
+### KEM: ML-KEM-1024
+### ---------------------------------------
+
+----- [17/32]  ML-KEM-1024  +  ECDSA-P256 -----
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ECDSA-P256 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 74 B (2 frames)
+Total handshake frames: 52  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ECDSA-P256 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 74 B (2 frames)
+Total handshake frames: 52  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  2172  p50=  2651  avg=  2673  p95=  4156  max=  4156  sd=  397  (us)
+Sign (ECU2)        n= 20  min=   727  p50=   761  avg=   834  p95=  2271  max=  2271  sd=  338  (us)
+Verify (ECU1)      n= 20  min=  1076  p50=  1110  avg=  1176  p95=  2494  max=  2494  sd=  310  (us)
+Encaps (ECU1)      n= 20  min=   199  p50=   213  avg=   215  p95=   262  max=   262  sd=   13  (us)
+Decaps (ECU2)      n= 20  min=   218  p50=   225  avg=   230  p95=   329  max=   329  sd=   24  (us)
+
+----- [18/32]  ML-KEM-1024  +  ECDSA-P384 -----
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ECDSA-P384 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 106 B (2 frames)
+Total handshake frames: 52  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ECDSA-P384 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 106 B (2 frames)
+Total handshake frames: 52  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  7998  p50=  8425  avg=  8414  p95= 10034  max= 10034  sd=  429  (us)
+Sign (ECU2)        n= 20  min=  8091  p50=  8118  avg=  8201  p95=  9591  max=  9591  sd=  329  (us)
+Verify (ECU1)      n= 20  min=  6543  p50=  6630  avg=  6687  p95=  7975  max=  7975  sd=  304  (us)
+Encaps (ECU1)      n= 20  min=   201  p50=   207  avg=   212  p95=   291  max=   291  sd=   18  (us)
+Decaps (ECU2)      n= 20  min=   216  p50=   220  avg=   223  p95=   257  max=   257  sd=    9  (us)
+
+----- [19/32]  ML-KEM-1024  +  ECDSA-P521 -----
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ECDSA-P521 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 141 B (3 frames)
+Total handshake frames: 53  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ECDSA-P521 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 141 B (3 frames)
+Total handshake frames: 53  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min= 16645  p50= 16788  avg= 16865  p95= 18441  max= 18441  sd=  380  (us)
+Sign (ECU2)        n= 20  min= 19152  p50= 19199  avg= 19276  p95= 20728  max= 20728  sd=  344  (us)
+Verify (ECU1)      n= 20  min= 14859  p50= 14967  avg= 15015  p95= 16383  max= 16383  sd=  325  (us)
+Encaps (ECU1)      n= 20  min=   205  p50=   212  avg=   215  p95=   265  max=   265  sd=   13  (us)
+Decaps (ECU2)      n= 20  min=   218  p50=   222  avg=   224  p95=   258  max=   258  sd=    8  (us)
+
+----- [20/32]  ML-KEM-1024  +  Falcon-512 -----
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=Falcon-512 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 754 B (12 frames)
+Total handshake frames: 62  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=Falcon-512 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 754 B (12 frames)
+Total handshake frames: 62  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1372  p50=  1483  avg=  1606  p95=  2036  max=  2036  sd=  245  (us)
+Sign (ECU2)        n= 20  min=  1211  p50=  1234  avg=  1365  p95=  3873  max=  3873  sd=  590  (us)
+Verify (ECU1)      n= 20  min=   234  p50=   235  avg=   237  p95=   258  max=   258  sd=    6  (us)
+Encaps (ECU1)      n= 20  min=   190  p50=   193  avg=   195  p95=   225  max=   225  sd=    7  (us)
+Decaps (ECU2)      n= 20  min=   213  p50=   215  avg=   217  p95=   231  max=   231  sd=    5  (us)
+
+----- [21/32]  ML-KEM-1024  +  Falcon-1024 -----
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=Falcon-1024 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames)
+Total handshake frames: 73  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=Falcon-1024 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 1464 B (23 frames)
+Total handshake frames: 73  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1705  p50=  2099  avg=  2101  p95=  2607  max=  2607  sd=  282  (us)
+Sign (ECU2)        n= 20  min=  2469  p50=  2510  avg=  2512  p95=  2643  max=  2643  sd=   34  (us)
+Verify (ECU1)      n= 20  min=   433  p50=   436  avg=   438  p95=   457  max=   457  sd=    6  (us)
+Encaps (ECU1)      n= 20  min=   192  p50=   198  avg=   199  p95=   232  max=   232  sd=    9  (us)
+Decaps (ECU2)      n= 20  min=   213  p50=   214  avg=   217  p95=   229  max=   229  sd=    5  (us)
+
+----- [22/32]  ML-KEM-1024  +  ML-DSA-44 -----
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ML-DSA-44 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 2422 B (38 frames)
+Total handshake frames: 88  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ML-DSA-44 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 2422 B (38 frames)
+Total handshake frames: 88  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1653  p50=  2517  avg=  2327  p95=  2994  max=  2994  sd=  428  (us)
+Sign (ECU2)        n= 20  min=   392  p50=   721  avg=   792  p95=  1222  max=  1222  sd=  331  (us)
+Verify (ECU1)      n= 20  min=   284  p50=   291  avg=   295  p95=   327  max=   327  sd=   12  (us)
+Encaps (ECU1)      n= 20  min=   190  p50=   196  avg=   197  p95=   227  max=   227  sd=    7  (us)
+Decaps (ECU2)      n= 20  min=   213  p50=   217  avg=   217  p95=   228  max=   228  sd=    4  (us)
+
+----- [23/32]  ML-KEM-1024  +  ML-DSA-65 -----
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ML-DSA-65 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 3311 B (52 frames)
+Total handshake frames: 102  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ML-DSA-65 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 3311 B (52 frames)
+Total handshake frames: 102  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  2086  p50=  3190  avg=  2863  p95=  3517  max=  3517  sd=  516  (us)
+Sign (ECU2)        n= 20  min=   593  p50=  1309  avg=  1374  p95=  3657  max=  3657  sd=  834  (us)
+Verify (ECU1)      n= 20  min=   454  p50=   463  avg=   466  p95=   503  max=   503  sd=   11  (us)
+Encaps (ECU1)      n= 20  min=   191  p50=   197  avg=   198  p95=   223  max=   223  sd=    7  (us)
+Decaps (ECU2)      n= 20  min=   213  p50=   216  avg=   222  p95=   266  max=   266  sd=   13  (us)
+
+----- [24/32]  ML-KEM-1024  +  ML-DSA-87 -----
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ML-DSA-87 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 4629 B (73 frames)
+Total handshake frames: 123  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ML-KEM-1024 + SIG=ML-DSA-87 | CAN FD on vcan0 | trials=20 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 4629 B (73 frames)
+Total handshake frames: 123  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  2675  p50=  3488  avg=  3420  p95=  4128  max=  4128  sd=  554  (us)
+Sign (ECU2)        n= 20  min=   964  p50=  1236  avg=  1552  p95=  4685  max=  4685  sd=  848  (us)
+Verify (ECU1)      n= 20  min=   764  p50=   775  avg=   777  p95=   815  max=   815  sd=   14  (us)
+Encaps (ECU1)      n= 20  min=   193  p50=   207  avg=   206  p95=   228  max=   228  sd=    9  (us)
+Decaps (ECU2)      n= 20  min=   217  p50=   221  avg=   223  p95=   241  max=   241  sd=    7  (us)
+
+### KEM: ECDH-P256
+### ---------------------------------------
+
+----- [25/32]  ECDH-P256  +  ECDSA-P256 -----
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ECDSA-P256 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 74 B (2 frames)
+Total handshake frames: 6  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ECDSA-P256 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 74 B (2 frames)
+Total handshake frames: 6  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  2507  p50=  2545  avg=  2626  p95=  4189  max=  4189  sd=  368  (us)
+Sign (ECU2)        n= 20  min=   695  p50=   709  avg=   946  p95=  5396  max=  5396  sd= 1047  (us)
+Verify (ECU1)      n= 20  min=  1060  p50=  1076  avg=  1145  p95=  2439  max=  2439  sd=  304  (us)
+Encaps (ECU1)      n= 20  min=   759  p50=   765  avg=   779  p95=   942  max=   942  sd=   40  (us)
+Decaps (ECU2)      n= 20  min=   540  p50=   546  avg=   550  p95=   572  max=   572  sd=   10  (us)
+
+----- [26/32]  ECDH-P256  +  ECDSA-P384 -----
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ECDSA-P384 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 106 B (2 frames)
+Total handshake frames: 6  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ECDSA-P384 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 106 B (2 frames)
+Total handshake frames: 6  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  8017  p50=  8113  avg=  8188  p95=  9756  max=  9756  sd=  370  (us)
+Sign (ECU2)        n= 20  min=  8056  p50=  8096  avg=  8171  p95=  9587  max=  9587  sd=  333  (us)
+Verify (ECU1)      n= 20  min=  6504  p50=  6590  avg=  6656  p95=  8078  max=  8078  sd=  336  (us)
+Encaps (ECU1)      n= 20  min=   780  p50=   794  avg=   798  p95=   858  max=   858  sd=   17  (us)
+Decaps (ECU2)      n= 20  min=   546  p50=   553  avg=   554  p95=   579  max=   579  sd=    8  (us)
+
+----- [27/32]  ECDH-P256  +  ECDSA-P521 -----
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ECDSA-P521 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 141 B (3 frames)
+Total handshake frames: 7  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ECDSA-P521 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 141 B (3 frames)
+Total handshake frames: 7  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min= 16296  p50= 16485  avg= 16546  p95= 18052  max= 18052  sd=  364  (us)
+Sign (ECU2)        n= 20  min= 19137  p50= 19177  avg= 19257  p95= 20685  max= 20685  sd=  337  (us)
+Verify (ECU1)      n= 20  min= 14769  p50= 14930  avg= 14980  p95= 16362  max= 16362  sd=  334  (us)
+Encaps (ECU1)      n= 20  min=   776  p50=   795  avg=   798  p95=   877  max=   877  sd=   21  (us)
+Decaps (ECU2)      n= 20  min=   548  p50=   558  avg=   561  p95=   579  max=   579  sd=    8  (us)
+
+----- [28/32]  ECDH-P256  +  Falcon-512 -----
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=Falcon-512 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 754 B (12 frames)
+Total handshake frames: 16  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=Falcon-512 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 754 B (12 frames)
+Total handshake frames: 16  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  1755  p50=  1966  avg=  1914  p95=  2132  max=  2132  sd=  104  (us)
+Sign (ECU2)        n= 20  min=  1205  p50=  1218  avg=  1226  p95=  1335  max=  1335  sd=   29  (us)
+Verify (ECU1)      n= 20  min=   218  p50=   220  avg=   221  p95=   235  max=   235  sd=    4  (us)
+Encaps (ECU1)      n= 20  min=   761  p50=   769  avg=   773  p95=   847  max=   847  sd=   18  (us)
+Decaps (ECU2)      n= 20  min=   533  p50=   535  avg=   537  p95=   557  max=   557  sd=    6  (us)
+
+----- [29/32]  ECDH-P256  +  Falcon-1024 -----
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=Falcon-1024 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 1464 B (23 frames)
+Total handshake frames: 27  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=Falcon-1024 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 1464 B (23 frames)
+Total handshake frames: 27  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  2110  p50=  2441  avg=  2351  p95=  2497  max=  2497  sd=  154  (us)
+Sign (ECU2)        n= 20  min=  2478  p50=  2503  avg=  2507  p95=  2597  max=  2597  sd=   27  (us)
+Verify (ECU1)      n= 20  min=   419  p50=   421  avg=   423  p95=   457  max=   457  sd=    8  (us)
+Encaps (ECU1)      n= 20  min=   769  p50=   780  avg=   786  p95=   853  max=   853  sd=   18  (us)
+Decaps (ECU2)      n= 20  min=   535  p50=   540  avg=   542  p95=   561  max=   561  sd=    7  (us)
+
+----- [30/32]  ECDH-P256  +  ML-DSA-44 -----
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ML-DSA-44 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 2422 B (38 frames)
+Total handshake frames: 42  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ML-DSA-44 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 2422 B (38 frames)
+Total handshake frames: 42  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  2097  p50=  2697  avg=  2496  p95=  2817  max=  2817  sd=  295  (us)
+Sign (ECU2)        n= 20  min=   392  p50=   765  avg=   923  p95=  2426  max=  2426  sd=  492  (us)
+Verify (ECU1)      n= 20  min=   266  p50=   275  avg=   276  p95=   315  max=   315  sd=   12  (us)
+Encaps (ECU1)      n= 20  min=   765  p50=   783  avg=   786  p95=   826  max=   826  sd=   15  (us)
+Decaps (ECU2)      n= 20  min=   535  p50=   547  avg=   548  p95=   564  max=   564  sd=    9  (us)
+
+----- [31/32]  ECDH-P256  +  ML-DSA-65 -----
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ML-DSA-65 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 3311 B (52 frames)
+Total handshake frames: 56  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ML-DSA-65 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 3311 B (52 frames)
+Total handshake frames: 56  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  2489  p50=  3086  avg=  2967  p95=  3542  max=  3542  sd=  384  (us)
+Sign (ECU2)        n= 20  min=   598  p50=   999  avg=  1116  p95=  2106  max=  2106  sd=  413  (us)
+Verify (ECU1)      n= 20  min=   435  p50=   443  avg=   444  p95=   471  max=   471  sd=    9  (us)
+Encaps (ECU1)      n= 20  min=   781  p50=   798  avg=   802  p95=   864  max=   864  sd=   21  (us)
+Decaps (ECU2)      n= 20  min=   539  p50=   549  avg=   552  p95=   566  max=   566  sd=    9  (us)
+
+----- [32/32]  ECDH-P256  +  ML-DSA-87 -----
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ML-DSA-87 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames)
+Total handshake frames: 77  (PK + SIG + CT)
+
+=== Matrix hybrid: KEM=ECDH-P256 + SIG=ML-DSA-87 | CAN FD on vcan0 | trials=20 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 4629 B (73 frames)
+Total handshake frames: 77  (PK + SIG + CT)
+SS match: 20/20 trials  |  Signature verify: 20/20 trials
+
+Handshake total    n= 20  min=  3098  p50=  4221  avg=  3781  p95=  4464  max=  4464  sd=  588  (us)
+Sign (ECU2)        n= 20  min=   961  p50=  1494  avg=  1842  p95=  4092  max=  4092  sd=  919  (us)
+Verify (ECU1)      n= 20  min=   756  p50=   768  avg=   768  p95=   802  max=   802  sd=   11  (us)
+Encaps (ECU1)      n= 20  min=   789  p50=   811  avg=   815  p95=   855  max=   855  sd=   17  (us)
+Decaps (ECU2)      n= 20  min=   546  p50=   555  avg=   561  p95=   594  max=   594  sd=   14  (us)
+
+Done. Results in results/hybrid_matrix.txt

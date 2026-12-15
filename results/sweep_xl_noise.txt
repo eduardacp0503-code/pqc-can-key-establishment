@@ -1,0 +1,61 @@
+=== ML-KEM-768 over CAN XL on vcan0  |  noise=0 fps  |  trials=20 ===
+PK 1184 B (1 frames)  |  CT 1088 B (1 frames)  |  payload/frame=2048 B
+SS match: 20/20 trials  |  PK sent in 1 frames, CT in 1 frames
+
+Handshake total    n= 20  min=   330  p50=   333  avg=   340  p95=   427  max=   427  sd=   22  (us)
+Encaps (ECU1)      n= 20  min=   132  p50=   133  avg=   136  p95=   164  max=   164  sd=    9  (us)
+Decaps (ECU2)      n= 20  min=   147  p50=   147  avg=   149  p95=   174  max=   174  sd=    6  (us)
+
+=== ML-KEM-768 over CAN XL on vcan0  |  noise=100 fps  |  trials=20 ===
+PK 1184 B (1 frames)  |  CT 1088 B (1 frames)  |  payload/frame=2048 B
+[NOISE XL] target 100 fps -> actual 100 fps (151 frames / 1500 ms)
+SS match: 20/20 trials  |  PK sent in 1 frames, CT in 1 frames
+
+Handshake total    n= 20  min=   330  p50=   333  avg=   338  p95=   410  max=   410  sd=   17  (us)
+Encaps (ECU1)      n= 20  min=   132  p50=   133  avg=   134  p95=   161  max=   161  sd=    6  (us)
+Decaps (ECU2)      n= 20  min=   147  p50=   148  avg=   151  p95=   177  max=   177  sd=    8  (us)
+
+=== ML-KEM-768 over CAN XL on vcan0  |  noise=1000 fps  |  trials=20 ===
+PK 1184 B (1 frames)  |  CT 1088 B (1 frames)  |  payload/frame=2048 B
+[NOISE XL] target 1000 fps -> actual 1000 fps (1500 frames / 1500 ms)
+SS match: 20/20 trials  |  PK sent in 1 frames, CT in 1 frames
+
+Handshake total    n= 20  min=   330  p50=   334  avg=   338  p95=   398  max=   398  sd=   15  (us)
+Encaps (ECU1)      n= 20  min=   132  p50=   133  avg=   134  p95=   155  max=   155  sd=    5  (us)
+Decaps (ECU2)      n= 20  min=   147  p50=   148  avg=   149  p95=   174  max=   174  sd=    6  (us)
+
+=== ML-KEM-768 over CAN XL on vcan0  |  noise=5000 fps  |  trials=20 ===
+PK 1184 B (1 frames)  |  CT 1088 B (1 frames)  |  payload/frame=2048 B
+[NOISE XL] target 5000 fps -> actual 4997 fps (7496 frames / 1500 ms)
+SS match: 20/20 trials  |  PK sent in 1 frames, CT in 1 frames
+
+Handshake total    n= 20  min=   316  p50=   334  avg=   419  p95=   756  max=   756  sd=  170  (us)
+Encaps (ECU1)      n= 20  min=   132  p50=   133  avg=   134  p95=   155  max=   155  sd=    5  (us)
+Decaps (ECU2)      n= 20  min=   147  p50=   150  avg=   152  p95=   182  max=   182  sd=    8  (us)
+
+=== ML-KEM-768 over CAN XL on vcan0  |  noise=20000 fps  |  trials=20 ===
+PK 1184 B (1 frames)  |  CT 1088 B (1 frames)  |  payload/frame=2048 B
+[NOISE XL] target 20000 fps -> actual 20000 fps (30001 frames / 1500 ms)
+SS match: 20/20 trials  |  PK sent in 1 frames, CT in 1 frames
+
+Handshake total    n= 20  min=   316  p50=   324  avg=   330  p95=   412  max=   412  sd=   20  (us)
+Encaps (ECU1)      n= 20  min=   132  p50=   132  avg=   135  p95=   166  max=   166  sd=    8  (us)
+Decaps (ECU2)      n= 20  min=   147  p50=   148  avg=   150  p95=   180  max=   180  sd=    7  (us)
+
+=== ML-KEM-768 over CAN XL on vcan0  |  noise=50000 fps  |  trials=20 ===
+PK 1184 B (1 frames)  |  CT 1088 B (1 frames)  |  payload/frame=2048 B
+[NOISE XL] target 50000 fps -> actual 49967 fps (74951 frames / 1500 ms)
+SS match: 20/20 trials  |  PK sent in 1 frames, CT in 1 frames
+
+Handshake total    n= 20  min=   335  p50=   362  avg=   366  p95=   427  max=   427  sd=   18  (us)
+Encaps (ECU1)      n= 20  min=   132  p50=   133  avg=   136  p95=   160  max=   160  sd=    7  (us)
+Decaps (ECU2)      n= 20  min=   147  p50=   148  avg=   150  p95=   176  max=   176  sd=    6  (us)
+
+=== ML-KEM-768 over CAN XL on vcan0  |  noise=100000 fps  |  trials=20 ===
+PK 1184 B (1 frames)  |  CT 1088 B (1 frames)  |  payload/frame=2048 B
+[NOISE XL] target 100000 fps -> actual 100000 fps (150001 frames / 1500 ms)
+SS match: 20/20 trials  |  PK sent in 1 frames, CT in 1 frames
+
+Handshake total    n= 20  min=   406  p50=   417  avg=   423  p95=   508  max=   508  sd=   23  (us)
+Encaps (ECU1)      n= 20  min=   132  p50=   136  avg=   137  p95=   163  max=   163  sd=    7  (us)
+Decaps (ECU2)      n= 20  min=   147  p50=   148  avg=   149  p95=   170  max=   170  sd=    5  (us)

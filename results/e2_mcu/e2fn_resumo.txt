@@ -1,0 +1,19 @@
+E2 com Falcon (PQClean clean) no MCU, 1/5 Mbit/s; tempos em ms (p50 / p99); fonte e2fn_trials.csv
+
+ML-KEM-1024 + Falcon-1024: ok 500/500 sem, 500/500 com | hs 38.78/39.09 → com fundo 38.83/39.27 (Δmédia +46 µs) | verify MCU 13.85 ms (2.22 M ciclos), encaps 12.90 ms, sign ECU2 (Variscite) 2.54 ms
+ML-KEM-1024 + Falcon-512: ok 500/500 sem, 500/500 com | hs 31.16/31.49 → com fundo 31.19/31.67 (Δmédia +32 µs) | verify MCU 7.83 ms (1.25 M ciclos), encaps 12.90 ms, sign ECU2 (Variscite) 1.24 ms
+ML-KEM-512 + Falcon-1024: ok 500/500 sem, 500/500 com | hs 26.27/26.43 → com fundo 26.28/26.72 (Δmédia +4 µs) | verify MCU 13.11 ms (2.10 M ciclos), encaps 4.92 ms, sign ECU2 (Variscite) 2.51 ms
+ML-KEM-512 + Falcon-512: ok 500/500 sem, 500/500 com | hs 18.64/18.83 → com fundo 18.68/19.16 (Δmédia +66 µs) | verify MCU 7.08 ms (1.13 M ciclos), encaps 4.92 ms, sign ECU2 (Variscite) 1.23 ms
+ML-KEM-768 + Falcon-1024: ok 500/500 sem, 500/500 com | hs 31.59/31.86 → com fundo 31.63/32.15 (Δmédia +70 µs) | verify MCU 13.55 ms (2.17 M ciclos), encaps 8.24 ms, sign ECU2 (Variscite) 2.51 ms
+ML-KEM-768 + Falcon-512: ok 500/500 sem, 500/500 com | hs 23.55/24.22 → com fundo 23.98/24.55 (Δmédia +276 µs) | verify MCU 7.53 ms (1.20 M ciclos), encaps 8.24 ms, sign ECU2 (Variscite) 1.23 ms
+
+Regressão ML-DSA (firmware com Falcon, 100/comb.) × firmware anterior (e2_ctl_fd_1_5, 500/comb.): p50 hs e verify (ms)
+  ML-KEM-1024 + ML-DSA-44: ok 100/100 | hs 58.16 vs 58.08 | verify 31.06 vs 31.03
+  ML-KEM-1024 + ML-DSA-65: ok 100/100 | hs 82.35 vs 82.33 | verify 53.27 vs 53.26
+  ML-KEM-1024 + ML-DSA-87: ok 100/100 | hs 123.55 vs 123.52 | verify 91.39 vs 91.41
+  ML-KEM-512 + ML-DSA-44: ok 200/200 | hs 45.40 vs 45.41 | verify 30.17 vs 30.15
+  ML-KEM-512 + ML-DSA-65: ok 200/200 | hs 69.63 vs 69.64 | verify 52.38 vs 52.38
+  ML-KEM-512 + ML-DSA-87: ok 200/200 | hs 110.81 vs 110.80 | verify 90.50 vs 90.52
+  ML-KEM-768 + ML-DSA-44: ok 200/200 | hs 50.80 vs 50.77 | verify 30.61 vs 30.61
+  ML-KEM-768 + ML-DSA-65: ok 100/100 | hs 74.97 vs 74.99 | verify 52.84 vs 52.82
+  ML-KEM-768 + ML-DSA-87: ok 100/100 | hs 116.08 vs 116.16 | verify 90.95 vs 90.95

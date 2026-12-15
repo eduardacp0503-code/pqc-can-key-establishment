@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the article."
+title: "Artifact: post-quantum key establishment over CAN FD and CAN XL"
+authors:
+  - family-names: Pissolatto
+    given-names: Eduarda Cristina
+  - family-names: Branco
+    given-names: Paula
+  - family-names: Hessel
+    given-names: Fabiano
+license: MIT
+doi: "10.5281/zenodo.XXXXXXX"

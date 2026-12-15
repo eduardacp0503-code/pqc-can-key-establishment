@@ -1,0 +1,21 @@
+E1 — fechamento (30/11/2026). Fonte: results/e1_fisico/e1_trials.csv (32000 handshakes ok)
+
+Calibração a 1/2: L (latência fora do fio) = mediana 1521 us (min 1113, max 1872, n=32); bits extras de stuffing por frame: mediana 21.9 (min 19.7, max 57.7)
+Previsão a 1/5 (fora da amostra), p50 medido / previsto - 1: mediana -4.9%, min -10.3%, max +1.8%, |erro| <= 5%: 16/32, <= 15%: 32/32
+Critério 'faixa do modelo + 15%': 32/32 combinações dentro
+
+Combinações a 1/5 com p99 entre 11.2 e 16.8 ms (limiar 14.0 ms):
+  ML-KEM-768 + Falcon-1024: p50 10.21 ms, p99 11.22 ms, max 11.27 ms, 59 frames
+  ML-KEM-512 + ML-DSA-44: p50 10.36 ms, p99 11.37 ms, max 11.44 ms, 63 frames
+  ECDH-P256 + ML-DSA-65: p50 10.99 ms, p99 11.73 ms, max 11.86 ms, 56 frames
+  ML-KEM-1024 + Falcon-512: p50 10.41 ms, p99 11.77 ms, max 11.86 ms, 62 frames
+  ML-KEM-512 + ECDSA-P384: p50 11.92 ms, p99 12.72 ms, max 12.84 ms, 27 frames
+  ML-KEM-768 + ML-DSA-44: p50 12.10 ms, p99 13.16 ms, max 13.25 ms, 74 frames
+  ML-KEM-1024 + Falcon-1024: p50 12.22 ms, p99 13.52 ms, max 13.69 ms, 73 frames
+  ML-KEM-512 + ML-DSA-65: p50 12.57 ms, p99 13.56 ms, max 13.88 ms, 77 frames
+  ML-KEM-768 + ECDSA-P384: p50 13.66 ms, p99 14.42 ms, max 14.46 ms, 38 frames
+  ECDH-P256 + ML-DSA-87: p50 14.39 ms, p99 15.11 ms, max 17.48 ms, 77 frames
+  ML-KEM-768 + ML-DSA-65: p50 14.25 ms, p99 15.26 ms, max 15.32 ms, 88 frames
+  ML-KEM-1024 + ML-DSA-44: p50 14.20 ms, p99 15.51 ms, max 15.65 ms, 88 frames
+
+A 1/5: p99 < 14.0 ms em 19/32 combinações (n=500 cada; sem tráfego de fundo).

@@ -1,0 +1,40 @@
+== L=0 ms ==
+  FD 1/5  100ms 24/24  20ms 19-20/12-13  10ms 5/3  5ms 0/0
+  FD 1/8  100ms 24/24  20ms 22/16-19  10ms 8-10/6-7  5ms 0-2/0
+  XL 10   100ms 24/24  20ms 24/21  10ms 20/13  5ms 9/3-4
+  XL 20   100ms 24/24  20ms 24/21  10ms 21/16  5ms 17-18/7
+== L=1.11 ms ==
+  FD 1/5  100ms 24/24  20ms 17-19/11-12  10ms 3-4/2  5ms 0/0
+  FD 1/8  100ms 24/24  20ms 21-22/15-16  10ms 7-8/4  5ms 0/0
+  XL 10   100ms 24/24  20ms 23/21  10ms 19/11  5ms 5/0
+  XL 20   100ms 24/24  20ms 24/21  10ms 21/14  5ms 14/3
+== L=1.52 ms ==
+  FD 1/5  100ms 24/24  20ms 17-19/11  10ms 2-3/1-2  5ms 0/0
+  FD 1/8  100ms 24/24  20ms 21/14-15  10ms 5-8/4  5ms 0/0
+  XL 10   100ms 24/24  20ms 23/20  10ms 18/11  5ms 3/0
+  XL 20   100ms 24/24  20ms 24/21  10ms 20/13  5ms 12/2
+== L=1.87 ms ==
+  FD 1/5  100ms 24/24  20ms 17-18/11  10ms 2-3/1  5ms 0/0
+  FD 1/8  100ms 24/24  20ms 21/14-15  10ms 5-7/3-4  5ms 0/0
+  XL 10   100ms 24/24  20ms 23/20  10ms 17/10-11  5ms 2/0
+  XL 20   100ms 24/24  20ms 24/21  10ms 19/13  5ms 10/1
+
+== Casos citados (steady, superior/inferior) ==
+  ML-KEM-512+Falcon-512 FD 1/8: L=0 4.94-5.39; L=1.52 6.46-6.91 ms
+  ML-KEM-512+ECDSA-P256 FD 1/8: L=0 4.94-5.28; L=1.52 6.47-6.80 ms
+  ECDH-P256+Falcon-512 FD 1/5: L=0 4.37-4.56; L=1.52 5.89-6.08 ms
+  ECDH-P256+Falcon-512 FD 1/8: L=0 3.55-3.75; L=1.52 5.07-5.27 ms
+  ECDH-P256+ECDSA-P256 FD 1/8: L=0 3.20-3.27; L=1.52 4.72-4.79 ms
+  ML-KEM-768+Falcon-512 XL 1/10: L=0 3.42-3.45; L=1.52 4.94-4.97 ms
+
+== Taxa mínima de dados para 5 ms (estimativa superior, steady) com L = 1.52 ms ==
+  FD ECDH-P256+Falcon-512: L=0 4.2  L=1.52 10.0 Mbit/s
+  XL ECDH-P256+Falcon-512: L=0 2.6  L=1.52 4.9 Mbit/s
+  FD ECDH-P256+ECDSA-P256: L=0 1.8  L=1.52 5.7 Mbit/s
+  XL ECDH-P256+ECDSA-P256: L=0 1.0  L=1.52 3.2 Mbit/s
+  FD ML-KEM-512+Falcon-512: L=0 9.1  L=1.52 20.5 Mbit/s
+  XL ML-KEM-512+Falcon-512: L=0 4.8  L=1.52 7.4 Mbit/s
+  FD ML-KEM-768+Falcon-512: L=0 15.4  L=1.52 55.4 Mbit/s
+  XL ML-KEM-768+Falcon-512: L=0 6.4  L=1.52 9.9 Mbit/s
+  FD ML-KEM-768+ML-DSA-44: L=0 65.7  L=1.52 inf Mbit/s
+  XL ML-KEM-768+ML-DSA-44: L=0 10.1  L=1.52 16.1 Mbit/s

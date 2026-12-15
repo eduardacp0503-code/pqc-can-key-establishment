@@ -1,0 +1,146 @@
+=========================================================
+= tag=kemonly_fd  trials=500  reps=1  combos=4
+= prefix=''  opts='--warmup all --cpu-ecu1 0 --cpu-ecu2 1'
+= 2026-10-02T19:09:05+00:00
+=========================================================
+----- [1/4] (kemonly_fd) ML-KEM-512 + NONE -----
+
+=== Matrix v2: KEM=ML-KEM-512 + SIG=NONE | transport=FD on vcan0 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=500 | tag=kemonly_fd ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 0 B (0 frames) | payload/frame=64 B
+Total handshake frames: 25  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials  (SIG=NONE: counted as ok)
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+Handshake total    n= 500  min=   439  p50=   514  avg=   530  p95=   819  p99=   862  max=   923  sd=   91  (us)
+Keygen (ECU2)      n= 500  min=    76  p50=    77  avg=    77  p95=    83  p99=    93  max=   106  sd=    3  (us)
+Sign (ECU2)        n= 500  min=     0  p50=     0  avg=     0  p95=     2  p99=     2  max=     2  sd=    0  (us)
+Verify (ECU1)      n= 500  min=     0  p50=     0  avg=     0  p95=     0  p99=     0  max=     0  sd=    0  (us)
+Encaps (ECU1)      n= 500  min=    89  p50=    90  avg=    91  p95=    97  p99=   109  max=   115  sd=    3  (us)
+Decaps (ECU2)      n= 500  min=    98  p50=    99  avg=    99  p95=   103  p99=   111  max=   128  sd=    2  (us)
+Dumped 500 trials to results/campaign2/trials.csv
+----- [2/4] (kemonly_fd) ML-KEM-768 + NONE -----
+
+=== Matrix v2: KEM=ML-KEM-768 + SIG=NONE | transport=FD on vcan0 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=500 | tag=kemonly_fd ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 0 B (0 frames) | payload/frame=64 B
+Total handshake frames: 36  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials  (SIG=NONE: counted as ok)
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+Handshake total    n= 500  min=   643  p50=   746  avg=   768  p95=   989  p99=  1108  max=  1141  sd=  101  (us)
+Keygen (ECU2)      n= 500  min=   119  p50=   120  avg=   122  p95=   130  p99=   140  max=   151  sd=    4  (us)
+Sign (ECU2)        n= 500  min=     0  p50=     0  avg=     0  p95=     2  p99=     2  max=     2  sd=    0  (us)
+Verify (ECU1)      n= 500  min=     0  p50=     0  avg=     0  p95=     0  p99=     0  max=     0  sd=    0  (us)
+Encaps (ECU1)      n= 500  min=   132  p50=   133  avg=   134  p95=   146  p99=   152  max=   155  sd=    4  (us)
+Decaps (ECU2)      n= 500  min=   147  p50=   148  avg=   149  p95=   156  p99=   169  max=   179  sd=    4  (us)
+Dumped 500 trials to results/campaign2/trials.csv
+----- [3/4] (kemonly_fd) ML-KEM-1024 + NONE -----
+
+=== Matrix v2: KEM=ML-KEM-1024 + SIG=NONE | transport=FD on vcan0 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=500 | tag=kemonly_fd ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 0 B (0 frames) | payload/frame=64 B
+Total handshake frames: 50  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials  (SIG=NONE: counted as ok)
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+Handshake total    n= 500  min=   899  p50=  1042  avg=  1045  p95=  1190  p99=  1332  max=  1611  sd=   90  (us)
+Keygen (ECU2)      n= 500  min=   172  p50=   174  avg=   175  p95=   187  p99=   193  max=   201  sd=    4  (us)
+Sign (ECU2)        n= 500  min=     0  p50=     0  avg=     0  p95=     2  p99=     2  max=     2  sd=    0  (us)
+Verify (ECU1)      n= 500  min=     0  p50=     0  avg=     0  p95=     0  p99=     0  max=     0  sd=    0  (us)
+Encaps (ECU1)      n= 500  min=   190  p50=   192  avg=   194  p95=   205  p99=   212  max=   216  sd=    4  (us)
+Decaps (ECU2)      n= 500  min=   213  p50=   214  avg=   215  p95=   227  p99=   238  max=   262  sd=    5  (us)
+Dumped 500 trials to results/campaign2/trials.csv
+----- [4/4] (kemonly_fd) ECDH-P256 + NONE -----
+
+=== Matrix v2: KEM=ECDH-P256 + SIG=NONE | transport=FD on vcan0 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=500 | tag=kemonly_fd ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 0 B (0 frames) | payload/frame=64 B
+Total handshake frames: 4  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials  (SIG=NONE: counted as ok)
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+Handshake total    n= 500  min=  1350  p50=  1887  avg=  1925  p95=  2406  p99=  2426  max=  2432  sd=  326  (us)
+Keygen (ECU2)      n= 500  min=   221  p50=   225  avg=   226  p95=   240  p99=   247  max=   252  sd=    5  (us)
+Sign (ECU2)        n= 500  min=     0  p50=     0  avg=     0  p95=     2  p99=     2  max=     2  sd=    0  (us)
+Verify (ECU1)      n= 500  min=     0  p50=     0  avg=     0  p95=     0  p99=     0  max=     0  sd=    0  (us)
+Encaps (ECU1)      n= 500  min=   755  p50=   763  avg=   766  p95=   783  p99=   795  max=   803  sd=    9  (us)
+Decaps (ECU2)      n= 500  min=   533  p50=   537  avg=   538  p95=   554  p99=   563  max=   604  sd=    6  (us)
+Dumped 500 trials to results/campaign2/trials.csv
+=========================================================
+= tag=kemonly_xl  trials=500  reps=1  combos=4
+= prefix=''  opts='--warmup all --cpu-ecu1 0 --cpu-ecu2 1 --xl'
+= 2026-10-02T19:09:07+00:00
+=========================================================
+----- [1/4] (kemonly_xl) ML-KEM-512 + NONE -----
+
+=== Matrix v2: KEM=ML-KEM-512 + SIG=NONE | transport=XL on vcan0 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=500 | tag=kemonly_xl ===
+KEM PK 800 B (1 frames) | KEM CT 768 B (1 frames) | SIG wire 0 B (0 frames) | payload/frame=2048 B
+Total handshake frames: 2  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials  (SIG=NONE: counted as ok)
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+Handshake total    n= 500  min=   234  p50=   241  avg=   407  p95=   754  p99=  1282  max=  1291  sd=  238  (us)
+Keygen (ECU2)      n= 500  min=    76  p50=    77  avg=    77  p95=    81  p99=    87  max=    97  sd=    2  (us)
+Sign (ECU2)        n= 500  min=     0  p50=     0  avg=     0  p95=     2  p99=     2  max=     2  sd=    0  (us)
+Verify (ECU1)      n= 500  min=     0  p50=     0  avg=     0  p95=     0  p99=     0  max=     0  sd=    0  (us)
+Encaps (ECU1)      n= 500  min=    89  p50=    90  avg=    92  p95=   105  p99=   109  max=   118  sd=    5  (us)
+Decaps (ECU2)      n= 500  min=    97  p50=    98  avg=    99  p95=   104  p99=   115  max=   158  sd=    3  (us)
+Dumped 500 trials to results/campaign2/trials.csv
+----- [2/4] (kemonly_xl) ML-KEM-768 + NONE -----
+
+=== Matrix v2: KEM=ML-KEM-768 + SIG=NONE | transport=XL on vcan0 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=500 | tag=kemonly_xl ===
+KEM PK 1184 B (1 frames) | KEM CT 1088 B (1 frames) | SIG wire 0 B (0 frames) | payload/frame=2048 B
+Total handshake frames: 2  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials  (SIG=NONE: counted as ok)
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+Handshake total    n= 500  min=   327  p50=   723  avg=   672  p95=  1370  p99=  1371  max=  1380  sd=  307  (us)
+Keygen (ECU2)      n= 500  min=   119  p50=   121  avg=   122  p95=   131  p99=   144  max=   152  sd=    4  (us)
+Sign (ECU2)        n= 500  min=     0  p50=     0  avg=     0  p95=     2  p99=     2  max=     2  sd=    0  (us)
+Verify (ECU1)      n= 500  min=     0  p50=     0  avg=     0  p95=     0  p99=     0  max=     0  sd=    0  (us)
+Encaps (ECU1)      n= 500  min=   132  p50=   135  avg=   135  p95=   142  p99=   152  max=   520  sd=   17  (us)
+Decaps (ECU2)      n= 500  min=   146  p50=   149  avg=   149  p95=   156  p99=   172  max=   200  sd=    4  (us)
+Dumped 500 trials to results/campaign2/trials.csv
+----- [3/4] (kemonly_xl) ML-KEM-1024 + NONE -----
+
+=== Matrix v2: KEM=ML-KEM-1024 + SIG=NONE | transport=XL on vcan0 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=500 | tag=kemonly_xl ===
+KEM PK 1568 B (1 frames) | KEM CT 1568 B (1 frames) | SIG wire 0 B (0 frames) | payload/frame=2048 B
+Total handshake frames: 2  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials  (SIG=NONE: counted as ok)
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+Handshake total    n= 500  min=   451  p50=   792  avg=   846  p95=  1498  p99=  1516  max=  1530  sd=  351  (us)
+Keygen (ECU2)      n= 500  min=   172  p50=   175  avg=   175  p95=   186  p99=   192  max=   202  sd=    4  (us)
+Sign (ECU2)        n= 500  min=     0  p50=     0  avg=     0  p95=     2  p99=     2  max=     2  sd=    0  (us)
+Verify (ECU1)      n= 500  min=     0  p50=     0  avg=     0  p95=     0  p99=     0  max=     0  sd=    0  (us)
+Encaps (ECU1)      n= 500  min=   189  p50=   193  avg=   195  p95=   210  p99=   221  max=   285  sd=    7  (us)
+Decaps (ECU2)      n= 500  min=   212  p50=   215  avg=   215  p95=   226  p99=   237  max=   241  sd=    4  (us)
+Dumped 500 trials to results/campaign2/trials.csv
+----- [4/4] (kemonly_xl) ECDH-P256 + NONE -----
+
+=== Matrix v2: KEM=ECDH-P256 + SIG=NONE | transport=XL on vcan0 | cold=0 | warmup=all | cpu_ecu1=0 cpu_ecu2=1 | trials=500 | tag=kemonly_xl ===
+KEM PK 65 B (1 frames) | KEM CT 65 B (1 frames) | SIG wire 0 B (0 frames) | payload/frame=2048 B
+Total handshake frames: 2  (PK + SIG + CT)
+[affinity] ECU1 running on CPU 0 (requested 0)
+[affinity] ECU2 running on CPU 1 (requested 1)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials  (SIG=NONE: counted as ok)
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+Handshake total    n= 500  min=  1339  p50=  1624  avg=  1685  p95=  2399  p99=  2417  max=  2431  sd=  343  (us)
+Keygen (ECU2)      n= 500  min=   221  p50=   224  avg=   224  p95=   229  p99=   246  max=   252  sd=    4  (us)
+Sign (ECU2)        n= 500  min=     0  p50=     0  avg=     0  p95=     2  p99=     2  max=     2  sd=    0  (us)
+Verify (ECU1)      n= 500  min=     0  p50=     0  avg=     0  p95=     0  p99=     0  max=     0  sd=    0  (us)
+Encaps (ECU1)      n= 500  min=   753  p50=   767  avg=   770  p95=   790  p99=   808  max=   831  sd=   12  (us)
+Decaps (ECU2)      n= 500  min=   532  p50=   536  avg=   537  p95=   554  p99=   558  max=   572  sd=    5  (us)
+Dumped 500 trials to results/campaign2/trials.csv

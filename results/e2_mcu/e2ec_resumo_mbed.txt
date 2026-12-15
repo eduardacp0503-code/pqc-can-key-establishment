@@ -1,0 +1,26 @@
+E2, ECC no MCU com mbedTLS 3.6.8 (1/5 Mbit/s). ms: p50/p99. Sem fundo 500, com fundo 200 por combinação. Fonte e2ec_trials.csv
+ML-KEM-512 + ECDSA-P256: ok 500/500 / 200/200 | hs 308.08/308.49 → fundo 308.03/308.56 (Δmédia -52 µs) | MCU verify 297.99, encaps 4.92 | decaps ECU2 0.12
+ML-KEM-512 + ECDSA-P384: ok 500/500 / 200/200 | hs 636.50/637.05 → fundo 636.36/637.06 (Δmédia -141 µs) | MCU verify 626.46, encaps 4.92 | decaps ECU2 0.12
+ML-KEM-768 + ECDSA-P256: ok 500/500 / 200/200 | hs 313.10/313.51 → fundo 313.23/313.85 (Δmédia +160 µs) | MCU verify 298.11, encaps 8.24 | decaps ECU2 0.17
+ML-KEM-768 + ECDSA-P384: ok 500/500 / 200/200 | hs 641.80/642.36 → fundo 641.62/642.35 (Δmédia -157 µs) | MCU verify 626.84, encaps 8.24 | decaps ECU2 0.17
+ML-KEM-1024 + ECDSA-P256: ok 500/500 / 200/200 | hs 320.35/320.83 → fundo 320.15/320.56 (Δmédia -193 µs) | MCU verify 298.48, encaps 12.90 | decaps ECU2 0.25
+ML-KEM-1024 + ECDSA-P384: ok 500/500 / 200/200 | hs 649.12/649.74 → fundo 649.19/649.75 (Δmédia +39 µs) | MCU verify 627.30, encaps 12.90 | decaps ECU2 0.24
+ECDH-P256 + ECDSA-P256: ok 500/500 / 200/200 | hs 569.58/570.09 → fundo 569.68/570.28 (Δmédia +108 µs) | MCU verify 297.50, encaps 269.41 | decaps ECU2 0.56
+ECDH-P256 + ECDSA-P384: ok 500/500 / 200/200 | hs 897.76/898.53 → fundo 897.62/898.29 (Δmédia -131 µs) | MCU verify 625.69, encaps 269.41 | decaps ECU2 0.57
+ECDH-P256 + ML-DSA-44: ok 500/500 / 200/200 | hs 306.54/306.98 → fundo 306.55/307.17 (Δmédia +15 µs) | MCU verify 29.29, encaps 269.42 | decaps ECU2 0.56
+ECDH-P256 + ML-DSA-65: ok 500/500 / 200/200 | hs 330.76/331.31 → fundo 330.81/331.43 (Δmédia +47 µs) | MCU verify 51.50, encaps 269.41 | decaps ECU2 0.57
+ECDH-P256 + ML-DSA-87: ok 500/500 / 200/200 | hs 371.96/372.47 → fundo 372.00/372.84 (Δmédia +47 µs) | MCU verify 89.66, encaps 269.42 | decaps ECU2 0.57
+ECDH-P256 + Falcon-512: ok 500/500 / 200/200 | hs 279.72/280.15 → fundo 279.76/280.22 (Δmédia +22 µs) | MCU verify 6.20, encaps 269.41 | decaps ECU2 0.56
+ECDH-P256 + Falcon-1024: ok 500/500 / 200/200 | hs 287.35/287.74 → fundo 287.35/287.95 (Δmédia +24 µs) | MCU verify 12.22, encaps 269.42 | decaps ECU2 0.56
+
+Adulteração (1 em cada 2 tentativas):
+### tamper ML-KEM-512 ML-DSA-44
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)
+### tamper ML-KEM-512 Falcon-512
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)
+### tamper ML-KEM-512 Falcon-1024
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)
+### tamper ML-KEM-512 ECDSA-P256
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)
+### tamper ML-KEM-512 ECDSA-P384
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)

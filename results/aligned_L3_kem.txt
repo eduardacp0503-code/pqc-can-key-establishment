@@ -1,0 +1,53 @@
+=========================================================
+= KEM sweep — NIST security level 3
+= 2025-06-26T15:31:23+00:00
+=========================================================
+
+--- ML-KEM-768 (PQC) ---
+
+=== ML-KEM-768 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 1184 B (19 frames)  |  CT 1088 B (17 frames)  |  payload/frame=64 B
+
+=== ML-KEM-768 over CAN FD on vcan0  |  noise=0 fps  |  trials=20  |  filter=kernel ===
+PK 1184 B (19 frames)  |  CT 1088 B (17 frames)  |  payload/frame=64 B
+SS match: 20/20 trials
+
+Handshake total    n= 20  min=  729  p50= 1099  avg=  984  p95= 1189  max= 1189  sd= 171  (us)
+Handshake CPU      n= 20  min=  284  p50=  505  avg=  424  p95=  556  max=  556  sd= 108  (us)
+Contention (w-c)   n= 20  min=  445  p50=  590  avg=  559  p95=  659  max=  659  sd=  64  (us)
+Encaps (ECU1)      n= 20  min=  133  p50=  136  avg=  140  p95=  162  max=  162  sd=   9  (us)
+Decaps (ECU2)      n= 20  min=  148  p50=  150  avg=  153  p95=  177  max=  177  sd=   8  (us)
+
+--- ECDH-P384 (classical) ---
+
+=== ECDH-P384 over CAN FD on vcan0  |  trials=20 ===
+PK 49 B (1 frames)  |  CT 49 B (1 frames)
+
+=== ECDH-P384 over CAN FD on vcan0  |  trials=20 ===
+PK 49 B (1 frames)  |  CT 49 B (1 frames)
+
+SS match: 20/20 trials
+
+Keypair gen        n= 20  min=   7138  p50=   7167  avg=   7166  p95=   7223  max=   7223  sd=    18  (us)
+ECU2 crypto        n= 20  min=  11699  p50=  11722  avg=  11738  p95=  12088  max=  12088  sd=    83  (us)
+ECU1 crypto        n= 20  min=  18856  p50=  18887  avg=  18904  p95=  19310  max=  19310  sd=    97  (us)
+Handshake total    n= 20  min=  30633  p50=  30678  avg=  30719  p95=  31520  max=  31520  sd=   189  (us)
+Handshake CPU      n= 20  min=  11687  p50=  11710  avg=  11724  p95=  12033  max=  12033  sd=    73  (us)
+Contention (w-c)   n= 20  min=  18942  p50=  18966  avg=  18995  p95=  19487  max=  19487  sd=   117  (us)
+
+--- RSA-3072 (classical) ---
+
+=== RSA-3072 over CAN FD on vcan0  |  trials=20 ===
+PK 422 B (7 frames)  |  CT 384 B (6 frames)
+
+=== RSA-3072 over CAN FD on vcan0  |  trials=20 ===
+PK 422 B (7 frames)  |  CT 384 B (6 frames)
+
+SS match: 20/20 trials
+
+Keypair gen        n= 20  min=2412249  p50=5562776  avg=5939321  p95=13507160  max=13507160  sd=2955303  (us)
+ECU2 crypto        n= 20  min=  31531  p50=  31625  avg=  31629  p95=  31729  max=  31729  sd=    63  (us)
+ECU1 crypto        n= 20  min=   3707  p50=   3764  avg=   3796  p95=   4360  max=   4360  sd=   137  (us)
+Handshake total    n= 20  min=  35608  p50=  35780  avg=  35812  p95=  36488  max=  36488  sd=   175  (us)
+Handshake CPU      n= 20  min=  31541  p50=  31686  avg=  31681  p95=  31843  max=  31843  sd=    66  (us)
+Contention (w-c)   n= 20  min=   3995  p50=   4131  avg=   4130  p95=   4645  max=   4645  sd=   138  (us)

@@ -1,0 +1,10 @@
+Fonte: e2_gpio_mlkem512_falcon512_24MHz_1.vcd, e2_gpio_mlkem512_falcon512_24MHz_2.vcd, e2_gpio_mlkem512_falcon512_24MHz_3.vcd
+Handshakes completos: 93; frames ECU2 por handshake (moda) = 25 (distribuicao [25]); frames ECU1 (moda) = 13 (distribuicao [13]); usados os 93 com as duas modas
+ecu2_burst_ms      mediana 3.620  min 3.611  max 3.681  (n=93)
+rx_to_gpio_ms      mediana 0.012  min 0.010  max 0.012  (n=93)
+gpio_ms            mediana 12.004  min 12.000  max 12.160  (n=93)
+gpio_to_tx_ms      mediana 0.009  min 0.008  max 0.011  (n=93)
+ecu1_burst_ms      mediana 1.869  min 1.864  max 1.877  (n=93)
+first_to_last_ms   mediana 17.515  min 17.504  max 17.708  (n=93)
+frame_ecu2_us      mediana 131.458  min 126.750  max 149.333  (n=2325)
+Representativo: e2_gpio_mlkem512_falcon512_24MHz_3.vcd, pulso em 516.593 ms da captura

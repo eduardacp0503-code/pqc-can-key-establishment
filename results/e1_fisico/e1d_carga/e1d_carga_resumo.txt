@@ -1,0 +1,65 @@
+
+ML-KEM-512 + ECDSA-P384
+  idle_30/11   todos              n=10000/10000 p50  11.93  p99  12.72 [IC 12.70–12.74; boot 12.70–12.72] blocos 12.68–12.79  → cumpre / boot cumpre
+  ctl_06/12    todos              n=10000/10000 p50  11.96  p99  12.74 [IC 12.72–12.75; boot 12.72–12.75] blocos 12.69–12.78  → cumpre / boot cumpre
+  bg100_06/12  todos              n=10000/10000 p50  12.55  p99  13.63 [IC 13.60–13.66; boot 13.60–13.66] blocos 13.53–13.69  → cumpre / boot cumpre  Δp50 +592 µs, Δp99 +888 µs
+  ctl_13/12    todos              n=10000/10000 p50  12.01  p99  12.69 [IC 12.69–12.71; boot 12.69–12.70] blocos 12.66–12.71  → cumpre / boot cumpre
+  bg200_13/12  todos              n=10000/10000 p50  13.69  p99  14.89 [IC 14.85–14.92; boot 14.83–14.92] blocos 14.77–14.98  → nao cumpre / boot nao cumpre  Δp50 +1687 µs, Δp99 +2192 µs
+  bg250_13/12  todos              n=8979/9000 p50  13.70  p99  14.83 [IC 14.81–14.88; boot 14.81–14.88] blocos 14.75–14.91  → nao cumpre / boot nao cumpre  Δp50 +1689 µs, Δp99 +2139 µs
+  bg250_13/12  sem_bloco_afetado  n=8000/9000 p50  13.70  p99  14.83 [IC 14.80–14.88; boot 14.79–14.87] blocos 14.75–14.91  → nao cumpre / boot nao cumpre  Δp50 +1692 µs, Δp99 +2135 µs
+
+ML-KEM-768 + ML-DSA-44
+  idle_30/11   todos              n=10000/10000 p50  12.03  p99  13.06 [IC 13.03–13.08; boot 13.04–13.06] blocos 13.01–13.10  → cumpre / boot cumpre
+  ctl_06/12    todos              n=10000/10000 p50  12.04  p99  13.09 [IC 13.06–13.11; boot 13.06–13.10] blocos 13.03–13.11  → cumpre / boot cumpre
+  bg100_06/12  todos              n=10000/10000 p50  12.53  p99  13.80 [IC 13.77–13.83; boot 13.77–13.81] blocos 13.74–13.83  → cumpre / boot cumpre  Δp50 +492 µs, Δp99 +713 µs
+  ctl_13/12    todos              n=10000/10000 p50  12.19  p99  13.15 [IC 13.14–13.17; boot 13.13–13.17] blocos 13.11–13.19  → cumpre / boot cumpre
+  bg200_13/12  todos              n=10000/10000 p50  12.64  p99  13.86 [IC 13.81–13.88; boot 13.84–13.88] blocos 13.80–13.92  → cumpre / boot cumpre  Δp50 +445 µs, Δp99 +713 µs
+  bg250_13/12  todos              n=10000/10000 p50  12.69  p99  13.83 [IC 13.81–13.87; boot 13.81–13.86] blocos 13.77–13.91  → cumpre / boot cumpre  Δp50 +499 µs, Δp99 +685 µs
+
+ML-KEM-1024 + Falcon-1024
+  idle_30/11   todos              n=10000/10000 p50  12.20  p99  13.45 [IC 13.41–13.48; boot 13.40–13.48] blocos 13.32–13.50  → cumpre / boot cumpre
+  ctl_06/12    todos              n=10000/10000 p50  12.21  p99  13.48 [IC 13.47–13.51; boot 13.47–13.51] blocos 13.41–13.58  → cumpre / boot cumpre
+  bg100_06/12  todos              n=10000/10000 p50  12.76  p99  14.15 [IC 14.12–14.20; boot 14.12–14.20] blocos 14.07–14.29  → nao cumpre / boot nao cumpre  Δp50 +553 µs, Δp99 +671 µs
+  ctl_13/12    todos              n=10000/10000 p50  12.34  p99  13.59 [IC 13.58–13.62; boot 13.58–13.62] blocos 13.56–13.62  → cumpre / boot cumpre
+  bg200_13/12  todos              n=10000/10000 p50  12.84  p99  14.33 [IC 14.30–14.37; boot 14.32–14.35] blocos 14.26–14.38  → nao cumpre / boot nao cumpre  Δp50 +504 µs, Δp99 +738 µs
+  bg250_13/12  todos              n=10000/10000 p50  12.94  p99  14.36 [IC 14.33–14.38; boot 14.32–14.37] blocos 14.21–14.39  → nao cumpre / boot nao cumpre  Δp50 +596 µs, Δp99 +765 µs
+
+ML-KEM-512 + ML-DSA-65
+  idle_30/11   todos              n=10000/10000 p50  12.56  p99  13.59 [IC 13.57–13.62; boot 13.57–13.60] blocos 13.53–13.64  → cumpre / boot cumpre
+  ctl_06/12    todos              n=10000/10000 p50  12.57  p99  13.59 [IC 13.56–13.61; boot 13.57–13.61] blocos 13.55–13.64  → cumpre / boot cumpre
+  bg100_06/12  todos              n=10000/10000 p50  13.14  p99  14.38 [IC 14.35–14.45; boot 14.34–14.45] blocos 14.26–14.49  → nao cumpre / boot nao cumpre  Δp50 +570 µs, Δp99 +796 µs
+  ctl_13/12    todos              n=10000/10000 p50  12.64  p99  13.61 [IC 13.61–13.63; boot 13.61–13.63] blocos 13.56–13.64  → cumpre / boot cumpre
+  bg200_13/12  todos              n=10000/10000 p50  13.23  p99  14.48 [IC 14.45–14.52; boot 14.45–14.52] blocos 14.40–14.61  → nao cumpre / boot nao cumpre  Δp50 +593 µs, Δp99 +870 µs
+  bg250_13/12  todos              n=10000/10000 p50  13.22  p99  14.45 [IC 14.42–14.48; boot 14.40–14.48] blocos 14.36–14.54  → nao cumpre / boot nao cumpre  Δp50 +583 µs, Δp99 +833 µs
+
+ML-KEM-768 + ECDSA-P384
+  idle_30/11   todos              n=10000/10000 p50  13.65  p99  14.41 [IC 14.40–14.42; boot 14.40–14.42] blocos 14.38–14.42  → nao cumpre / boot nao cumpre
+  ctl_06/12    todos              n=10000/10000 p50  13.64  p99  14.42 [IC 14.40–14.42; boot 14.40–14.43] blocos 14.39–14.45  → nao cumpre / boot nao cumpre
+  bg100_06/12  todos              n=10000/10000 p50  14.41  p99  15.58 [IC 15.54–15.61; boot 15.53–15.61] blocos 15.45–15.66  → nao cumpre / boot nao cumpre  Δp50 +761 µs, Δp99 +1159 µs
+  ctl_13/12    todos              n=10000/10000 p50  13.72  p99  14.40 [IC 14.39–14.41; boot 14.39–14.41] blocos 14.37–14.42  → nao cumpre / boot nao cumpre
+  bg200_13/12  todos              n=10000/10000 p50  17.18  p99  19.24 [IC 19.14–19.35; boot 18.33–19.73] blocos 16.80–20.04  → nao cumpre / boot nao cumpre  Δp50 +3458 µs, Δp99 +4837 µs
+  bg250_13/12  todos              n=10000/10000 p50  17.15  p99  19.33 [IC 19.13–19.43; boot 18.33–19.71] blocos 16.78–20.07  → nao cumpre / boot nao cumpre  Δp50 +3426 µs, Δp99 +4928 µs
+
+ECDH-P256 + ML-DSA-87
+  idle_30/11   todos              n=10000/10000 p50  14.36  p99  15.11 [IC 15.09–15.14; boot 15.09–15.13] blocos 15.08–15.21  → nao cumpre / boot nao cumpre
+  ctl_06/12    todos              n=10000/10000 p50  14.40  p99  15.12 [IC 15.11–15.15; boot 15.11–15.15] blocos 15.08–15.16  → nao cumpre / boot nao cumpre
+  bg100_06/12  todos              n=10000/10000 p50  15.39  p99  16.46 [IC 16.41–16.50; boot 16.38–16.50] blocos 16.28–16.52  → nao cumpre / boot nao cumpre  Δp50 +991 µs, Δp99 +1334 µs
+  ctl_13/12    todos              n=10000/10000 p50  14.57  p99  15.15 [IC 15.14–15.17; boot 15.13–15.17] blocos 15.07–15.18  → nao cumpre / boot nao cumpre
+  bg200_13/12  todos              n=10000/10000 p50  15.47  p99  16.63 [IC 16.59–16.68; boot 16.58–16.67] blocos 16.50–16.79  → nao cumpre / boot nao cumpre  Δp50 +901 µs, Δp99 +1478 µs
+  bg250_13/12  todos              n=10000/10000 p50  15.46  p99  16.61 [IC 16.55–16.66; boot 16.55–16.64] blocos 16.51–16.69  → nao cumpre / boot nao cumpre  Δp50 +887 µs, Δp99 +1457 µs
+
+ML-KEM-768 + ML-DSA-65
+  idle_30/11   todos              n=10000/10000 p50  14.25  p99  15.33 [IC 15.30–15.36; boot 15.29–15.35] blocos 15.25–15.40  → nao cumpre / boot nao cumpre
+  ctl_06/12    todos              n=10000/10000 p50  14.25  p99  15.29 [IC 15.27–15.32; boot 15.27–15.32] blocos 15.23–15.34  → nao cumpre / boot nao cumpre
+  bg100_06/12  todos              n=10000/10000 p50  14.89  p99  16.10 [IC 16.08–16.15; boot 16.09–16.14] blocos 16.03–16.18  → nao cumpre / boot nao cumpre  Δp50 +636 µs, Δp99 +812 µs
+  ctl_13/12    todos              n=10000/10000 p50  14.43  p99  15.34 [IC 15.32–15.36; boot 15.32–15.35] blocos 15.26–15.36  → nao cumpre / boot nao cumpre
+  bg200_13/12  todos              n=10000/10000 p50  15.05  p99  16.20 [IC 16.16–16.24; boot 16.17–16.22] blocos 16.13–16.24  → nao cumpre / boot nao cumpre  Δp50 +627 µs, Δp99 +866 µs
+  bg250_13/12  todos              n=10000/10000 p50  15.10  p99  16.19 [IC 16.16–16.22; boot 16.16–16.22] blocos 16.13–16.26  → nao cumpre / boot nao cumpre  Δp50 +674 µs, Δp99 +852 µs
+
+Cumprem 14 ms (IC todo abaixo), por execução:
+  idle_30/11: IC 4/7, bootstrap 4/7
+  ctl_06/12: IC 4/7, bootstrap 4/7
+  bg100_06/12: IC 2/7, bootstrap 2/7
+  ctl_13/12: IC 4/7, bootstrap 4/7
+  bg200_13/12: IC 1/7, bootstrap 1/7
+  bg250_13/12: IC 1/7, bootstrap 1/7

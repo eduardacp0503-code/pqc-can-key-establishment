@@ -1,0 +1,36 @@
+ML-KEM-512 + ML-DSA-44: 46 handshakes inteiros em 25 capturas (n MCU = 300)
+  rajadas (mediana, ms): A (ECU2 PK+sig) 7.344 | B (ECU1 CT) 1.738 | C 0.144; soma 9.226
+  gap1 35.238 vs verify+encaps 35.102 (excesso +0.135); gap2 33.077 vs decaps 33.124 (excesso -0.047)
+  span no barramento 77.535 vs hs das MCUs 77.360 (dif +0.175)
+  resíduo do CSV (hs − verify − encaps − decaps) 9.136 vs barramento + excessos 9.314; só rajadas 9.226 (101% do resíduo)
+  faixa do span: 77.374–78.402
+ML-KEM-768 + ML-DSA-65: 15 handshakes inteiros em 80 capturas (n MCU = 30)
+  rajadas (mediana, ms): A (ECU2 PK+sig) 10.224 | B (ECU1 CT) 2.458 | C 0.144; soma 12.825
+  gap1 61.173 vs verify+encaps 61.042 (excesso +0.130); gap2 52.991 vs decaps 53.038 (excesso -0.047)
+  span no barramento 126.997 vs hs das MCUs 126.819 (dif +0.178)
+  resíduo do CSV (hs − verify − encaps − decaps) 12.736 vs barramento + excessos 12.908; só rajadas 12.825 (101% do resíduo)
+  faixa do span: 126.895–127.103
+ML-KEM-1024 + ML-DSA-87: 11 handshakes inteiros em 80 capturas (n MCU = 30)
+  rajadas (mediana, ms): A (ECU2 PK+sig) 14.118 | B (ECU1 CT) 3.617 | C 0.144; soma 17.878
+  gap1 104.497 vs verify+encaps 104.316 (excesso +0.181); gap2 78.129 vs decaps 78.175 (excesso -0.046)
+  span no barramento 200.499 vs hs das MCUs 200.286 (dif +0.213)
+  resíduo do CSV (hs − verify − encaps − decaps) 17.788 vs barramento + excessos 18.013; só rajadas 17.878 (101% do resíduo)
+  faixa do span: 200.358–201.286
+ML-KEM-768 + ECDSA-P256: 17 handshakes inteiros em 4 capturas (n MCU = 40)
+  rajadas (mediana, ms): A (ECU2 PK+sig) 3.046 | B (ECU1 CT) 2.456 | C 0.144; soma 5.645
+  gap1 24.117 vs verify+encaps 24.179 (excesso -0.062); gap2 51.944 vs decaps 51.993 (excesso -0.049)
+  span no barramento 81.708 vs hs das MCUs 81.725 (dif -0.018)
+  resíduo do CSV (hs − verify − encaps − decaps) 5.555 vs barramento + excessos 5.534; só rajadas 5.645 (102% do resíduo)
+  faixa do span: 81.175–82.159
+ML-KEM-512 + ECDSA-P384: 18 handshakes inteiros em 8 capturas (n MCU = 40)
+  rajadas (mediana, ms): A (ECU2 PK+sig) 2.170 | B (ECU1 CT) 1.739 | C 0.144; soma 4.053
+  gap1 80.755 vs verify+encaps 80.600 (excesso +0.156); gap2 33.510 vs decaps 33.559 (excesso -0.049)
+  span no barramento 118.318 vs hs das MCUs 118.119 (dif +0.199)
+  resíduo do CSV (hs − verify − encaps − decaps) 3.961 vs barramento + excessos 4.159; só rajadas 4.053 (102% do resíduo)
+  faixa do span: 116.294–119.738
+ECDH-P256 + ECDSA-P256: 19 handshakes inteiros em 4 capturas (n MCU = 40)
+  rajadas (mediana, ms): A (ECU2 PK+sig) 0.598 | B (ECU1 CT) 0.317 | C 0.144; soma 1.059
+  gap1 32.410 vs verify+encaps 32.275 (excesso +0.135); gap2 107.287 vs decaps 107.347 (excesso -0.060)
+  span no barramento 140.712 vs hs das MCUs 140.548 (dif +0.165)
+  resíduo do CSV (hs − verify − encaps − decaps) 0.968 vs barramento + excessos 1.134; só rajadas 1.059 (109% do resíduo)
+  faixa do span: 140.197–141.242

@@ -1,0 +1,2 @@
+tag,kem,sig,temp_start,temp_end,freq_start,freq_end,cool_end
+noidle_ondemand_xl,ML-KEM-1024,Falcon-1024,78000,80000,1300000,1300000,0

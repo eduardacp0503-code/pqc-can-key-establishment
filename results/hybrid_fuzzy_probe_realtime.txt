@@ -1,0 +1,134 @@
+=========================================================
+= Hybrid probe under HCRL Fuzzy attack
+= 2000-01-01T00:25:33+00:00
+= Trials per combo:     20
+= Timeout per recv:     100 ms
+= Replayer duration:    11200 ms
+= Fuzzy dataset:        datasets/hcrl/hcrl_fuzzy.csv
+= Safe combos:          15
+= Per-trial dump:       results/hybrid_fuzzy_probe_trials.csv
+=========================================================
+
+----- [1/15]  ML-KEM-512  +  Falcon-512 -----
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=Falcon-512 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=Falcon-512 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [2/15]  ML-KEM-512  +  Falcon-1024 -----
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=Falcon-1024 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=Falcon-1024 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [3/15]  ML-KEM-512  +  ML-DSA-44 -----
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ML-DSA-44 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ML-DSA-44 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [4/15]  ML-KEM-512  +  ML-DSA-65 -----
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ML-DSA-65 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ML-DSA-65 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [5/15]  ML-KEM-512  +  ECDSA-P256 -----
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ECDSA-P256 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-512 + SIG=ECDSA-P256 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [6/15]  ML-KEM-768  +  Falcon-512 -----
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=Falcon-512 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=Falcon-512 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [7/15]  ML-KEM-768  +  Falcon-1024 -----
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=Falcon-1024 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=Falcon-1024 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [8/15]  ML-KEM-768  +  ML-DSA-44 -----
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=ML-DSA-44 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=ML-DSA-44 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [9/15]  ML-KEM-768  +  ML-DSA-65 -----
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=ML-DSA-65 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-768 + SIG=ML-DSA-65 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [10/15]  ML-KEM-1024  +  Falcon-512 -----
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=Falcon-512 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=Falcon-512 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [11/15]  ML-KEM-1024  +  Falcon-1024 -----
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=Falcon-1024 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=Falcon-1024 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [12/15]  ML-KEM-1024  +  ML-DSA-44 -----
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=ML-DSA-44 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ML-KEM-1024 + SIG=ML-DSA-44 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [13/15]  ECDH-P256  +  Falcon-512 -----
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=Falcon-512 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=Falcon-512 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [14/15]  ECDH-P256  +  Falcon-1024 -----
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=Falcon-1024 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=Falcon-1024 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+----- [15/15]  ECDH-P256  +  ML-DSA-44 -----
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=ML-DSA-44 | trials=20 | timeout=100 ms ===
+
+=== Matrix PROBE: KEM=ECDH-P256 + SIG=ML-DSA-44 | trials=20 | timeout=100 ms ===
+Completed: 20/20   Hung: 0/20
+Dumped 20 trials to results/hybrid_fuzzy_probe_trials.csv
+
+Done.
+  Log:            results/hybrid_fuzzy_probe.txt
+  Per-trial CSV:  results/hybrid_fuzzy_probe_trials.csv (301 lines incl. header)

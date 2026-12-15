@@ -1,0 +1,19 @@
+execuções: 360 (esperado 360); falhas de tag: 0
+FD aes-only  N=  100: por frame 34.25 µs [33.26–38.12], IQR 0.48
+FD aes-only  N= 1000: por frame 29.93 µs [29.66–31.25], IQR 0.26
+FD aes-only  N=10000: por frame 29.12 µs [27.47–29.78], IQR 0.21
+FD mlkem-aes N=  100: por frame 31.63 µs [31.03–34.74], IQR 0.79; handshake 801 µs [752–1290], fração 20.11% [18.39–29.00]
+FD mlkem-aes N= 1000: por frame 29.48 µs [29.14–29.99], IQR 0.17; handshake 800 µs [764–938], fração 2.63% [2.52–3.11]
+FD mlkem-aes N=10000: por frame 29.04 µs [28.82–29.55], IQR 0.23; handshake 796 µs [767–929], fração 0.27% [0.26–0.32]
+XL aes-only  N=  100: por frame 36.37 µs [35.07–39.89], IQR 0.76
+XL aes-only  N= 1000: por frame 31.16 µs [30.33–31.67], IQR 0.32
+XL aes-only  N=10000: por frame 30.20 µs [29.81–30.51], IQR 0.19
+XL mlkem-aes N=  100: por frame 33.72 µs [32.31–37.80], IQR 0.78; handshake 414 µs [401–450], fração 10.92% [9.59–11.83]
+XL mlkem-aes N= 1000: por frame 30.83 µs [29.64–31.89], IQR 0.27; handshake 412 µs [402–846], fração 1.32% [1.26–2.69]
+XL mlkem-aes N=10000: por frame 30.10 µs [29.07–30.56], IQR 0.22; handshake 414 µs [402–894], fração 0.14% [0.13–0.30]
+FD N=100: Δ por frame (mlkem-aes − aes-only) = -2.62 µs
+FD N=1000: Δ por frame (mlkem-aes − aes-only) = -0.45 µs
+FD N=10000: Δ por frame (mlkem-aes − aes-only) = -0.09 µs
+XL N=100: Δ por frame (mlkem-aes − aes-only) = -2.65 µs
+XL N=1000: Δ por frame (mlkem-aes − aes-only) = -0.33 µs
+XL N=10000: Δ por frame (mlkem-aes − aes-only) = -0.10 µs

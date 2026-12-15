@@ -1,0 +1,9 @@
+ML-KEM-512 + ML-DSA-44: ok 500/500 sem, 500/500 com | hs p50 45.41 → 45.44 ms, p99 45.69 → 45.97 ms, Δmédia +27 µs (+0.1%) | verify MCU p50 30.15 → 30.16 ms
+ML-KEM-512 + ML-DSA-65: ok 500/500 sem, 500/500 com | hs p50 69.64 → 69.70 ms, p99 69.93 → 70.26 ms, Δmédia +61 µs (+0.1%) | verify MCU p50 52.38 → 52.38 ms
+ML-KEM-512 + ML-DSA-87: ok 500/500 sem, 500/500 com | hs p50 110.80 → 110.87 ms, p99 111.27 → 111.85 ms, Δmédia +112 µs (+0.1%) | verify MCU p50 90.52 → 90.51 ms
+ML-KEM-768 + ML-DSA-44: ok 500/500 sem, 500/500 com | hs p50 50.77 → 50.81 ms, p99 51.07 → 51.36 ms, Δmédia +60 µs (+0.1%) | verify MCU p50 30.61 → 30.61 ms
+ML-KEM-768 + ML-DSA-65: ok 500/500 sem, 500/500 com | hs p50 74.99 → 75.07 ms, p99 75.41 → 75.71 ms, Δmédia +127 µs (+0.2%) | verify MCU p50 52.82 → 52.82 ms
+ML-KEM-768 + ML-DSA-87: ok 500/500 sem, 500/500 com | hs p50 116.16 → 116.29 ms, p99 116.64 → 117.25 ms, Δmédia +219 µs (+0.2%) | verify MCU p50 90.95 → 90.95 ms
+ML-KEM-1024 + ML-DSA-44: ok 500/500 sem, 500/500 com | hs p50 58.08 → 58.19 ms, p99 58.47 → 58.71 ms, Δmédia +110 µs (+0.2%) | verify MCU p50 31.03 → 31.07 ms
+ML-KEM-1024 + ML-DSA-65: ok 500/500 sem, 500/500 com | hs p50 82.33 → 82.39 ms, p99 82.74 → 83.10 ms, Δmédia +143 µs (+0.2%) | verify MCU p50 53.26 → 53.27 ms
+ML-KEM-1024 + ML-DSA-87: ok 500/500 sem, 500/500 com | hs p50 123.52 → 123.58 ms, p99 124.07 → 124.65 ms, Δmédia +141 µs (+0.1%) | verify MCU p50 91.41 → 91.39 ms

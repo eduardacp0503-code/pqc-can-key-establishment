@@ -2,7 +2,7 @@
 
 Code, firmware, per-trial records, and analysis scripts of the article
 "Post-Quantum Key Establishment for CAN FD and CAN XL" (E. C. Pissolatto, P. Branco, F. Hessel).
-DOI of this archive: 10.5281/zenodo.XXXXXXX
+DOI of this archive: 10.5281/zenodo.25238569 (v1.0; all versions: 10.5281/zenodo.25238568)
 
 ## Contents
 

@@ -18,7 +18,20 @@ DOI of this archive: 10.5281/zenodo.25238569 (v1.0; all versions: 10.5281/zenodo
 | `model/` | Wire-time model, bit-exact stuffing encoder, Cortex-M4 projection, revised-protocol reference implementation and attack tests, Tamarin models | Sections on the model and the protocol |
 
 Large files (per-trial CSVs over 20 MB and the logic-analyzer captures, `.sr`/`.vcd`) are not in the git
-repository; they are attached to the Zenodo record. `MANIFESTO_DADOS_GRANDES.txt` lists them.
+repository. They form a companion dataset, https://doi.org/10.5281/zenodo.25240184 (CC BY 4.0), and
+`MANIFESTO_DADOS_GRANDES.txt` lists them. Each zip keeps the paths relative to this repository; extract it here.
+
+| Zip in the dataset | Contents | MD5 |
+|---|---|---|
+| `e1_capturas_parte1_la3.zip` | E1 captures, `results/e1_fisico/analisador_logico/la3/` | `e7f1d51949f75486522b2ec3ea7dfbd8` |
+| `e1_capturas_parte2_la3c.zip` | E1 captures, `.../analisador_logico/la3c/` | `16ac3a6dad8a896e5afb9bbc89a7a5a2` |
+| `e1_capturas_parte3_outros.zip` | E1 captures, `.../analisador_logico/ocupacao_fundo/` and loose files | `5b0c54459b1e57aef019dba75302d17d` |
+| `e2_capturas_gpio.zip` | E2 GPIO captures, `results/e2_mcu/analisador_gpio/` | `12e25cd5f367b8759f82edfa359b4fa6` |
+| `e3_capturas_analisador.zip` | E3 captures, `results/e3_mcu_mcu/analisador/` | `d975a8489a203db3f9ce8821f9b4a726` |
+| `hybrid_fuzzy_traces.zip` | full attack traces (`results/hybrid_fuzzy_*`, `code/fuzz_test/fuzzy_replay.csv`) | `d61f9c83f5df25e7cf1d9c66f510705b` |
+
+The `LEIA-ME.txt` in the dataset was written before the E1 captures were split; it lists a single
+`e1_capturas_analisador_logico.zip`, whose contents are the three `e1_capturas_parte*.zip` above.
 
 ## Versions
 

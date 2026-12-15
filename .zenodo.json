@@ -22,5 +22,13 @@
   "CAN XL",
   "ML-KEM",
   "wire-time model"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.25240184",
+   "relation": "isSupplementedBy",
+   "resource_type": "dataset",
+   "scheme": "doi"
+  }
  ]
 }

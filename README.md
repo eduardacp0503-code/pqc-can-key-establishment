@@ -1,8 +1,19 @@
 # Artifact: post-quantum key establishment over CAN FD and CAN XL
 
 Code, firmware, per-trial records, and analysis scripts of the article
-"Post-Quantum Key Establishment for CAN FD and CAN XL" (E. C. Pissolatto, P. Branco, F. Hessel).
-DOI of this archive: 10.5281/zenodo.25238569 (v1.0; all versions: 10.5281/zenodo.25238568)
+"Post-Quantum Key Establishment on a Physical CAN FD Bus: Measurements from Gateway-Class to
+Microcontroller ECUs and a Wire-Time Model for CAN XL" (E. C. Pissolatto, P. Branco, F. Hessel).
+DOI of all versions: 10.5281/zenodo.25238568 (v1.0: 10.5281/zenodo.25238569).
+
+### Changes in v1.1
+
+- E2 with faster implementations: firmware images in `code/mcu/ecu1_fw_fast/` (speed-optimized pqm4
+  variants, `-O3`, Keccak-f[1600] executing from CCM SRAM, and a no-cache ablation), per-trial records
+  `results/e2_mcu/e2fast_trials.csv` (11 100 handshakes, with a same-day control run of the original image),
+  run logs `results/e2_mcu/e2_e2fast_*.log`, and analysis `analysis/e2fast_analise.py`.
+- E1 verdicts without the host latency and the hybrid ECDH-P256 + ML-KEM estimate:
+  `analysis/e1_semL_hibrido.py`, outputs in `results/semL_hibrido/`.
+- Corrected the Cortex-A53 clock in this README (1.3 GHz, not 1.5 GHz).
 
 ## Contents
 
@@ -10,6 +21,7 @@ DOI of this archive: 10.5281/zenodo.25238569 (v1.0; all versions: 10.5281/zenodo
 |---|---|---|
 | `code/` | Handshake programs for Linux/SocketCAN (`handshake_matrix_v4.c` and earlier versions), sweep and run scripts, CPU isolation, HCRL conversion and replay, E3 controller (`e3_ctl.c`) | vcan campaigns, E1, E2, E3 |
 | `code/mcu/ecu1_fw/` | ECU1 firmware, STM32G431 (Cortex-M4, 160 MHz): ML-KEM/ML-DSA (pqm4), Falcon (PQClean), ECDH/ECDSA (Mbed TLS or micro-ecc) | E2, E3 |
+| `code/mcu/ecu1_fw_fast/` | Faster ECU1 images built from `ecu1_fw/` by `build_fast.ps1`: pqm4 `m4fspeed`/`m4f`, `-O3`, optional code in CCM SRAM, optional cache-off ablation; prebuilt `I1_fast.hex`, `I2_ccm.hex`, `I3_nocache.hex` | E2 (faster implementations) |
 | `code/mcu/ecu2_g0b1_fw/` | ECU2 firmware, STM32G0B1 (Cortex-M0+, 64 MHz), PQClean `clean` | E3 |
 | `code/mcu/bg_fw/` | Background-traffic generator (HCRL attack-free trace, 27 identifiers), STM32G0B1 | E1, E2 |
 | `analysis/` | Python and PowerShell scripts that produce every derived number and table | all |
@@ -35,9 +47,9 @@ The `LEIA-ME.txt` in the dataset was written before the E1 captures were split; 
 
 ## Versions
 
-- Linux nodes: Variscite DART-MX8M (i.MX 8M Quad, Cortex-A53, 1.5 GHz), Debian Bookworm, kernel 6.6.52 (Variscite),
+- Linux nodes: Variscite DART-MX8M (i.MX 8M Quad, Cortex-A53, 1.3 GHz), Debian Bookworm, kernel 6.6.52 (Variscite),
   liboqs 0.15.0, SocketCAN; USB CAN FD adapters with candleLight firmware (`gs_usb`).
-- MCU toolchain: arm-none-eabi-gcc 13.3.1, ECU1 (STM32G431) images built with `-O2` and ECU2 (STM32G0B1) images with `-Os`, as described in `code/mcu/*/README.md`.
+- MCU toolchain: arm-none-eabi-gcc 13.3.1, ECU1 (STM32G431) images built with `-O2` (faster images in `ecu1_fw_fast/`: `-O3`) and ECU2 (STM32G0B1) images with `-Os`, as described in `code/mcu/*/README.md`.
 - Third-party libraries (not included; fetch them into `code/mcu/third_party/`):
   - pqm4, commit `0dd10ee5c4572bcf3abb80f46b997edc3055d48c` (https://github.com/mupq/pqm4), with mupq `0a7c576` and PQClean `2cc6471`;
   - micro-ecc v2.1, release tarball `micro-ecc-v2.1.tar.gz` (https://github.com/kmackay/micro-ecc/releases/tag/v2.1), SHA-256 `8cf81b2a5c6801805c54dcdbcc6b6f1e3aa039571cd5989040ad5fef8fc39353`;
@@ -58,7 +70,9 @@ Each analysis script names its inputs and outputs in its header. For example:
 - `analysis/modelo_com_latencia.py`: model verdicts with host latency (uses `model/wiretime/`);
 - `model/wiretime/reproduce.py`: wire-time model validation and deadline counts.
 - `analysis/e1v2_analise.py` and `analysis/e3v2_analise.py`: revised protocol (v2) on E1 and E3 (`results/e1_fisico/e1v2/`, `results/e3_mcu_mcu/e3v2/`);
-- `analysis/session30_analise.py` and `analysis/plot_session30.py`: AES-GCM amortization, 30 runs per session length (`results/session30/`).
+- `analysis/session30_analise.py` and `analysis/plot_session30.py`: AES-GCM amortization, 30 runs per session length (`results/session30/`);
+- `analysis/e2fast_analise.py`: E2 with faster implementations against the original E2 (`results/e2_mcu/e2fast_trials.csv`);
+- `analysis/e1_semL_hibrido.py`: E1 verdicts without the host latency and the hybrid ECDH-P256 + ML-KEM estimate (`results/semL_hibrido/`).
 
 Outputs that the project writes outside `analysis/` and `results/` (the manuscript figures and notes) are redirected to `results/` in this artifact.
 

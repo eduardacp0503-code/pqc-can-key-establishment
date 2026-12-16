@@ -1,0 +1,60 @@
+REFERENCIA (E2 medido, sem fundo, n=500; fonte: e2fn/e2bg/e2uc_trials.csv); tempos em ms
+
+  ECDH-P256 + ECDSA-P256: hs 34.94/35.52  verify 15.29  encaps 16.99
+  ECDH-P256 + ECDSA-P384: hs 94.31/97.03  verify 74.68  encaps 16.99
+  ECDH-P256 + Falcon-1024: hs 34.92/35.01  verify 12.22  encaps 16.99
+  ECDH-P256 + Falcon-512: hs 27.29/27.39  verify 6.20  encaps 16.99
+  ECDH-P256 + ML-DSA-44: hs 54.10/54.29  verify 29.27  encaps 16.99
+  ECDH-P256 + ML-DSA-65: hs 78.32/78.57  verify 51.48  encaps 16.99
+  ECDH-P256 + ML-DSA-87: hs 119.51/119.86  verify 89.62  encaps 16.99
+  ML-KEM-1024 + ECDSA-P256: hs 38.01/38.81  verify 16.14  encaps 12.90
+  ML-KEM-1024 + ECDSA-P384: hs 98.20/100.62  verify 76.42  encaps 12.90
+  ML-KEM-1024 + Falcon-1024: hs 38.78/39.09  verify 13.85  encaps 12.90
+  ML-KEM-1024 + Falcon-512: hs 31.16/31.49  verify 7.83  encaps 12.90
+  ML-KEM-1024 + ML-DSA-44: hs 58.08/58.47  verify 31.03  encaps 12.90
+  ML-KEM-1024 + ML-DSA-65: hs 82.33/82.74  verify 53.26  encaps 12.90
+  ML-KEM-1024 + ML-DSA-87: hs 123.52/124.07  verify 91.41  encaps 12.90
+  ML-KEM-512 + ECDSA-P256: hs 25.73/26.34  verify 15.66  encaps 4.92
+  ML-KEM-512 + ECDSA-P384: hs 85.57/88.19  verify 75.55  encaps 4.92
+  ML-KEM-512 + Falcon-1024: hs 26.27/26.43  verify 13.11  encaps 4.92
+  ML-KEM-512 + Falcon-512: hs 18.64/18.83  verify 7.08  encaps 4.92
+  ML-KEM-512 + ML-DSA-44: hs 45.41/45.69  verify 30.15  encaps 4.92
+  ML-KEM-512 + ML-DSA-65: hs 69.64/69.93  verify 52.38  encaps 4.92
+  ML-KEM-512 + ML-DSA-87: hs 110.80/111.27  verify 90.52  encaps 4.92
+  ML-KEM-768 + ECDSA-P256: hs 30.86/31.55  verify 15.91  encaps 8.24
+  ML-KEM-768 + ECDSA-P384: hs 90.86/93.35  verify 75.98  encaps 8.24
+  ML-KEM-768 + Falcon-1024: hs 31.59/31.86  verify 13.55  encaps 8.24
+  ML-KEM-768 + Falcon-512: hs 23.55/24.22  verify 7.53  encaps 8.24
+  ML-KEM-768 + ML-DSA-44: hs 50.77/51.07  verify 30.61  encaps 8.24
+  ML-KEM-768 + ML-DSA-65: hs 74.99/75.41  verify 52.82  encaps 8.24
+  ML-KEM-768 + ML-DSA-87: hs 116.16/116.64  verify 90.95  encaps 8.24
+
+NOVO (e2fast_trials.csv); limiar 14.0 ms so pontual no p99
+
+  [e2fast_CTRL_fd_1_5] ML-KEM-512 + Falcon-512: ok 100/100 | hs 18.62/18.86 (ref 18.64, -0.1%) | verify 7.08 ms (1.13 Mciclos; x1.00) | encaps 4.92 ms (0.79 Mciclos; x1.00) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_CTRL_fd_1_5] ML-KEM-768 + Falcon-512: ok 100/100 | hs 23.97/24.26 (ref 23.55, +1.8%) | verify 7.53 ms (1.20 Mciclos; x1.00) | encaps 8.24 ms (1.32 Mciclos; x1.00) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_CTRL_fd_1_5] ML-KEM-512 + ML-DSA-44: ok 100/100 | hs 45.41/45.69 (ref 45.41, +0.0%) | verify 30.17 ms (4.83 Mciclos; x1.00) | encaps 4.92 ms (0.79 Mciclos; x1.00) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_CTRL_fd_1_5] ML-KEM-768 + ML-DSA-44: ok 100/100 | hs 50.77/51.04 (ref 50.77, -0.0%) | verify 30.60 ms (4.90 Mciclos; x1.00) | encaps 8.24 ms (1.32 Mciclos; x1.00) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_CTRLecc_fd_1_5] ECDH-P256 + ECDSA-P256: ok 500/500 | hs 34.94/35.47 (ref 34.94, +0.0%) | verify 15.28 ms (2.45 Mciclos; x1.00) | encaps 16.99 ms (2.72 Mciclos; x1.00) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1_fd_1_5] ML-KEM-512 + Falcon-512: ok 500/500 | hs 18.39/18.58 (ref 18.64, -1.3%) | verify 7.01 ms (1.12 Mciclos; x1.01) | encaps 4.74 ms (0.76 Mciclos; x1.04) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1_fd_1_5] ML-KEM-768 + Falcon-512: ok 500/500 | hs 23.61/23.86 (ref 23.55, +0.3%) | verify 7.46 ms (1.19 Mciclos; x1.01) | encaps 7.96 ms (1.27 Mciclos; x1.03) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1_fd_1_5] ML-KEM-512 + Falcon-1024: ok 500/500 | hs 25.60/25.82 (ref 26.27, -2.5%) | verify 12.66 ms (2.03 Mciclos; x1.04) | encaps 4.74 ms (0.76 Mciclos; x1.04) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1_fd_1_5] ML-KEM-1024 + Falcon-512: ok 500/500 | hs 30.68/31.04 (ref 31.16, -1.5%) | verify 7.76 ms (1.24 Mciclos; x1.01) | encaps 12.52 ms (2.00 Mciclos; x1.03) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1_fd_1_5] ML-KEM-768 + Falcon-1024: ok 500/500 | hs 30.86/31.13 (ref 31.59, -2.3%) | verify 13.10 ms (2.10 Mciclos; x1.03) | encaps 7.96 ms (1.27 Mciclos; x1.03) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1_fd_1_5] ML-KEM-512 + ML-DSA-44: ok 500/500 | hs 33.31/33.52 (ref 45.41, -26.6%) | verify 18.24 ms (2.92 Mciclos; x1.65) | encaps 4.74 ms (0.76 Mciclos; x1.04) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1_fd_1_5] ML-KEM-1024 + Falcon-1024: ok 500/500 | hs 37.94/38.26 (ref 38.78, -2.2%) | verify 13.40 ms (2.14 Mciclos; x1.03) | encaps 12.52 ms (2.00 Mciclos; x1.03) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1_fd_1_5] ML-KEM-768 + ML-DSA-44: ok 500/500 | hs 38.56/38.85 (ref 50.77, -24.0%) | verify 18.68 ms (2.99 Mciclos; x1.64) | encaps 7.96 ms (1.27 Mciclos; x1.03) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1_fd_1_5] ML-KEM-1024 + ML-DSA-44: ok 500/500 | hs 45.80/46.10 (ref 58.08, -21.1%) | verify 19.12 ms (3.06 Mciclos; x1.62) | encaps 12.52 ms (2.00 Mciclos; x1.03) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1ecc_fd_1_5] ML-KEM-512 + ECDSA-P256: ok 500/500 | hs 25.34/25.95 (ref 25.73, -1.5%) | verify 15.44 ms (2.47 Mciclos; x1.01) | encaps 4.74 ms (0.76 Mciclos; x1.04) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I1ecc_fd_1_5] ECDH-P256 + ECDSA-P256: ok 500/500 | hs 34.33/34.91 (ref 34.94, -1.8%) | verify 15.05 ms (2.41 Mciclos; x1.02) | encaps 16.60 ms (2.66 Mciclos; x1.02) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I2_fd_1_5] ML-KEM-512 + Falcon-512: ok 500/500 | hs 14.95/15.08 (ref 18.64, -19.8%) | verify 5.68 ms (0.91 Mciclos; x1.25) | encaps 2.64 ms (0.42 Mciclos; x1.86) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I2_fd_1_5] ML-KEM-768 + Falcon-512: ok 500/500 | hs 18.42/18.61 (ref 23.55, -21.8%) | verify 5.89 ms (0.94 Mciclos; x1.28) | encaps 4.32 ms (0.69 Mciclos; x1.91) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I2_fd_1_5] ML-KEM-512 + Falcon-1024: ok 500/500 | hs 21.40/21.53 (ref 26.27, -18.5%) | verify 10.55 ms (1.69 Mciclos; x1.24) | encaps 2.64 ms (0.42 Mciclos; x1.86) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I2_fd_1_5] ML-KEM-512 + ML-DSA-44: ok 500/500 | hs 22.47/22.61 (ref 45.41, -50.5%) | verify 9.50 ms (1.52 Mciclos; x3.17) | encaps 2.64 ms (0.42 Mciclos; x1.86) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I2_fd_1_5] ML-KEM-1024 + Falcon-512: ok 500/500 | hs 23.11/23.38 (ref 31.16, -25.8%) | verify 6.03 ms (0.97 Mciclos; x1.30) | encaps 6.68 ms (1.07 Mciclos; x1.93) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I2_fd_1_5] ML-KEM-768 + Falcon-1024: ok 500/500 | hs 24.87/25.05 (ref 31.59, -21.3%) | verify 10.74 ms (1.72 Mciclos; x1.26) | encaps 4.32 ms (0.69 Mciclos; x1.91) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I2_fd_1_5] ML-KEM-768 + ML-DSA-44: ok 500/500 | hs 25.95/26.13 (ref 50.77, -48.9%) | verify 9.70 ms (1.55 Mciclos; x3.16) | encaps 4.32 ms (0.69 Mciclos; x1.91) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I2_fd_1_5] ML-KEM-1024 + Falcon-1024: ok 500/500 | hs 29.58/29.79 (ref 38.78, -23.7%) | verify 10.88 ms (1.74 Mciclos; x1.27) | encaps 6.68 ms (1.07 Mciclos; x1.93) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I2_fd_1_5] ML-KEM-1024 + ML-DSA-44: ok 500/500 | hs 30.71/30.95 (ref 58.08, -47.1%) | verify 9.89 ms (1.58 Mciclos; x3.14) | encaps 6.68 ms (1.07 Mciclos; x1.93) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I3_fd_1_5] ML-KEM-512 + Falcon-512: ok 100/100 | hs 19.67/19.91 (ref 18.64, +5.5%) | verify 7.50 ms (1.20 Mciclos; x0.94) | encaps 5.51 ms (0.88 Mciclos; x0.89) | ss_ok=1 sig_ok=1 | p99<14ms: nao
+  [e2fast_I3_fd_1_5] ML-KEM-512 + ML-DSA-44: ok 100/100 | hs 37.06/37.25 (ref 45.41, -18.4%) | verify 21.24 ms (3.40 Mciclos; x1.42) | encaps 5.51 ms (0.88 Mciclos; x0.89) | ss_ok=1 sig_ok=1 | p99<14ms: nao

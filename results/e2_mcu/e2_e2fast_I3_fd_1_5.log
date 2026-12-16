@@ -1,0 +1,62 @@
+date: 2026-12-16T23:03:23+00:00 tag=e2fast_I3_fd_1_5 trials=100 iface=can0 bg=0
+### e2fast_I3_fd_1_5 ML-KEM-512 Falcon-512
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=Falcon-512 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=100 | abort=1 tamper=0 | tag=e2fast_I3_fd_1_5 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 754 B (12 frames) | payload/frame=64 B
+Total handshake frames: 37  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+SS match: 100/100 trials  |  Signature verify: 100/100 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n= 100  min=  3477  p50=  3488  avg=  3488  p95=  3497  p99=  3521  max=  3529  sd=    7  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n= 100  min= 18908  p50= 19669  avg= 19640  p95= 19812  p99= 19913  max= 19919  sd=  133  (us)
+Keygen (ECU2)      n= 100  min=    78  p50=    81  avg=    82  p95=    89  p99=    92  max=   105  sd=    3  (us)
+Sign (ECU2)        n= 100  min=  1209  p50=  1231  avg=  1232  p95=  1258  p99=  1266  max=  1271  sd=   14  (us)
+Verify (ECU1)      n= 100  min=  7497  p50=  7500  avg=  7499  p95=  7501  p99=  7502  max=  7503  sd=    1  (us)
+Encaps (ECU1)      n= 100  min=  5508  p50=  5511  avg=  5519  p95=  5513  p99=  5692  max=  5692  sd=   39  (us)
+Decaps (ECU2)      n= 100  min=   100  p50=   103  avg=   104  p95=   109  p99=   126  max=   137  sd=    4  (us)
+Dumped 100 trials to /root/fase1/e2_trials.csv
+### e2fast_I3_fd_1_5 ML-KEM-512 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-44 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=100 | abort=1 tamper=0 | tag=e2fast_I3_fd_1_5 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 63  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+SS match: 100/100 trials  |  Signature verify: 100/100 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n= 100  min=  7192  p50=  7207  avg=  7211  p95=  7244  p99=  7271  max=  7291  sd=   16  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n= 100  min= 36269  p50= 37084  avg= 37042  p95= 37194  p99= 37248  max= 37327  sd=  186  (us)
+Keygen (ECU2)      n= 100  min=    79  p50=    83  avg=    83  p95=    86  p99=   101  max=   107  sd=    3  (us)
+Sign (ECU2)        n= 100  min=   384  p50=   652  avg=   815  p95=  1939  p99=  2418  max=  2504  sd=  480  (us)
+Verify (ECU1)      n= 100  min= 21237  p50= 21243  avg= 21243  p95= 21246  p99= 21247  max= 21248  sd=    1  (us)
+Encaps (ECU1)      n= 100  min=  5508  p50=  5511  avg=  5513  p95=  5514  p99=  5515  max=  5692  sd=   18  (us)
+Decaps (ECU2)      n= 100  min=    99  p50=   107  avg=   108  p95=   126  p99=   133  max=   140  sd=    6  (us)
+Dumped 100 trials to /root/fase1/e2_trials.csv
+2: can0: <NOARP,UP,LOWER_UP,ECHO> mtu 72 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000
+    link/can  promiscuity 0  allmulti 0 minmtu 0 maxmtu 0 
+    can <FD> state ERROR-ACTIVE restart-ms 100 
+	  bitrate 1000000 sample-point 0.750
+	  tq 6 prop-seg 59 phase-seg1 60 phase-seg2 40 sjw 20 brp 1
+	  gs_usb: tseg1 1..256 tseg2 1..128 sjw 1..128 brp 1..512 brp_inc 1
+	  dbitrate 5000000 dsample-point 0.750
+	  dtq 6 dprop-seg 11 dphase-seg1 12 dphase-seg2 8 dsjw 4 dbrp 1
+	  gs_usb: dtseg1 1..32 dtseg2 1..16 dsjw 1..16 dbrp 1..32 dbrp_inc 1
+	  clock 160000000 
+	  re-started bus-errors arbit-lost error-warn error-pass bus-off
+	  0          0          0          0          0          0         numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 parentbus usb parentdev 1-1.1:1.0 
+    RX:  bytes packets errors dropped  missed   mcast           
+      39848128  622627      0       0       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+      27606464  431351      0       0       0       0 
+E2 DONE 2026-12-16T23:03:30+00:00

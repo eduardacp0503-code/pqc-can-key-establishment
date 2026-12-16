@@ -1,0 +1,106 @@
+date: 2026-12-16T22:33:12+00:00 tag=e2fast_CTRL_fd_1_5 trials=100 iface=can0 bg=0
+### e2fast_CTRL_fd_1_5 ML-KEM-512 Falcon-512
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=Falcon-512 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=100 | abort=1 tamper=0 | tag=e2fast_CTRL_fd_1_5 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 754 B (12 frames) | payload/frame=64 B
+Total handshake frames: 37  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+SS match: 100/100 trials  |  Signature verify: 100/100 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n= 100  min=  3472  p50=  3488  avg=  3492  p95=  3521  p99=  3556  max=  3561  sd=   13  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n= 100  min= 17739  p50= 18628  avg= 18574  p95= 18714  p99= 18865  max= 18866  sd=  192  (us)
+Keygen (ECU2)      n= 100  min=    78  p50=    80  avg=    81  p95=    98  p99=   104  max=   110  sd=    5  (us)
+Sign (ECU2)        n= 100  min=  1199  p50=  1224  avg=  1226  p95=  1251  p99=  1254  max=  1256  sd=   12  (us)
+Verify (ECU1)      n= 100  min=  7080  p50=  7083  avg=  7082  p95=  7084  p99=  7085  max=  7085  sd=    1  (us)
+Encaps (ECU1)      n= 100  min=  4917  p50=  4920  avg=  4923  p95=  4923  p99=  5071  max=  5072  sd=   21  (us)
+Decaps (ECU2)      n= 100  min=    99  p50=   102  avg=   103  p95=   108  p99=   127  max=   152  sd=    6  (us)
+Dumped 100 trials to /root/fase1/e2_trials.csv
+### e2fast_CTRL_fd_1_5 ML-KEM-512 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=ML-DSA-44 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=100 | abort=1 tamper=0 | tag=e2fast_CTRL_fd_1_5 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 63  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+SS match: 100/100 trials  |  Signature verify: 100/100 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n= 100  min=  7194  p50=  7207  avg=  7210  p95=  7244  p99=  7272  max=  7302  sd=   16  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n= 100  min= 44565  p50= 45414  avg= 45351  p95= 45635  p99= 45687  max= 45771  sd=  246  (us)
+Keygen (ECU2)      n= 100  min=    80  p50=    83  avg=    83  p95=    92  p99=   107  max=   108  sd=    4  (us)
+Sign (ECU2)        n= 100  min=   384  p50=   721  avg=   822  p95=  1717  p99=  2296  max=  2298  sd=  435  (us)
+Verify (ECU1)      n= 100  min= 29946  p50= 30175  avg= 30174  p95= 30301  p99= 30352  max= 30383  sd=   85  (us)
+Encaps (ECU1)      n= 100  min=  4916  p50=  4920  avg=  4924  p95=  4922  p99=  5070  max=  5227  sd=   34  (us)
+Decaps (ECU2)      n= 100  min=   105  p50=   110  avg=   111  p95=   123  p99=   136  max=   137  sd=    6  (us)
+Dumped 100 trials to /root/fase1/e2_trials.csv
+### e2fast_CTRL_fd_1_5 ML-KEM-768 Falcon-512
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=Falcon-512 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=100 | abort=1 tamper=0 | tag=e2fast_CTRL_fd_1_5 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 754 B (12 frames) | payload/frame=64 B
+Total handshake frames: 48  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+SS match: 100/100 trials  |  Signature verify: 100/100 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n= 100  min=  4346  p50=  4355  avg=  4361  p95=  4410  p99=  4420  max=  4429  sd=   18  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n= 100  min= 23139  p50= 23969  avg= 23911  p95= 24123  p99= 24260  max= 24323  sd=  231  (us)
+Keygen (ECU2)      n= 100  min=   121  p50=   125  avg=   126  p95=   136  p99=   143  max=   149  sd=    4  (us)
+Sign (ECU2)        n= 100  min=  1209  p50=  1235  avg=  1235  p95=  1263  p99=  1267  max=  1276  sd=   15  (us)
+Verify (ECU1)      n= 100  min=  7523  p50=  7526  avg=  7526  p95=  7528  p99=  7529  max=  7529  sd=    1  (us)
+Encaps (ECU1)      n= 100  min=  8235  p50=  8240  avg=  8254  p95=  8392  p99=  8396  max=  8548  sd=   51  (us)
+Decaps (ECU2)      n= 100  min=   149  p50=   152  avg=   153  p95=   164  p99=   178  max=   206  sd=    7  (us)
+Dumped 100 trials to /root/fase1/e2_trials.csv
+### e2fast_CTRL_fd_1_5 ML-KEM-768 ML-DSA-44
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=ML-DSA-44 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=100 | abort=1 tamper=0 | tag=e2fast_CTRL_fd_1_5 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 2422 B (38 frames) | payload/frame=64 B
+Total handshake frames: 74  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=100 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 100)
+SS match: 100/100 trials  |  Signature verify: 100/100 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n= 100  min=  8057  p50=  8074  avg=  8079  p95=  8120  p99=  8135  max=  8157  sd=   17  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n= 100  min= 49883  p50= 50767  avg= 50706  p95= 50962  p99= 51038  max= 51086  sd=  223  (us)
+Keygen (ECU2)      n= 100  min=   124  p50=   128  avg=   128  p95=   136  p99=   140  max=   155  sd=    4  (us)
+Sign (ECU2)        n= 100  min=   391  p50=   660  avg=   764  p95=  1509  p99=  1917  max=  2106  sd=  381  (us)
+Verify (ECU1)      n= 100  min= 30400  p50= 30599  avg= 30601  p95= 30744  p99= 30772  max= 30788  sd=   78  (us)
+Encaps (ECU1)      n= 100  min=  8235  p50=  8240  avg=  8254  p95=  8391  p99=  8392  max=  8393  sd=   45  (us)
+Decaps (ECU2)      n= 100  min=   150  p50=   154  avg=   156  p95=   174  p99=   182  max=   191  sd=    7  (us)
+Dumped 100 trials to /root/fase1/e2_trials.csv
+2: can0: <NOARP,UP,LOWER_UP,ECHO> mtu 72 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000
+    link/can  promiscuity 0  allmulti 0 minmtu 0 maxmtu 0 
+    can <FD> state ERROR-ACTIVE restart-ms 100 
+	  bitrate 1000000 sample-point 0.750
+	  tq 6 prop-seg 59 phase-seg1 60 phase-seg2 40 sjw 20 brp 1
+	  gs_usb: tseg1 1..256 tseg2 1..128 sjw 1..128 brp 1..512 brp_inc 1
+	  dbitrate 5000000 dsample-point 0.750
+	  dtq 6 dprop-seg 11 dphase-seg1 12 dphase-seg2 8 dsjw 4 dbrp 1
+	  gs_usb: dtseg1 1..32 dtseg2 1..16 dsjw 1..16 dbrp 1..32 dbrp_inc 1
+	  clock 160000000 
+	  re-started bus-errors arbit-lost error-warn error-pass bus-off
+	  0          0          0          0          0          0         numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 parentbus usb parentdev 1-1.1:1.0 
+    RX:  bytes packets errors dropped  missed   mcast           
+       1593408   24897      0       0       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1159040   18110      0       0       0       0 
+E2 DONE 2026-12-16T22:33:27+00:00

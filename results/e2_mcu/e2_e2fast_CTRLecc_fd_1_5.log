@@ -1,0 +1,40 @@
+date: 2026-12-16T22:33:27+00:00 tag=e2fast_CTRLecc_fd_1_5 trials=500 iface=can0 bg=0
+### e2fast_CTRLecc_fd_1_5 ECDH-P256 ECDSA-P256
+
+=== Matrix v3: KEM=ECDH-P256 + SIG=ECDSA-P256 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=500 | abort=1 tamper=0 | tag=e2fast_CTRLecc_fd_1_5 ===
+KEM PK 65 B (2 frames) | KEM CT 65 B (2 frames) | SIG wire 74 B (2 frames) | payload/frame=64 B
+Total handshake frames: 6  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=500 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 500)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n= 500  min=   461  p50=   464  avg=   468  p95=   499  p99=   517  max=   534  sd=   13  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n= 500  min= 33400  p50= 34944  avg= 34915  p95= 35347  p99= 35469  max= 35687  sd=  289  (us)
+Keygen (ECU2)      n= 500  min=   224  p50=   231  avg=   232  p95=   249  p99=   256  max=   264  sd=    6  (us)
+Sign (ECU2)        n= 500  min=   694  p50=   713  avg=   716  p95=   744  p99=   757  max=   810  sd=   14  (us)
+Verify (ECU1)      n= 500  min= 14456  p50= 15285  avg= 15280  p95= 15667  p99= 15817  max= 16007  sd=  258  (us)
+Encaps (ECU1)      n= 500  min= 16970  p50= 16990  avg= 16990  p95= 17003  p99= 17010  max= 17026  sd=    7  (us)
+Decaps (ECU2)      n= 500  min=   541  p50=   549  avg=   552  p95=   573  p99=   579  max=   614  sd=    9  (us)
+Dumped 500 trials to /root/fase1/e2_trials.csv
+2: can0: <NOARP,UP,LOWER_UP,ECHO> mtu 72 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000
+    link/can  promiscuity 0  allmulti 0 minmtu 0 maxmtu 0 
+    can <FD> state ERROR-ACTIVE restart-ms 100 
+	  bitrate 1000000 sample-point 0.750
+	  tq 6 prop-seg 59 phase-seg1 60 phase-seg2 40 sjw 20 brp 1
+	  gs_usb: tseg1 1..256 tseg2 1..128 sjw 1..128 brp 1..512 brp_inc 1
+	  dbitrate 5000000 dsample-point 0.750
+	  dtq 6 dprop-seg 11 dphase-seg1 12 dphase-seg2 8 dsjw 4 dbrp 1
+	  gs_usb: dtseg1 1..32 dtseg2 1..16 dsjw 1..16 dbrp 1..32 dbrp_inc 1
+	  clock 160000000 
+	  re-started bus-errors arbit-lost error-warn error-pass bus-off
+	  0          0          0          0          0          0         numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 parentbus usb parentdev 1-1.1:1.0 
+    RX:  bytes packets errors dropped  missed   mcast           
+       1817600   28400      0       0       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       1287168   20112      0       0       0       0 
+E2 DONE 2026-12-16T22:33:45+00:00

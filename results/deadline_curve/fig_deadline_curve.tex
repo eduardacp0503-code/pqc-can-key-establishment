@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+\begin{axis}[
+  width=\columnwidth, height=5.2cm,
+  xmode=log, log basis x=10, xmin=3, xmax=130, ymin=0, ymax=33,
+  xtick={3,5,10,14,20,50,100}, xticklabels={3,5,10,14,20,50,100},
+  ytick={0,5,10,15,20,23,28,32},
+  xlabel={Deadline $D$ (ms)}, ylabel={Combinations meeting $D$},
+  label style={font=\footnotesize}, tick label style={font=\scriptsize},
+  legend style={font=\scriptsize, at={(0.5,1.02)}, anchor=south, legend columns=2, draw=none},
+  legend cell align=left, ymajorgrids, grid style={black!12},
+]
+\addplot[const plot, black, thick] coordinates {(3.000,0) (5.137,1) (5.920,2) (7.272,3) (7.719,5) (9.176,6) (9.469,7) (9.656,8) (9.852,9) (10.816,10) (11.270,11) (11.317,12) (11.438,13) (11.856,14) (11.860,15) (12.743,16) (13.080,17) (13.476,18) (13.613,19) (14.421,20) (15.136,21) (15.352,22) (15.654,23) (16.865,24) (17.836,25) (18.790,26) (18.998,27) (19.527,28) (21.232,29) (21.454,30) (23.104,31) (25.357,32) (130.000,32)};
+\addlegendentry{E1 (32)}
+\addplot[const plot, blue, thick] coordinates {(3.000,0) (12.851,1) (16.581,2) (21.545,3) (21.630,4) (22.642,5) (25.134,6) (26.260,7) (26.493,8) (27.417,9) (29.980,10) (31.023,11) (31.706,12) (35.083,13) (35.756,14) (38.986,15) (54.349,16) (70.161,17) (75.587,18) (78.672,19) (82.845,20) (88.838,21) (94.506,22) (97.408,23) (100.850,24) (111.490,25) (116.918,26) (120.130,27) (124.309,28) (130.000,28)};
+\addlegendentry{E2, fastest image (28)}
+\addplot[const plot, blue, dashed, thick] coordinates {(3.000,0) (18.864,1) (24.262,2) (26.459,3) (26.493,4) (27.417,5) (31.586,6) (31.706,7) (31.902,8) (35.083,9) (35.756,10) (38.986,11) (39.220,12) (45.877,13) (51.164,14) (54.349,15) (58.693,16) (70.161,17) (75.587,18) (78.672,19) (82.845,20) (88.838,21) (94.506,22) (97.408,23) (100.850,24) (111.490,25) (116.918,26) (120.130,27) (124.309,28) (130.000,28)};
+\addlegendentry{E2, lowest memory (28)}
+\addplot[const plot, red, dashdotted, thick] coordinates {(3.000,0) (51.782,1) (59.164,2) (59.396,3) (75.601,4) (78.231,5) (82.884,6) (83.233,7) (102.430,8) (104.037,9) (107.323,10) (114.714,11) (114.943,12) (121.116,13) (127.667,14) (130.000,14)};
+\addlegendentry{E3, sample maximum (23)}
+\addplot[black!60, dotted, thick, forget plot] coordinates {(14,0) (14,33)};
+\addplot[black!60, dotted, thick, forget plot] coordinates {(20,0) (20,33)};
+\end{axis}
+\end{tikzpicture}

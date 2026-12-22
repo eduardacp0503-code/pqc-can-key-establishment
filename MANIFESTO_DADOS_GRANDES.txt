@@ -1,640 +1,641 @@
-Arquivos fora do git (> 20 MB ou capturas .vcd/.sr): subir como arquivo do release no Zenodo.
-Caminhos relativos a 'Research - uOttawa/' (originais).
+Arquivos fora do git (> 20 MB ou capturas .vcd/.sr). Tamanho, SHA-256 e caminho.
+Caminhos relativos a 'Research - uOttawa/' (originais); no repositório, code/e2_mcu/ corresponde a code/mcu/.
 
-    102.1 MB  code/fuzz_test/fuzzy_replay.csv
-     39.8 MB  results/e1_fisico/analisador_logico/la3/12m/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
-     27.9 MB  results/e1_fisico/analisador_logico/la3/12m/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384.vcd
-     12.5 MB  results/e1_fisico/analisador_logico/la3/12m/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
-     39.4 MB  results/e1_fisico/analisador_logico/la3/12m/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384.vcd
-     54.8 MB  results/e1_fisico/analisador_logico/la3/12m/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
-     43.8 MB  results/e1_fisico/analisador_logico/la3/12m/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384.vcd
-     13.3 MB  results/e1_fisico/analisador_logico/la3/12m/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
-     55.3 MB  results/e1_fisico/analisador_logico/la3/12m/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384.vcd
-     43.1 MB  results/e1_fisico/analisador_logico/la3/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
-     27.9 MB  results/e1_fisico/analisador_logico/la3/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384.vcd
-     80.0 MB  results/e1_fisico/analisador_logico/la3/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
-     39.4 MB  results/e1_fisico/analisador_logico/la3/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384.vcd
-     49.0 MB  results/e1_fisico/analisador_logico/la3/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
-     43.8 MB  results/e1_fisico/analisador_logico/la3/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384.vcd
-     18.2 MB  results/e1_fisico/analisador_logico/la3/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
-     55.3 MB  results/e1_fisico/analisador_logico/la3/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384.vcd
-      0.7 MB  results/e1_fisico/analisador_logico/la3/la3_teste2_all.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3/la3_teste_all.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3/la3_teste_bg.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3/teste_sr/t.sr
-     11.7 MB  results/e1_fisico/analisador_logico/la3/teste_sr/t.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3/teste_sr/t20.sr
-      7.9 MB  results/e1_fisico/analisador_logico/la3/teste_sr/t20.vcd
-     14.7 MB  results/e1_fisico/analisador_logico/la3/truncadas/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
-     14.0 MB  results/e1_fisico/analisador_logico/la3/truncadas/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
-     17.8 MB  results/e1_fisico/analisador_logico/la3/truncadas/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
-     13.8 MB  results/e1_fisico/analisador_logico/la3/truncadas/r1/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
-     14.9 MB  results/e1_fisico/analisador_logico/la3/truncadas/r1/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
-     15.4 MB  results/e1_fisico/analisador_logico/la3/truncadas/r1/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
-     10.5 MB  results/e1_fisico/analisador_logico/la3/truncadas/r2/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
-     33.8 MB  results/e1_fisico/analisador_logico/la3/truncadas/r2/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
-     36.1 MB  results/e1_fisico/analisador_logico/la3/truncadas/r2/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c01.sr
-      7.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c01.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c02.sr
-      7.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c02.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c03.sr
-      7.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c03.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c04.sr
-      7.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c04.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c05.sr
-      7.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c05.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c06.sr
-      7.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c06.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c07.sr
-      7.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c07.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c08.sr
-      7.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c08.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c09.sr
-      7.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c09.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c10.sr
-      7.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c10.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c01.sr
-      2.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c01.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c02.sr
-      2.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c02.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c03.sr
-      2.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c03.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c04.sr
-      2.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c04.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c05.sr
-      2.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c05.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c06.sr
-      2.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c06.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c07.sr
-      2.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c07.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c08.sr
-      2.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c08.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c09.sr
-      2.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c09.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c10.sr
-      2.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c10.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c01.sr
-      7.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c01.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c02.sr
-      7.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c02.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c03.sr
-      7.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c03.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c04.sr
-      7.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c04.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c05.sr
-      7.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c05.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c06.sr
-      7.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c06.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c07.sr
-      7.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c07.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c08.sr
-      7.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c08.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c09.sr
-      7.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c09.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c10.sr
-      7.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c10.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c01.sr
-      3.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c01.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c02.sr
-      3.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c02.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c03.sr
-      3.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c03.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c04.sr
-      3.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c04.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c05.sr
-      3.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c05.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c06.sr
-      3.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c06.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c07.sr
-      3.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c07.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c08.sr
-      3.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c08.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c09.sr
-      3.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c09.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c10.sr
-      3.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c10.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c01.sr
-      9.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c01.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c02.sr
-      9.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c02.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c03.sr
-      9.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c03.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c04.sr
-      9.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c04.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c05.sr
-      9.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c05.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c06.sr
-      9.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c06.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c07.sr
-      9.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c07.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c08.sr
-      9.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c08.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c09.sr
-      9.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c09.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c10.sr
-      9.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c10.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c01.sr
-      4.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c01.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c02.sr
-      4.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c02.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c03.sr
-      4.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c03.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c04.sr
-      4.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c04.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c05.sr
-      4.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c05.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c06.sr
-      4.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c06.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c07.sr
-      5.1 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c07.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c08.sr
-      4.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c08.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c09.sr
-      4.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c09.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c10.sr
-      4.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c10.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c01.sr
-      9.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c01.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c02.sr
-      9.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c02.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c03.sr
-      9.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c03.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c04.sr
-      9.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c04.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c05.sr
-      9.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c05.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c06.sr
-      9.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c06.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c07.sr
-      9.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c07.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c08.sr
-      9.6 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c08.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c09.sr
-      9.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c09.vcd
-      0.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c10.sr
-      9.5 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c10.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c01.sr
-      5.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c01.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c02.sr
-      5.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c02.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c03.sr
-      5.8 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c03.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c04.sr
-      4.7 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c04.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c05.sr
-      6.0 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c05.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c06.sr
-      5.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c06.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c07.sr
-      5.9 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c07.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c08.sr
-      6.0 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c08.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c09.sr
-      5.4 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c09.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c10.sr
-      5.2 MB  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c10.vcd
-      0.5 MB  results/e1_fisico/analisador_logico/la_all.vcd
-      2.0 MB  results/e1_fisico/analisador_logico/la_gen.vcd
-      2.0 MB  results/e1_fisico/analisador_logico/la_gen5.vcd
-      1.2 MB  results/e1_fisico/analisador_logico/la_hs.vcd
-      1.2 MB  results/e1_fisico/analisador_logico/la_hs5.vcd
-      0.0 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c1.sr
-      0.0 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c1.vcd
-      0.0 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c2.sr
-      0.0 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c2.vcd
-      0.0 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c3.sr
-      0.0 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c3.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c1.sr
-      2.0 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c1.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c2.sr
-      2.0 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c2.vcd
-      0.1 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c3.sr
-      2.0 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c3.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c1.sr
-      3.9 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c1.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c2.sr
-      3.9 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c2.vcd
-      0.2 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c3.sr
-      3.9 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c3.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c1.sr
-      4.9 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c1.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c2.sr
-      4.9 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c2.vcd
-      0.3 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c3.sr
-      4.9 MB  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c3.vcd
-      0.2 MB  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_1.sr
-      4.5 MB  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_1.vcd
-      0.2 MB  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_2.sr
-      4.7 MB  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_2.vcd
-      0.2 MB  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_3.sr
-      4.6 MB  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_3.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c01.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c01.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c02.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c02.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c03.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c03.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c04.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c04.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c01.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c01.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c02.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c02.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c03.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c03.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c04.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c04.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c05.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c05.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c06.sr
-      0.5 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c06.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c07.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c07.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c08.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c08.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c09.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c09.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c10.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c10.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c11.sr
-      0.5 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c11.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c12.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c12.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c13.sr
-      0.5 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c13.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c14.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c14.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c15.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c15.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c16.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c16.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c17.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c17.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c18.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c18.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c19.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c19.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c20.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c20.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c21.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c21.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c22.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c22.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c23.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c23.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c24.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c24.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c25.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c25.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c26.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c26.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c27.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c27.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c28.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c28.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c29.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c29.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c30.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c30.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c31.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c31.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c32.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c32.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c33.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c33.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c34.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c34.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c35.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c35.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c36.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c36.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c37.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c37.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c38.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c38.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c39.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c39.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c40.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c40.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c41.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c41.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c42.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c42.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c43.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c43.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c44.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c44.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c45.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c45.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c46.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c46.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c47.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c47.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c48.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c48.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c49.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c49.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c50.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c50.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c51.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c51.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c52.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c52.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c53.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c53.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c54.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c54.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c55.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c55.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c56.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c56.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c57.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c57.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c58.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c58.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c59.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c59.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c60.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c60.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c61.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c61.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c62.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c62.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c63.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c63.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c64.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c64.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c65.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c65.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c66.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c66.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c67.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c67.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c68.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c68.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c69.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c69.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c70.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c70.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c71.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c71.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c72.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c72.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c73.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c73.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c74.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c74.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c75.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c75.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c76.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c76.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c77.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c77.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c78.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c78.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c79.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c79.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c80.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c80.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c01.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c01.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c02.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c02.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c03.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c03.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c04.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c04.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c05.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c05.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c06.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c06.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c07.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c07.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c08.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c08.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c01.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c01.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c02.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c02.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c03.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c03.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c04.sr
-      0.4 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c04.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c05.sr
-      0.4 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c05.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c06.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c06.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c07.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c07.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c08.sr
-      0.4 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c08.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c09.sr
-      0.4 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c09.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c10.sr
-      0.4 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c10.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c11.sr
-      0.6 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c11.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c12.sr
-      0.5 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c12.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c13.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c13.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c14.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c14.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c15.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c15.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c16.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c16.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c17.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c17.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c18.sr
-      0.4 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c18.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c19.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c19.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c20.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c20.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c21.sr
-      0.4 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c21.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c22.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c22.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c23.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c23.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c24.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c24.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c25.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c25.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c01.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c01.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c02.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c02.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c03.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c03.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c04.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c04.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c01.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c01.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c02.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c02.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c03.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c03.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c04.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c04.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c05.sr
-      0.4 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c05.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c06.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c06.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c07.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c07.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c08.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c08.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c09.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c09.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c10.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c10.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c11.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c11.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c12.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c12.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c13.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c13.vcd
-      0.1 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c14.sr
-      0.3 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c14.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c15.sr
-      0.2 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c15.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c16.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c16.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c17.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c17.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c18.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c18.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c19.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c19.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c20.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c20.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c21.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c21.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c22.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c22.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c23.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c23.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c24.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c24.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c25.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c25.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c26.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c26.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c27.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c27.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c28.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c28.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c29.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c29.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c30.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c30.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c31.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c31.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c32.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c32.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c33.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c33.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c34.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c34.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c35.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c35.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c36.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c36.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c37.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c37.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c38.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c38.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c39.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c39.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c40.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c40.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c41.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c41.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c42.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c42.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c43.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c43.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c44.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c44.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c45.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c45.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c46.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c46.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c47.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c47.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c48.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c48.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c49.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c49.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c50.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c50.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c51.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c51.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c52.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c52.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c53.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c53.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c54.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c54.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c55.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c55.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c56.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c56.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c57.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c57.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c58.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c58.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c59.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c59.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c60.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c60.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c61.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c61.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c62.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c62.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c63.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c63.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c64.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c64.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c65.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c65.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c66.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c66.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c67.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c67.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c68.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c68.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c69.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c69.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c70.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c70.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c71.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c71.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c72.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c72.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c73.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c73.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c74.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c74.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c75.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c75.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c76.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c76.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c77.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c77.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c78.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c78.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c79.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c79.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c80.sr
-      0.0 MB  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c80.vcd
-      0.0 MB  results/e3_mcu_mcu/analisador/teste_d0d1.sr
-      0.1 MB  results/e3_mcu_mcu/analisador/teste_d0d1.vcd
-     37.0 MB  results/hybrid_fuzzy_fulltrace_crypto_trials.csv
-     27.3 MB  results/hybrid_fuzzy_fulltrace_null.txt
-    190.9 MB  results/hybrid_fuzzy_fulltrace_null_trials.csv
+== Publicados no conjunto de dados 10.5281/zenodo.25240184
+   102129431 B  50c90a92db3d5e926fe0e041be24df014e13bfa5e66520ebc56e4b8a9b828740  code/fuzz_test/fuzzy_replay.csv
+    39764301 B  e95905c6c890ddc83c44479120a506863807d508ff96b2c336fd8885d4062c85  results/e1_fisico/analisador_logico/la3/12m/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
+    27888225 B  689e263e51367a6228b225413e0a646c62e906d795a3da6130b56b2a1375a4e6  results/e1_fisico/analisador_logico/la3/12m/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384.vcd
+    12520962 B  9830b800c80a8584cf5b95e902a7a0c7cbae71e79a4f424d67ce06f0ae0147f3  results/e1_fisico/analisador_logico/la3/12m/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
+    39427181 B  98a4b0008844930837473be69eae0df18a44acd653f9e534b61bc88207ef433f  results/e1_fisico/analisador_logico/la3/12m/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384.vcd
+    54793071 B  b2e47a5091a0a4cd020cd7d7069f471a1071316a506948277c9e52931583fb03  results/e1_fisico/analisador_logico/la3/12m/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
+    43848533 B  430cc7ea90731b2d34da120a82047ecfc082cbf8a606329615deaac333218ae9  results/e1_fisico/analisador_logico/la3/12m/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384.vcd
+    13261599 B  4509a1a010ebd953cc7b7b5ec6a358e50ae2cfe01cd5ffe6129c800efa756aa4  results/e1_fisico/analisador_logico/la3/12m/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
+    55293959 B  73a19369211d8323cd45e782b4d510af6693f617fe6d50974821fa0a53a832c5  results/e1_fisico/analisador_logico/la3/12m/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384.vcd
+    43132777 B  50817d047b816303cd3094e8a329809af57d7291c1c4603b58b4f9555f25a5a2  results/e1_fisico/analisador_logico/la3/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
+    27907411 B  4ebb7c7d706acd52bd76b255f5e28d38e3323b3ac9aa9b53278ba0bd2d37f085  results/e1_fisico/analisador_logico/la3/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384.vcd
+    80020430 B  f7fa2f32b4be98362159adc1d45c82bf6cedebd4a5d70e8b5e09188471171717  results/e1_fisico/analisador_logico/la3/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
+    39369783 B  84d446cea9420dd3157f61815c111f27ae80575db29aa644833003959e26a13b  results/e1_fisico/analisador_logico/la3/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384.vcd
+    49009273 B  0372731e3d3ce7d04c0b72894261a28a42d9fa67fb64e39c03ce060bbe3796fc  results/e1_fisico/analisador_logico/la3/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
+    43825405 B  c98a65a7dc9ada9b34671a54e6f4bfb089f481a0c1482d7190370e7b348f603b  results/e1_fisico/analisador_logico/la3/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384.vcd
+    18212667 B  5a82a10e1f1ad5470ff2fca36d08e25060d6f84339a2750e6bc909cd1f5baed9  results/e1_fisico/analisador_logico/la3/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
+    55261339 B  0d17cdfb2b08d34d1d748087f1a3b751b618b456a080a36b6e5cb24b4c976d0e  results/e1_fisico/analisador_logico/la3/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384.vcd
+      741698 B  60dec7c85bfaf825660282f533f242517331bb654d8f76681df541256444b8cc  results/e1_fisico/analisador_logico/la3/la3_teste2_all.vcd
+      289088 B  9951df756646e5c48cdae4aff157b711f6c0930069e0daaa5a74b69e77a4a914  results/e1_fisico/analisador_logico/la3/la3_teste_all.vcd
+      339376 B  2e8b07d1a92ef1d804e8ec8f8b0537f6b9a1d91708885b9e2e795ab0a2bf3931  results/e1_fisico/analisador_logico/la3/la3_teste_bg.vcd
+      380977 B  c4c65b5ac31117eba0006d3092afed62e4a0d4e18ac2d9f0184b9cde0f4f3c12  results/e1_fisico/analisador_logico/la3/teste_sr/t.sr
+    11671119 B  8b70764c4f019ecbd7a582d6400ffaf346fbf97d7894412962497c9d3b4ea3db  results/e1_fisico/analisador_logico/la3/teste_sr/t.vcd
+      271390 B  6415b0853be150a5d12debfab30cb9e66b669356739c357303deb6bf8dbac1dd  results/e1_fisico/analisador_logico/la3/teste_sr/t20.sr
+     7863042 B  b555a13696f5ea74b50f96c4879efdfbe1a064dee4496b72c086166d8bc2b46a  results/e1_fisico/analisador_logico/la3/teste_sr/t20.vcd
+    14687066 B  fbf92a3e2805d8d85e7e1d431b48a06a8d10f40f1879475dd2f46be07c9c2727  results/e1_fisico/analisador_logico/la3/truncadas/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
+    13984296 B  eef925f43edec24c3fa96fc26d574c9f9e55e9cffbf816e29add8671e844e983  results/e1_fisico/analisador_logico/la3/truncadas/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
+    17844736 B  58b943323ac086b5bef02697b9350013c8d254b7a0718181754f9b7f764054ff  results/e1_fisico/analisador_logico/la3/truncadas/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
+    13825231 B  f7c9a48bc60373cd72e77ce590cefd5c7419f39277ebe5c7132fde6a336ed18e  results/e1_fisico/analisador_logico/la3/truncadas/r1/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
+    14851984 B  f85a44cad4a4eb0a68ab85712a067e6bf5ad22dfe6b779a3284866f8a603a912  results/e1_fisico/analisador_logico/la3/truncadas/r1/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
+    15405807 B  421c70083c4fef6e815d9b2f739ce0285c48c84803907470972d2b8a9eb684fe  results/e1_fisico/analisador_logico/la3/truncadas/r1/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
+    10517444 B  90a46263de39e4ade47d0918a6e4128cdfa145e9a2f7e865245e0f9b32160c73  results/e1_fisico/analisador_logico/la3/truncadas/r2/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
+    33817139 B  c15892abd4cf5371d42fcf51274444f36bf1418fb957eae23334561ed9cf1674  results/e1_fisico/analisador_logico/la3/truncadas/r2/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024.vcd
+    36088173 B  cfd2d73ed9924dea487acc2c45a20bb1e532acc57a46deeb6e22ed7a5d30d453  results/e1_fisico/analisador_logico/la3/truncadas/r2/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65.vcd
+      256944 B  dd6d84290af24173700f1e112fc5225575c248b5190e276de17b0ccb628625d3  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c01.sr
+     7569208 B  3f66f09b1f8368f80790699438f00fd424efb392a1959de03f820fcc42a7b07d  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c01.vcd
+      257108 B  6517080a48f33c3e561e5467da522ca173c31126c0e9e1793a5e364ad98c8d3e  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c02.sr
+     7570942 B  94f4a2dac3caa0416b66e107cdfeee9868889835e3d8abc0b760f2ba20853d76  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c02.vcd
+      257995 B  51c8f236dba834a2e5d07377aa9064089ceb92a971b8c56f284df92c199ce0bb  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c03.sr
+     7564312 B  2ef42ce3b65b4294dc4ea5c2a8c6442f85ed1f97827467a1221d50495b27a187  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c03.vcd
+      257156 B  d766636b9b2901dfc3d4eeddc7a6afbfdc73bbce110aa69af84ab7c762b02aee  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c04.sr
+     7520586 B  9dace2d7fd07db6ff477ee96a338fab301b4d08f66f78f1e783fb021b7f8cdce  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c04.vcd
+      258195 B  a1f374589248ee21812b32f27b8781e3f42e06bb36c9a7c12faa1055cc270120  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c05.sr
+     7569956 B  c73d7368bfb2c71402200c6475bbf3badb388cab8dcc6be47d1d80496fc3a7ce  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c05.vcd
+      254139 B  c02fd05d744039f6db1c6f5c25a4caed24052867152d891a5fa17048437245c5  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c06.sr
+     7428801 B  6d49847944b657279a9c77fd5c804ca059c604968f9bd216aa8931df22bff8f4  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c06.vcd
+      255693 B  7d8d151a0dc782fb847365712497d7dee1dc2ba099e461752888b28728db49e6  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c07.sr
+     7549253 B  f391aea34dd65bc48a4c2e28d3347f040464b865c8b25837064628e0fb422889  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c07.vcd
+      255928 B  51610910e2ef80dd857be8d068c1c7052997ad2136b560e430fb49099fb4e652  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c08.sr
+     7494264 B  5c9070733c5b023168f598ad7da13b6a3651a9137e826da34d3e9546370dad82  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c08.vcd
+      257266 B  4f9cbeca4d76785d903aaca0a08eac5acbda1a8c1e5e7de39a035209ecc0927c  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c09.sr
+     7556526 B  2214a676949cb9ce6abb503f5ad9e343b8686a1d4269b6b0041296eb3c53e694  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c09.vcd
+      253364 B  1b02e55dfbe06ef9c30836530247605ce532f86d3fcdf1e0d26b19d1b20097e2  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c10.sr
+     7341950 B  061c6431fa8460d67e3b496b9ca7ab0a6c477f563fbf2c5b3aaed6968b0458da  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-1024__Falcon-1024__c10.vcd
+      122400 B  483bf38384dbaac85f9e94640b0e446b47f982fd3a025cca12494fde2c546923  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c01.sr
+     2722258 B  94acc819a5965fbd9d28f2d8b775f20c21ec21366b1f1b77a57950c4e62bbf5b  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c01.vcd
+      122336 B  887176a88637b80b6d5369d86bcb48ec146b0c3aee7dccf52c19f70bfe260df0  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c02.sr
+     2723040 B  7d78cb4d1209992b4b354dd34019a52ff95234e31a3674e1142ce2f719057a40  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c02.vcd
+      126453 B  63e959bf79e3e4c9a49a3711c73460ed2962787c2da36ee19f5c3c8fbf33d756  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c03.sr
+     2743032 B  3b8c5f12318e0930c65de4116ba1b5acfb52067abd6cc827462fbe6a27fddddf  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c03.vcd
+      122408 B  ed036fbe2576775d7ef72aae066119a5e7f1be22414092b9167eab2a611b6dcf  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c04.sr
+     2722482 B  5785d15abc7d852ca3c8744e7d5c720c32c616001f93c911c8c1b61316cf125f  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c04.vcd
+      122441 B  cc085a59d5bc6b9a7c40adffdce6a5232c21d84dc2c92f1f6db946018c165b6b  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c05.sr
+     2658464 B  2b119faee24790dffcc762262e1f3c63e15f0263a31681607d379cd372c3d679  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c05.vcd
+      126674 B  85f0850de9e0e06b1174c21b402b5fdba6866faf666f549ef5c1ca39a086e952  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c06.sr
+     2759032 B  37e87697813bc8e41e4aebbb856146a7b72880b30c3794e385c1cc5395cc9681  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c06.vcd
+      122393 B  421210e26d68c8fa02e2b1b724a3bf190fd2fba12eb49c80ae65e5327ead6da4  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c07.sr
+     2704300 B  e81440edf8d2fd8ff98cf0d5123464b9f8191a1aedb19a27c69411870834a5ba  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c07.vcd
+      118477 B  02386b3547095c7c26a332b80f2fcb4bee33bb143748bb8ab8e8208421c9cba5  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c08.sr
+     2704100 B  1bac2324c2648c05743d35698ba72c9141aea9691b45e81f824efeb5c9afac03  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c08.vcd
+      126669 B  bea546616acb744aa94a3a4bed6440e6401925052c3d8c45d398c8d31f07c571  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c09.sr
+     2760416 B  c785c92642ac350d9f3f72776acc40bbaad3b5c840b31a15cc39ae7ecb5221de  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c09.vcd
+      122493 B  600c6dee77a816c0af3629e1a53eac21f2f06cf1420c96ce62b325a7554ccfaf  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c10.sr
+     2738080 B  ad3def5581b840f81307254baf322304c7711c764feca90227f8b49ef200d0b9  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ECDSA-P384__c10.vcd
+      268741 B  9af0d336e7f63f49f86dda7f58f69923ea4d87d7eba09fee332bbac8e2af6743  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c01.sr
+     7679996 B  4f9a9c0a2e85239fdab8b504a5d94dadba61d2832c95a7d6ff8915dbe5d6a93a  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c01.vcd
+      273401 B  bab61d7854de469b9431ec31441f7d77d27abadb2f2a37f1878748fe737e317c  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c02.sr
+     7744275 B  8f5c94ca2bf5ffd105093d9fd0688f036f646e4214a8d530f5044ec0e95f2b75  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c02.vcd
+      270378 B  762d9102d39099f3b18cd572d2f002d5ed497f1d9b5e9640c054f716da49c944  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c03.sr
+     7701865 B  5d89ee0ce3e611599f86cd9718348dc08502e04eee8859ce3d33bd878774484d  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c03.vcd
+      267272 B  9a8b017b0a91c0efb2a73a05af2f0887908c6a98bb7b78f37c64faa7eafa1bb2  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c04.sr
+     7613392 B  3180cc87baef044e26ede1fe309c4652063c06ea72c66c1409df60cd513afb8d  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c04.vcd
+      269892 B  c0fce7d4fac1509f87548f10e38fec393fe38e5f160eee342b50d27db4ad79f1  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c05.sr
+     7801805 B  9d985a856be0ff103b1c60d334e7cdcb33e035224002914746fd7712349ffd69  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c05.vcd
+      265229 B  fb7f44511180f83aa1bfee9edc4516aa4291cb89dca5f5e51c0f7605f66b534b  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c06.sr
+     7546024 B  2f0078f96d208f22626c9f83e0ea3660f6688af1c29b9d7a545eb01276af324b  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c06.vcd
+      269072 B  10673ddb2140df2d892858de96994acdab4349b1feec10b5e79acb06d689be56  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c07.sr
+     7676959 B  49dace2b1a464bb47c0424397566a9d128a8123a0b11ded62647489847cfb57d  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c07.vcd
+      265751 B  0ea984ea5f7a230257ae1b8c3f4b81e80c035202cc87907b10fb0abc4864e7fa  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c08.sr
+     7551656 B  59fbfa984aa7cd0342a4683d11fdd878777b1a8a80abe0aa50f712eaa6e54f2b  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c08.vcd
+      271174 B  7b5f84f46768f7a1841659909ff4e93bdd07946a60e07e8a52ae09189a609f79  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c09.sr
+     7757429 B  2014a6580f29677af6d7b6bd0dc7cbd94baefffd3dde309939f4097aeac76cc8  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c09.vcd
+      268444 B  8e50bf6719e5af4bf1937a74218f77ca7e4de12fc25454f912b9e08500a3058c  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c10.sr
+     7657048 B  bc52f3a8807345e08c17e81a2e5c6c77584bd83462846ee2dea734b535195804  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-512__ML-DSA-65__c10.vcd
+      138908 B  3b65b68d34d388ca68501842db2cfb8118e1080b7625156dba919c4f2e6b9598  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c01.sr
+     3367636 B  60d6ad73712010a8dc643f4ff468477839925643c47f7ee541d3c360726fb334  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c01.vcd
+      158493 B  e97e20a05ac147a29d1089bc6ac9a38fd54c77f45b5cb8889a3662043f529c8a  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c02.sr
+     3892012 B  4d468c40d4b3c5a4c9c0afd22a47df53c8b44e4199a99bba536a19645c3fa7cb  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c02.vcd
+      158618 B  d0c2910f79d2e45eccd2eefeeba5facabe2f64bff5bca332468d5349f2510cd0  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c03.sr
+     3862456 B  1d7db399c05f77be8dc716d1b1547f2a8e1580d19bd9c13d4c48b6c5124c4603  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c03.vcd
+      158638 B  3ceff433aca84fd1eb86f76f8ce062953812d794a4132d7105a6fefc03be41a6  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c04.sr
+     3889145 B  dad404c81dda844ac6ebeb1ec4c45f2faeb800299a7366b667e5036ca8883df6  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c04.vcd
+      158431 B  923abbbdfb54b0189711a85f874625b92bc5e020ae837c75ed207a24a3ebfe32  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c05.sr
+     3832818 B  f9757077ce8975053bebf5ddaf4a2adf6705f94f8fda12c4e7f97c9217777b93  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c05.vcd
+      154381 B  6d82b0e0220b492892839b220c720f2e0f68db67c5e196cb0cca1fb8e8fa40f1  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c06.sr
+     3782510 B  043c1099c4a50978ca43822afb54061d12943540da4283d7eda91c89c8f5adad  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c06.vcd
+      158478 B  5e181f7c81cfa106c41cce741d67ac4bc5913284740c9a9007630e30c5a75efa  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c07.sr
+     3897198 B  2925e233684b4fba762bd132ea3d6674a5238735ac9dfc0855d8438a7a76ed52  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c07.vcd
+      138931 B  c6d0f3e31e4ec7ceba0565a51e8e059e3a49155cdbea34344db5d11cbb6ac928  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c08.sr
+     3363259 B  5f7caf92b9c0c4b7c9971139115eddbf210955ff95cad1def26dd1a621760820  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c08.vcd
+      154451 B  4d57a8648be8e1b3e8c77d3706382d86cd510457a2c1c208668071e962b09318  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c09.sr
+     3812874 B  b7768f21a893e9dc1e7e44bf5a6127b169d9df6cbba3e17dc71a6d17f2d46c3d  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c09.vcd
+      158412 B  477a95e485ea4edc05f416493e2e7128869bb59b1fcb1f3099dae6d899b8c41f  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c10.sr
+     3902782 B  9b4ef9c69d639868c59bcf6cd8776966423025b616f1c79c1a11e09ce9bf4c3d  results/e1_fisico/analisador_logico/la3c/la3_bgoff_fd_1_5__ML-KEM-768__ECDSA-P384__c10.vcd
+      366169 B  1a58f32cd05960af675f93f978f9476819c4091ff05c7b64a074b91d66996888  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c01.sr
+     9936386 B  a2c77c4fa1032b161979406243e1aedd66b3c5b32b156a765e4f98811deeb944  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c01.vcd
+      353216 B  abf9710e7e4bc792234461498d794c33149449d94a0bcbb7c369120708fa9a82  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c02.sr
+     9613427 B  39db1385bb63ae9adecf816bd1d7ea959f8d804eae62b95a79e2a634f8bd8478  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c02.vcd
+      353168 B  30a8a99d378a7ec93610bdf0569157cf2312410d24652b0ced5c8b455200feec  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c03.sr
+     9596020 B  f0cc9a925165df5f3bc1d2744f7f1ee51a64bbeacc1da96fc466c92c88958449  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c03.vcd
+      367432 B  e92cf180bf4805c9b26103657a8070a91089fd9ae97fab13ba1fb539e418244d  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c04.sr
+     9940512 B  975a40e8d9fc31dda1c6eb143b4a0fcdb3ee2e82a37b76c842e6a0fb0d21a8c1  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c04.vcd
+      352530 B  bdbb62f33e2d07ebdacbd7a78a67f9366d9f02a503fc0fcf139a23b3e9d42bf8  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c05.sr
+     9592336 B  422333815a99d683e453c56a9cd7c490ae4f334bdc1ac0534e764ac241df3259  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c05.vcd
+      368446 B  00880d086daf727055c4ce403e87a4ed684fddb5a8771f0497afb5fa559e6379  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c06.sr
+     9920225 B  3239a57be240e96e0fac81e8cd7e6e29b4c9db2ff46c4b8043142c0497e84f7c  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c06.vcd
+      352461 B  5877349ee8a46b804af1271cf4c0ad481aee4ea7d954a5b0f6c81386099b26f8  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c07.sr
+     9594348 B  ba8dd77ce148a8b0d1bca1e05838f194d76cad93085ad422458d2107ddadef5e  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c07.vcd
+      352873 B  74fe52f0792d40e9c98cd779a8c116b3479f14126b26756533d1bd38bc2973cc  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c08.sr
+     9607472 B  bf750bd44ac025ce6565fad3d3b8948b2388e0aac0675536ca952bf747c2e391  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c08.vcd
+      348564 B  a80277430ac6cf406d055be5e0f428665a4c27212eea7af2bda7739409665db8  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c09.sr
+     9466961 B  ebd2d5cf6e31d09b1742a8be1f89a2e49fd818d920419423463b7feb97c21ec2  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c09.vcd
+      365764 B  37180a6ecc93051be0ae84e2146444c84dc78e760880a0dcfe971adaca042843  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c10.sr
+     9918756 B  81b78f2904b23b60f268f371191dd3806d7f01bd99a76340454701a97003dcb3  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-1024__Falcon-1024__c10.vcd
+      224649 B  65352a82be04076504b25374bb4291472e002bbf5119daf18e3688366b72e8e8  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c01.sr
+     4785997 B  4badf33dd0848b386549d44e4a88315ac5b2d9efa900f2ea338ba2c0ae79c148  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c01.vcd
+      206025 B  ca917f73efd19bed064c5e430d6d482e5dde6e5d261def631bc80771c7412858  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c02.sr
+     4449935 B  0e6f2c020990df3d52cc3f81ecc4dcd00cb4123471ef042f1459aca593447fd9  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c02.vcd
+      225185 B  26474bcfb1d2de45380573a54386a9fa2da010e3ef797fbd9c5d891302ac66d6  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c03.sr
+     4812721 B  678bbed8fd18a006f38a1453a730203b3536656ec5927d0d963fa0f401be6a71  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c03.vcd
+      224428 B  1f8b0d95ccd88a84c8b7b508b5bf6f40920375e4b4c354e39d674d500f3b4c41  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c04.sr
+     4787934 B  eaeebedb047502a4299ac88eaaff16d8bb0a1fee3186cce21ea6c9af5be5cc25  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c04.vcd
+      224642 B  d34a261cfe87d0e05550658276081df18efb5ab4a8738e2868aaccb61ba65986  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c05.sr
+     4791102 B  7e131bf0e83fc2849619f9430d2a51715fdfab71c2deca6a9ec0057e8198cad1  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c05.vcd
+      224614 B  8454041f14433fadc8f86bd9c8e291978939fb98d8dd7de32f2322a7581ccdda  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c06.sr
+     4790776 B  ffbfffa4d1833bbc94b75f9750a5e8d80f31b6c24f508c119efc142656477a82  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c06.vcd
+      241783 B  d1021e3797e2b735c076f404ebfbe571c221d378fd5697f57ff45304fc3275c8  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c07.sr
+     5114369 B  96ec63216637ac148ec26fa9546e8a1be99bce457efc0188201599788faa9201  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c07.vcd
+      225118 B  1bc965685cd25b33c59a16c444ea81a1486b92e236715e0dd82425c51a4d675a  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c08.sr
+     4798829 B  eeea285bafe1b0f20d01baa5f280f92ded006598893b4ce2abe52d8798c752cd  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c08.vcd
+      224650 B  9321cf6db0caf2bac223356beac8b44d32522c8b25fac4734b6b81873511fe8b  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c09.sr
+     4795286 B  226ad25b43c8dff2905822ebc7c3971d0cc23ad7dce13e646d3f5ca9023dfcc5  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c09.vcd
+      224458 B  9c3545e7073e1897fc89d4374c7569d8f2125fd39e875d3c4fb285c683178ca7  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c10.sr
+     4825850 B  072790fc4fe529cb18283a13efb9b1d8b6e692766e125d8ea933de0220bf1770  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ECDSA-P384__c10.vcd
+      354751 B  23e3d2ee7b1dd381d061072cd1945ba4c487b51347ec55063e1e4a962c46aaa7  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c01.sr
+     9522942 B  ebc4a90eca14a9b434f67bb9200f5fde4e0767caa10ac8db77ac8527c237e0f2  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c01.vcd
+      351086 B  96a5146deca5d6b4ac4a2e273a9ef72cece4772fe9b2e21a18029a40c2d00486  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c02.sr
+     9582298 B  bcee8b026201a08830ff090d594030a5892dff973c163cf3d3fa1b4712b3ab6f  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c02.vcd
+      349490 B  2994dd2fece33a7bd56625b2c5e88033173bededa59664c664bda766850f4567  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c03.sr
+     9428593 B  42c0da0d95e19f811e0ef735d48d1ea3f04a5884646aff9bf0fc455227268c0e  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c03.vcd
+      367334 B  16a9f70d6b248adf2143ccf7afc0a8c30c7ddf943366b52621eaf9ecf7c88396  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c04.sr
+     9858279 B  14b58ee81d51bcaabd91983a655418b337de4e50d0b8f2d0119e68f61f0c91d9  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c04.vcd
+      351710 B  0f188ce306105e78ddd916ee90716f67ae6f3b4ad42da12c179872a717bd474a  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c05.sr
+     9468237 B  855a43020856a9e509297fe9455624cc1cad1d132c83cb3fdd09cfde5a9947e8  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c05.vcd
+      353519 B  f0f6b3dc6f808950c4ae74a130dd974e48ecb46f80f69cf351805640b80d4497  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c06.sr
+     9478870 B  e90fff08d893dc6620df320207bf7b78d6c694f7c889f8ba026f5beb671d2b27  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c06.vcd
+      354491 B  f520c69b5f1f60fb128ff742c27cd8d3fac347ad21438ebcfa30a0127a5d44c4  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c07.sr
+     9529977 B  73de3c76c356dd9573ad815220dead0b8d96430c6f1a8a584cbf74aed83b3248  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c07.vcd
+      351079 B  fe60eac4541c8502bb1f172a3a7f44505e0d3e1e28cff84d8fad95a6a943bc5f  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c08.sr
+     9581062 B  44b1caa0627250ac8c49ff6909ea23ca5ddd3e92a3b2bb90521ed01d1b8bab1a  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c08.vcd
+      353424 B  568c8d8405ddf4aab148aec0d903e6491c27f338d21c4df7524851e46e340cbd  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c09.sr
+     9531945 B  11b79a58ee6f67e6da4961af42acaf90c70f06b3d4609e98aa833b64e45bf759  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c09.vcd
+      351552 B  888a5f8a68795e92d6b08bd82ea6b4cdfa78faf748a6dc2cad99f4fd5a936822  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c10.sr
+     9460983 B  6ddadc7608f012de374f7042c1fdd5853155b682d820457551f17d5f302a815f  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-512__ML-DSA-65__c10.vcd
+      230432 B  4ad71e085dac4a7a4cd69abbe6f4df6e0d8029ed1f1496a5738460ca47306493  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c01.sr
+     5250875 B  6f1da795bff20528b526227dde9e0bfcfe7dcb49dee825df8bc0d120657c3e39  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c01.vcd
+      233183 B  988140d0b412795620b4dc236ca52f3f55055db3670df2089e00ff4aad1f130b  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c02.sr
+     5347591 B  c5b00404ea3a447628330c7647b97b171e45a26b6ae4b406e884aca998da258c  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c02.vcd
+      253121 B  843a8b3fff465fa40303e0c85ee4cdb0e3e9810b03e0f71bfbb564993773c7af  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c03.sr
+     5780089 B  7b17c81292174bd2b7eea61f20e6d6912c8e1ac13a8e55e813856234fb51d698  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c03.vcd
+      213552 B  eebc7987be39f69727b1bacd5020b48ab0aa9f65c3745aa68876a000a8b56a12  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c04.sr
+     4740921 B  8865cd697c0fffcb42398436d1f2318880c4c29540cc22bc167ef8b351045382  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c04.vcd
+      258909 B  93ff889bd78311f35d9bb47edad7bcc2329f8c05c7c5d3d44daa97980d185627  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c05.sr
+     5964549 B  5f2fbf84383bf8e00de13c7c2645641a45fc7364ff58d66fd1b784b31bae7579  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c05.vcd
+      255773 B  36ad59f70e6b61f00807cf1f1ccd446276f11fce0b9f2f721f87e96295dece7a  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c06.sr
+     5885934 B  11d272194a0b5377b50d79a2c0266ddd19966065449117115cc694cd27cfed8e  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c06.vcd
+      260021 B  d4adef90f69ed5f7a4e1c0866a99a9fd5c27a8b67679aed30972ae42f3328e9f  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c07.sr
+     5941607 B  97505ad28924ffcc2ad5c91d53dac651b04a5a8a85c34671878eba1ad78ce595  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c07.vcd
+      258582 B  c9b8c6ba341c85c31a5df3f3f2b123b91ea13a7cb1c1ea3c3414bf1274f08544  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c08.sr
+     5971578 B  c02d2fca20499e8c0b1fe68f80c939b3427582184b1bf326a2101adaea9295d1  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c08.vcd
+      236542 B  4337bc7cad3f4e74f93be211689a81f6f70a04ad436b695bded01b2d457eb345  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c09.sr
+     5422062 B  c271153d8f0085b7f4f77309ec3478ef8097ebac4f1dfe3173f4b2a325cfa991  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c09.vcd
+      227671 B  02d114a6e3df4908372c1c165a556ae10256611f63c17fa13b8ef53170f59c4d  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c10.sr
+     5159430 B  68d52e28684db88b1b53688d8c394ba0dfa47c7ede63214c247c21a5e29c2c42  results/e1_fisico/analisador_logico/la3c/la3_bgon_fd_1_5__ML-KEM-768__ECDSA-P384__c10.vcd
+      467501 B  c972890d750a66df72680aca82bc54a85c96243ef5f3f565b811636e75b07644  results/e1_fisico/analisador_logico/la_all.vcd
+     2016286 B  e7ef559b995772014b4a748802eb2daf8ed2725cfe5b233ec07a935f2c72b146  results/e1_fisico/analisador_logico/la_gen.vcd
+     2016286 B  4c9c6a6b38abf5da871783eac87dfa8fba095cb6ddef7ae1817892a9486ede0b  results/e1_fisico/analisador_logico/la_gen5.vcd
+     1249208 B  cc3279b6621487cf2837b70e9e0a9a769e9d194efa29e542ce6408dc23f3ac1d  results/e1_fisico/analisador_logico/la_hs.vcd
+     1171550 B  a3b779722bf907d02696974725f4e53d280d574d8ad1654fe61a02072540de78  results/e1_fisico/analisador_logico/la_hs5.vcd
+       31440 B  1c10334133db416655dda802de4348abeb176fd2a5f2fd80a1863d46f8cf58e8  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c1.sr
+         264 B  a8b04b82c42e9c0267e70c19055751e0c23d26d3bdb445c31b3192b4824f37f8  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c1.vcd
+       31440 B  2737aab27d3a19748f8f36e29617fefadeb51e874247856c44b4de35bbe4c123  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c2.sr
+         264 B  7a7e3d35692f78fc8340515ea20ffe8bf0b875a37958970a9594559de53425bf  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c2.vcd
+       31440 B  ab6839c0b57b231c32e8d0dedc3557559990704590b7cbb10f3fdf49cbc4950d  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c3.sr
+         264 B  b654d48c71769a46c0103131a780790577ca41ced06c7119498c411a5d6a7db1  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg0_c3.vcd
+      133741 B  b1bfb475116c7987953f0f93af646277683300b7d111b74ff5e281569ec14c03  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c1.sr
+     1973708 B  b453ac826532b095f98a776d0e1d1ab89869b3ba7a71c51c2a07efa96c1b6abd  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c1.vcd
+      134098 B  608b91f19f86ef3aff3e03a6bf3f8a8914e406cac7252b23b08e8f3b463dea57  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c2.sr
+     1975800 B  1427712c64d6e3cd5c65f6e08fade853a19b38cb42b5e2eea56836e940ac63fc  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c2.vcd
+      133394 B  a2a59335c60a00609ad046a0716a3861da308b36a6d78e9e2a66215a3387cd8f  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c3.sr
+     1974144 B  a47d0f8b763dc11c1d87de6ea866c831cfb0f94887869288179fec017213d42b  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg100_c3.vcd
+      212452 B  785c8d1e16b3c7d902dc187259a3b18a8fe063fd95941cd58d761dc86e9fe58a  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c1.sr
+     3948258 B  cd9ace3ef7a97df05c6589cffcd4a2d969a2258af0f9025c276da5641974d703  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c1.vcd
+      212634 B  bfada6ab9ec26dd2ee279ee4dde92d366cac81e861378e9e2ac70078728fa868  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c2.sr
+     3948131 B  25e22dcf18221a49f60b31e61f333b1358223ee4ac0ca757509ba0883c0d9637  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c2.vcd
+      212285 B  c588eb0917ab991334f0b90ad753a4e16ea90c4629be12ac5d936b079f91d613  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c3.sr
+     3947148 B  a34d94eeefeb7de5b1e4755422278ea0f6d416e2f0b3ee60e3a1e864d95a85f8  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg200_c3.vcd
+      250582 B  fb69eeb0d74fce95d4b6f9df9f2d386088838d929cd67333a0e502368db7486e  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c1.sr
+     4934844 B  fd7441d7039032cbf2a1bacc59e90fa2cdb5e669a63d543acea8321d77433ea0  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c1.vcd
+      250901 B  6437037bf7130fd45232c6b58006a705b0865fa9063e0cbcd39a639c6708c26c  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c2.sr
+     4935887 B  e9dd2a74a7136d4ed6f9cfda75ebeaaf8c318498d88006a8165d82284b0fd88b  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c2.vcd
+      250668 B  be328292f9f9648f29965728f13b8e65dee3aa67580eaf49fd5834371bdea67a  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c3.sr
+     4933399 B  2eecfb9ffba4b95f641fa9154d67e51cb5736ba80d25d6f9e196e48f3f98cbaa  results/e1_fisico/analisador_logico/ocupacao_fundo/ocup_bg250_c3.vcd
+      209880 B  41111fd1b1a8ca441bdfd7b52774bea763df53eb7407569632ac8cc2c9b20e94  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_1.sr
+     4516505 B  ea566e07ef44574b71b41be475b06452d9b58007048138e89e06e6527ea2319d  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_1.vcd
+      212778 B  1960868d8c10007be9fad8161e0c1f16bed96896eabe9edb84e11d6f726b144d  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_2.sr
+     4669169 B  89b0197a9119a8ab12f84b250b05934af4012aa019cacca9313e1432a2e58321  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_2.vcd
+      211440 B  260bda8e8045ce629c5102ef44dc15b1ab9a6b62738c8f8ddd52664e9da4d9fb  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_3.sr
+     4631893 B  af67ff61bb34c867b57183a9de13432d67db844633ce0d7e7fd96302e405882d  results/e2_mcu/analisador_gpio/e2_gpio_mlkem512_falcon512_24MHz_3.vcd
+       33702 B  a91dabe38ee8f5686fb956fb532add7758946c97f75536ca76df2134244e1639  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c01.sr
+       34548 B  4debb43045a4d420160941be67483bb68ce2fbb174cfe49668793cc2311e645c  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c01.vcd
+       33656 B  25cb41daae5fe58683cca1972428d74932539cf01ee1a2cb2a4acf16fb28bf2b  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c02.sr
+       34334 B  23cf8735f8c1eb4c06a842344af1b259004552d6a69606d6d652af6250d6687a  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c02.vcd
+       33591 B  fe98fa7872b964ce99589ee6d82784d152c03dc02c1e31e2c9dbba3f4ecd9232  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c03.sr
+       34324 B  62b1f8e396ae7943ac70eaaf4d39a8f48c90dbcdbf77480d6ae20ba16c723921  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c03.vcd
+       33229 B  b71a7c18b58e8506da50f9942521344a8d74baf54c580a758d1c85b670f1e682  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c04.sr
+       28008 B  3a91463cc7d5b05ae1eab791f49d20919ddaca4193f351ea66920b9e5fa8eb24  results/e3_mcu_mcu/analisador/e3la_ECDH-P256_ECDSA-P256__c04.vcd
+       44488 B  c3fbe4e845ca743f04d2d6922e59c7a130a93af27bc6b91e68a929b119836faa  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c01.sr
+      212424 B  187cbb0423fb649416e4dfdf9079a51763a8cd7036bbea3f42596ce91e26d4ff  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c01.vcd
+       44675 B  6fa24a0a4a891f89e12028c0b2710cb56f859394d6fa7b2e10f6b38288721934  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c02.sr
+      231404 B  ad691637819ef0e63d492e457714e1f708d5c7df3668dc14e23d57724ea71a07  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c02.vcd
+       44813 B  fbe44a917744e74e6e44d4cb67575bd094d91f5e07a864c87c1337e600bc2aae  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c03.sr
+      219400 B  5c5ff01c7229b8a5d10ce21a613a1453e501965d4cacf06031ac6f4a71a4ec8d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c03.vcd
+       45156 B  67682f717c5d39923cd9a863bb7d3f7559be268fac711ea1e8f6165a5b49fa65  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c04.sr
+      238104 B  9a491a83ce3555fa22a748a15f96d0be996aab3ec13b8cc6849e8b00ede20358  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c04.vcd
+       31440 B  1c27a1229cf7474db67cf64ca51d2213fbb8e85ff027bbe8666e6dab07a92163  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c05.sr
+         264 B  5a1d8e54a2e11d8b0fb2bb7ad29d36a6bfd64830e29cf75399cc659435de89aa  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c05.vcd
+       58924 B  d73ae90ac1b85836c7bc494d889c92f5cf2a41b3ea4b9e6fabb4ee2e87a142ef  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c06.sr
+      467397 B  5fa45efafbe236f29dfd8c368ac885a9e86e3386f4213b91b57b03e293780b58  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c06.vcd
+       31440 B  e1d2d51c9d91f8b1810610a72f7178b3cf5599167733477b081e5b12f2599c74  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c07.sr
+         264 B  20c87dd7b669c33d373a35977f56bcb96f49528573de290ac407259c0e903520  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c07.vcd
+       31706 B  5fd84bd58f5ab3462850df1505be72be422630b60d87496ad5e62f34ce7c28df  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c08.sr
+        4244 B  41d735206f73a3a6fff68913c0bb74ba5cd284ef373237ee63f21befd342ee51  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c08.vcd
+       31700 B  cfa019a7171b5eb09a3fdc76a1fe5fb4996af64e1aaef4f5e83afcb539a509cb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c09.sr
+        4340 B  88ac9f97040212d9ffc1bf25b7c3ccbdce48fb26ec89752ad78b8d08aabbdb55  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c09.vcd
+       45422 B  84bd1fd30bd2919f69ed1f7c6c59f3295a4637f8f6bf2329dd953dd869d716e3  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c10.sr
+      232904 B  775f7743440d4195331ac1f98d168e602105ed871faae3f37bad4fceb0818d45  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c10.vcd
+       59179 B  8b8b5b2fac469f7d587c543d954967c647b40a39e0b56760a16735eb674b5b2d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c11.sr
+      482828 B  a5ee09b21352845a8120ac63a2deb80e5e9486a8138d28c17051d8365bb0df11  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c11.vcd
+       45349 B  fc962ea25324a81fb3ddf85383f9a4a0577c00b674d7bb4536795d9e6a04a4ec  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c12.sr
+      246016 B  2510bed83fe153382cf940ce8b1191679f13969f544da013a337c98ca1bafaac  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c12.vcd
+       59299 B  9709896f6e51398bc0974bdbc852a6db239dde282df69d5b41a79aaa509b4c1a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c13.sr
+      479730 B  f15430eb7d5dd8e10eae022f28ad8e8f1b7d4ce525462382d750d0a8e2552ea5  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c13.vcd
+       45207 B  0f00f9d8342264daeb8827ecd2f216594d46cfc291a39b00df11599b3eaf6a85  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c14.sr
+      246934 B  d3641c34bc729a049390275cb92ebbdae766df7f81eba312f083324c346c0229  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c14.vcd
+       45408 B  230308ff41ad89c1ebb305468d15d810240495bf0f6b8d33a31e7aafe9865d76  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c15.sr
+      233256 B  a5aabb5037fdde670b8d1afb0ec1271d74ae5d859a2741563b32527c89086a10  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c15.vcd
+       33267 B  73d12acaa81e370870f18357f6a5087c818a96fbc1bf959cd5104f6c1b48f078  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c16.sr
+       31748 B  61775cff49587a8e2fb8b4882d0a2bca3048dfaa1232c5eb81a4ce58129b6f58  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c16.vcd
+       45492 B  e398636f3fb034300ee599a8cfdd049b02eab2108b1e9a7e65303fffb7170f0d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c17.sr
+      234952 B  e0c1a628c506cfc3465869322ce4a12952ddc5db87e72ab4d0344e28d8a00ac5  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c17.vcd
+       45402 B  545edaf8e34194a3168d3cd7c0780e87e8fe53899149082ab7797157bbb88e39  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c18.sr
+      249646 B  888a9aa02801eab4734eb56b26bd081d285aedf2104c4de7b63f3e6d442cf1ff  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c18.vcd
+       31440 B  91108fbb03ab02f2f6e41aec777e7242c1c0f13997d770a0fa0e68b92116377b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c19.sr
+         264 B  b9c2c2a58885557bb93e7afea29c902fb4c469232bb647922bb1def3dda152b5  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c19.vcd
+       31440 B  03e625117a582dee7fbc2083f6bf1b96d217314ff3dfc733f942071028f3cdf4  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c20.sr
+         264 B  58e9e8842d06d436cf91c140987cf5eb1871f748192bc63cc9439856033b6048  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c20.vcd
+       31440 B  4679a81d3791cbd13a0f68fd65e65c24b8e0e56cc8015a88385e170a795d69bd  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c21.sr
+         264 B  90f196accabac413f3f3a122347b984468c7489e4a8393a42801973f41567e99  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c21.vcd
+       31440 B  53bc776f833e6216c956af2fbe57926bee2e2ad0b010d4b2397708e7d684136c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c22.sr
+         264 B  ea97008fcb441d907f61a43e8250362b32e89714f9c2a39713bd66d580f9e7a1  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c22.vcd
+       31440 B  c4dd292d2609db56ae05c6712d36d17cfbffe5c58f781bd338ece8b9153f1653  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c23.sr
+         264 B  75f46ef61991f3d500163a984ccdb55fb4021d2685e5bf6556373ec084b6d520  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c23.vcd
+       31440 B  4966cd43d9986c9bf97508ff76fd903a0d63e79d8adca8cd2e948e0bc0a907fc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c24.sr
+         264 B  a39db86069f09194f8eb11b233f3da04a37334055c133a06b03bc555a686a5cc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c24.vcd
+       31440 B  04334c315bc966af7cf59422f33ebfde7340a239ea306b1244d3d839e0a72968  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c25.sr
+         264 B  e2975ef22dc73ca051f506fa317e9603ec19b75b582fa92a1f1472e191f0bacb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c25.vcd
+       31440 B  ab7d81cfc290b760c1e342915773e3f067f37bb2a7bbdba9c40450bbe61b0d6f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c26.sr
+         264 B  4a9f2cadbf5b6f38d637aef4cf66fb10e11fc352b667ca4e3734da81e977b171  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c26.vcd
+       31440 B  c6773043c24009fcff29046db08301644df87ff06f845910ef54d2e8f144780a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c27.sr
+         264 B  3f50cfad43397c776bc5d29c203ab886453ec508a7c2412cafb1536e2fb2d40f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c27.vcd
+       31440 B  1f529ca74aead2174834507cd86dfb5c7f564624bf456b1ba1a59ada4d9afb8a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c28.sr
+         264 B  a934a7359e5fdfa22e508a6837c50556a219b980c7aad472efcd5a9e78f53d26  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c28.vcd
+       31440 B  02fefb215cd1e544efec5df56a6004f5e8dbd91ac0f84a7127ecbeaa773f291d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c29.sr
+         264 B  0bde362f7c38fbaf9cd34f7ee7a69b28dd12e422254f22b3afd6e787c277ecb6  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c29.vcd
+       31440 B  855b20538d8dae9c46ec01b072ee3fb9c947ad76c8c4aae0f6ba72ff93736416  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c30.sr
+         264 B  d27ddbb06575d140ae01ae51be7cf76e7d8547c53da8e80e4a25688edddd70c2  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c30.vcd
+       31440 B  49e7f4c7e387a45feef6548b32b1899345e430ff735262fa725e697f2b5551a7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c31.sr
+         264 B  49b090d7b48bfeeffd4f47fabe9358fadb842ad872d2b92a3163335e04c04556  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c31.vcd
+       31440 B  8918b359df98584d53e608d00bce7031e4eadef93dba4201c71ad70e3045c309  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c32.sr
+         264 B  e421d3726b181cd63ae1ff41a90f95520afa1ade3469bc9df43b12bcadadc707  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c32.vcd
+       31440 B  07e3b1f104ef3f333700a100baa03918c8f91dc5547bbe8116d58d5a2c7f35b9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c33.sr
+         264 B  48046dc656d1efdc1f630a5af58acb8ee992eae580a003faddee3b0d67bef508  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c33.vcd
+       31440 B  23c04c97eb122bd892ebc33d74b79aa0694a2515a8e8cb1cc87cbc605fd4c07c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c34.sr
+         264 B  ca4ab750f030a0809af49301a7cb826f01a7c1d2a6c937ed93783d657ccc6ebb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c34.vcd
+       31440 B  96996708c62357607a7f3e9222dcd3b7efd8195a1bdef3534a3e2a4dc98b0de4  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c35.sr
+         264 B  a29fa428db3f9a4b1721a869df27e2bb34f0b268c114f3ea9a5d77fc8ce4a35c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c35.vcd
+       31440 B  e9a8782b8313fe4ffbca064f5ebbc3c8857116c1d8db418abb9138ebcd674d45  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c36.sr
+         264 B  439dff468ebab8d88086e8e144a59ddc947bade06665953e5dca3ffed9956eff  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c36.vcd
+       31440 B  c54acad11156b1cdf7431661206f8d0fc0f0b76f346b9bd1f00886d85e856c31  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c37.sr
+         264 B  2d7f4ed21b9d3d989fd1563449f1d52f645258dfa218b51c1169a20f51f14ea2  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c37.vcd
+       31440 B  ca33580f1b6d341c09a2bc386b1aa17759376aef55ee2040b4c2459c7647d1d2  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c38.sr
+         264 B  a033e1015496ce3f5f40f601207b22359d2584b09c59c74c328c01e7c87f16b7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c38.vcd
+       31440 B  cbe7d6c863d57c8f98dad5730aa6b50a71e5db83c5e1a2298184968df793216d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c39.sr
+         264 B  4dec999550a9d8237c92c03cfb0917b553c280c1c29d7703b33cd72c6b1f65af  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c39.vcd
+       31440 B  36f0bb6f701b1ef7e56baf5d216b963a46b56abdbc3213b3e8f4869a92a9e608  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c40.sr
+         264 B  cb491c2d86371528590413d66ae98dfc72c3e4156a10e0083d833f08de52eb9b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c40.vcd
+       31440 B  e14d5a2c6793fda3f9d1959ffd09a0fb15b7a84be89a1582ceb91dd4f341b0c9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c41.sr
+         264 B  f11ae05ee93c57bbe0239f399225965ff1da3ba505c1df9a43cedc96bce8ee5a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c41.vcd
+       31440 B  5806ca88d07b781fd95c42b4ef2add4eb577812a563bce119b60a78afeea11eb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c42.sr
+         264 B  cd2da65bb574d441cb2e2b6d266178630e403c4d4a8ee33e944c2dc349858fd9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c42.vcd
+       31440 B  e3692ae5941fee8e4523683a76fa42453e50055ce439f0343e8347f8617fe1d1  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c43.sr
+         264 B  0de148ae50b5de2dd1d998bd0f1f25b6a3a2149375542bdd85e823f5e2d95fe9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c43.vcd
+       31440 B  5e9547db1b039d34cfb07576b9f896e9492dacb71af1eb52ef4bbabbe6b8b97c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c44.sr
+         264 B  8dce451f95f989afe60d072393253f6ac654ed3714c4e801c020eca43aa42570  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c44.vcd
+       31440 B  5049bef83b7424591f9b0394fa9dfd71ee39ae84872c51270d33650876cbb39a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c45.sr
+         264 B  b2ad69196d10f44abd46216a24ab9c6ffee24961edf316ede2424e4f2ef07eca  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c45.vcd
+       31440 B  477aed16f960d213f0fa50866854834cbcfef0cf1db2da2c6495d61cf1b97315  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c46.sr
+         264 B  c550a8b6d1590087454c19c394fab3ad86d14ec617fbec719be616ee2184f744  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c46.vcd
+       31440 B  55c05a651396d2066262f78703905eb9c8dad4f148b69b4bf419b89f874ec000  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c47.sr
+         264 B  2a58fbf65804fd18d377df18be723af9807910af74124360b4a4711739733161  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c47.vcd
+       31440 B  2a85e026e5d1507638f1e45e2d5cce50d91b035abce814c236fe4449d1b38cf6  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c48.sr
+         264 B  be1eb9dea9b0a8f51042515fd607a37fdc11403af12dab2d24466af860f48e7c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c48.vcd
+       31440 B  9d32f650b3af60a6138dfef7c6652ed0f22b2c84b3f42492a1b870423bf9a4d5  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c49.sr
+         264 B  5ca84d834b3117dad40b256405c929b369973ce770e82ebf919bde42fecaa25a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c49.vcd
+       31440 B  beff45ca017e3f2e474b68501c99bf5c215a072b30cc17f05029b29fcecfced0  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c50.sr
+         264 B  1bbb36a09b38e50bcec7e523f0b0da6f72f377b37c854950d4e53affd24615ca  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c50.vcd
+       31440 B  943ec815e0864a6da93e3aff3262efab2a1a9d3c4c1e2325ab79cff25601f96d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c51.sr
+         264 B  96e23a097d2d715a8c9ad31661670abef5aa79f93428c7cfae7b0acecb29b2ed  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c51.vcd
+       31440 B  b7d07ef8d83b7013db0e9f94a6d62da4c0763fd1a545ba9f0c3225ea921f7582  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c52.sr
+         264 B  ce40c3dc1fc8080ce0cbb080417d973488012e47f8fafc0e6963d163f58a66c9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c52.vcd
+       31440 B  ce286cc9115dd79db7262a6eaf162d5b6cab2f425ddfa597d8e3a559a6bbc99d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c53.sr
+         264 B  75deed2073b608d76b3d6214d32af1b79f82d3f9dbfea3642503b93c049fa596  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c53.vcd
+       31440 B  c26545c32554513f19091b2646c35c1ebf2515ab51b1bc80709e617d7e3b1ac2  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c54.sr
+         264 B  775d756cfaba646d5903644150430ec3e38474a6d9fd89757afe2ea83df00397  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c54.vcd
+       31440 B  0c667d00313f8e60ff2749c6ce3d1e9ac20b9fa86de7f01fc1bfeb18f4aabb38  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c55.sr
+         264 B  09ab396eabe720ae13cd5c822f636be110a16b1ca8925e947f04a1d126da9bf5  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c55.vcd
+       31440 B  f9e587b38e0520a67092c95ea631d5edb3823d42bd80b0f7713268e6147bd5dc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c56.sr
+         264 B  6354df549e8748b21064aa21d5ef64ec78c3c64dfb0089c344449d3a4a3311e7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c56.vcd
+       31440 B  aa75792600cbf3f6380958f27202cdaea37354136d364b1db5732cf238beb675  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c57.sr
+         264 B  5ac6ac42acccb8012b21a36b8be7da123c8c3bb8c9b532edb817e105b5f03fd1  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c57.vcd
+       31440 B  aaa34a546ff87cce76e039a0eab6c149bfb32d15b5b5f3a0ad636005202b0cae  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c58.sr
+         264 B  ee27b4a4d4936e5e4b4b9afaba8b40adee9efe10fb3dc750ed12f0b6319f168c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c58.vcd
+       31440 B  d2b71b22954a6720d7960b5e73949520ae02e7a8e919b4f0bbc8b694b22864c3  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c59.sr
+         264 B  0cc6801ef7ed5e4fdf73a94c124995714bc1db233988e97f71ebd4a31abfac4c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c59.vcd
+       31440 B  dac5114ff3ae182e1d9cc5ececd71a15ad683eaaed06233298c700218d4b1bda  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c60.sr
+         264 B  a3659949813152fcaeb09fe6b9ca14dc7f5588c5c1e46e7085cf261639e7fe60  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c60.vcd
+       31440 B  e16f6783bd34eda0cbfb0e3eeba9b9335027948c26bc265960df97da65573fa3  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c61.sr
+         264 B  6210d4cf932467681f5955e031c2e0a8c7f48483ef7c061f12596e0e5f38a57b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c61.vcd
+       31440 B  4018f0274d017dbf0133eb077a15b509a2e7168f5690345ce7e6158268deaf60  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c62.sr
+         264 B  acc42d2fa5510e1f2ad47b19f838220d22c1763cf8641064ad1827d164836b07  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c62.vcd
+       31440 B  fb130349a64c34d79bae49c24b5d8478dedb2231b44ee387c3e068530b0343bb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c63.sr
+         264 B  796f9f1b84e13a69daf099659c0e78bd15b5e4c5caaab4273f007eb894c863dd  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c63.vcd
+       31440 B  1a7ebdfba1468a32625e18bb1c90873fbfd86d9b106ffbb76ec510bc668e0462  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c64.sr
+         264 B  976a7c57c3f833becee3e3485220027d46e3b0a15d48e3f7872691ef5872d0f7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c64.vcd
+       31440 B  4f21327866131ae32e71ad506860cd66d0c9935a218b9dbe86ba2791e13baf6b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c65.sr
+         264 B  442e910de52245b0ea25dfebfc37d62cf054d137a19ef38f2351df0336e57aa4  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c65.vcd
+       31440 B  b1724f15c0fd8fc0bc148f7afefe619bbced1e1347cc4d52de18d6ffa9dbd37b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c66.sr
+         264 B  1c718f6f7e0085842a0b6802bf616eabbfcf513fbba389d3f9741424a8e84c58  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c66.vcd
+       31440 B  8770aa926d727e110242ffd5c9eacc5b705a42e6269096dc3987203a3aa4a2d6  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c67.sr
+         264 B  e7e4c392eca24c3a6bf532ef2c6fed9ccecb3fe385e0c772ddda59d91e68211b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c67.vcd
+       31440 B  70a797a7b14e9feecd6fe6a5599cf545a6faf31f7b6ac6d6fdd572ab7c1fe622  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c68.sr
+         264 B  05a0663ce842b03dd437e14f43869c459abac41387ab02ca0237fc485608cd1d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c68.vcd
+       31440 B  90e72147f82046462c738e64d758e5c4287c5ede159c76bfe8a4bc818203de96  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c69.sr
+         264 B  991ac92c6c47e58050602ee45be172e2ff7aedbef1625455f3cb1a8136d78abe  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c69.vcd
+       31440 B  b746bf258bb735ad808b30e2bbd917ea3d54468f24a98e86f94b6ddb8ddfc79e  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c70.sr
+         264 B  0a6183dd94b2d0404c45b1200d3dc22904690f0dffe95328b9d6420d46086bbf  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c70.vcd
+       31440 B  8bf9fdac31e1fbd5cb0a0ce59dc55c16234e1034aeb352f7aaabce575fc5b8e8  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c71.sr
+         264 B  250b68517e4dac829b26fb1eb85000062e369de75a5b44a7aa7e8c70101a57f0  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c71.vcd
+       31440 B  3734802d9717df65414e57f34f1d28fda8613b1ead957596556eeceea3043004  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c72.sr
+         264 B  ffc33a1459bc73459e57c53938f290c90a7e113084c03e5b8b3a55adebd62bbe  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c72.vcd
+       31440 B  b772184e0cbaf1edf65fbc4159e0dff9b8fbe8ce0a4f8a4603e3064e0d0586d0  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c73.sr
+         264 B  0834e8274d69fd2cbbe07b53304e980d3a558fd8c09d01986e4196489c65b64b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c73.vcd
+       31440 B  c234feac1187d2a2343c5666efc78bf6d1f9d1b684b202fea0b1a82531f9348f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c74.sr
+         264 B  ce36778de261759b664c96c6e3dffa64b1b5b97690d0d1e1d04736c2b7498844  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c74.vcd
+       31440 B  827d0a1d7cb4b26a7c93d095826593a9e3414a86b2fe3e7a9563a7b087f2ed37  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c75.sr
+         264 B  5c43f5a419760812bef9242a63ada53fff765c9c64a9a76ad65e409e2b01faa8  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c75.vcd
+       31440 B  8b837603b3599bcc55a2e2ac5b8c13802ae9da5e9780912d4eb8d442c84bde7b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c76.sr
+         264 B  ef264075afe77fdd7c6ed1d95d9fc35183cfe51b040df88d26ef5d6857914e1a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c76.vcd
+       31440 B  7e97eb73ae21a3ff3090fd3ce20762f82944245a0d1fc9e3723d3dc2bef44ff8  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c77.sr
+         264 B  3c2f0ab386920909c10488fa54a8c504e8b26b9235a888bd97252e17b11d1c50  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c77.vcd
+       31440 B  4c6affb68c5ec7ff0a97a9dc02ea52819da7d152559b80b76f25e24f93445d40  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c78.sr
+         264 B  6ff093a62a8c96f3dab4b8f439080f81a6aeb43873ef380fab9cb5f0f3c4ce48  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c78.vcd
+       31440 B  d99fa6e9959a81b1ea4d0e629c176c51537822c894dde99541a141d1e95ee182  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c79.sr
+         264 B  1f46d4d24197745a6b38eb96f700817487e77d54e5cb58927f5f7336aac7aadc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c79.vcd
+       31440 B  a16ace88d561a1f8305ba0e973b61166bea3809015fb4f68f5a00451ba371ef2  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c80.sr
+         264 B  1e6ccd3c31a69cc194dc9ab679765e12fd8a7527d98f658da39b3b5a91da1926  results/e3_mcu_mcu/analisador/e3la_ML-KEM-1024_ML-DSA-87__c80.vcd
+       35352 B  42cb0d87f07912790fe2e2c30d0ff7080c1b64618e6a3cf1eb7cb24929d366c0  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c01.sr
+       53694 B  4edd496bb864dcce1a6f1933d51049d0518c713119abaf05c62db09083fa1631  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c01.vcd
+       35264 B  628090c55314dae0e9d65e2e973982081c7817147aa5f718aaca317de02d9edb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c02.sr
+       52926 B  e7e600173599152644e30ac0a0cd8cae44e55118001768b5ba969c1b46e079aa  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c02.vcd
+       35355 B  d216b5e1cf90852a0e9aa5308eb6f58a0e7884184eb248c7ad38f63f49b60d9a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c03.sr
+       53232 B  297dd748db0572bd2e78cb92b53c267fdb7127de4eb0d2bc1621ad265d0ea86e  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c03.vcd
+       35414 B  8d67bb68637cec4c024c50ce5416ab8cdfd6f731369f6c7b32648cd91eec1a52  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c04.sr
+       53268 B  77071317812b3ab6300168496c5b0120ff5d3050db9d3e5a58fd77f3c8b7a5b8  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c04.vcd
+       34957 B  782577bd1b5a38a7fc2ed56bb621a75899d8dae29eebae414bc026a9e884b6e3  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c05.sr
+       46792 B  73777d4a8da0912d8a17771f0b41821802976d6eab092504bfd6ca60d5a10d02  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c05.vcd
+       31440 B  6314f980ce19f627dce6f2e81125de147e56875d9c086dbd74e4911dfb95e412  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c06.sr
+         264 B  9514509222e7b2679cdd419206415c4f02e65f57399a71d70c3be40ff0da7d52  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c06.vcd
+       31440 B  9835c27a78069911b7d4ebac6761280b9f4dd32867fe12c1d63bfff256060fbf  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c07.sr
+         264 B  a9a084465c0082e3ff3d315e5ad4dda514ecea07bac6671a008d8e83f88bc618  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c07.vcd
+       31440 B  fc2c72624deab8e4a0e44439843920596fcd20335ec6c21a1f3212792005e1c2  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c08.sr
+         264 B  5c65ead0cf4c4f9107d132df36698a94f48dc5e05bebe6b98de8eba403af309e  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ECDSA-P384__c08.vcd
+       46441 B  aa4b4e747fefec5873fef873bbae26978c36e6b91d259f1a942573427b2347db  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c01.sr
+      258878 B  c3673f6615adb90ab68f1cd09bb344c3de967c6911302741364b5a18fb881bcd  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c01.vcd
+       46032 B  bc26678d4a73a84699be1c6ca627f6ef644be0700b8f621fbc5c19b673f0361d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c02.sr
+      248610 B  bedcee365310b30b8919846555dd941ccefe6e14b979bfbfbdaeb852a0d198c2  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c02.vcd
+       39140 B  3aa8c12c493ba31cca7e0af18110b1074237930fe9a2e9609c43bee2214be119  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c03.sr
+      129000 B  b3af50022c4644c03621adaecd76ef81a6eca305bb76fa02f56cb32dc8735480  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c03.vcd
+       54293 B  11d608142ee6d8d6f056d2384a1f723e7d7bc2eb4aefd9f5c2b4ba1c940e5a9d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c04.sr
+      390250 B  569c1bb101feb2fa73ce27fe589893664662931b4eabf96e0f75df23f955af95  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c04.vcd
+       53779 B  fe1c9f294e51a10efa27cf245c067a8509704135f01e0249b7824c46deb85482  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c05.sr
+      364854 B  2f2fe2644effba47337b6947294fb37e0ff3d872f121e242101bfe6c7cad3164  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c05.vcd
+       39039 B  4306ce3d16023032f87e5596fa20a9c9ce4acfdf95d1717611e0113c3aeb82b7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c06.sr
+      126650 B  852e9dbcf8ad1af5df0bf58fa6cf42909773876ef3182ba65764a34f78ad79cc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c06.vcd
+       46697 B  063dd83ba4937c60e3df62234806047afdca6b700499d06210ec95afb06ed326  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c07.sr
+      262792 B  e852ac5425d5d581db3a5346475f3382dd8fef9415c867e336d7450303feb5c0  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c07.vcd
+       54130 B  b5f3feeebf8b8882e9220df4ae41d23ac3e1a193ababddd25c1531df4819d1b9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c08.sr
+      385726 B  59aea116ee5b5a45a778a45c3436aab9a3bd775e630415909fd10abc7351c5fd  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c08.vcd
+       54387 B  636fcd1d2030a45947eaf6b05c33854359d0cdb9a3851668c66b4e1d153242af  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c09.sr
+      386408 B  a952a32563c3fb211c8aa0159a6845c601c9b280b3d1872cdeb826136fc3f741  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c09.vcd
+       55385 B  8748f0d58ccda66d161acbcade12d087c6c0754a4247ba72d8f5b396549a4f89  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c10.sr
+      414594 B  1ae814c54fcac3065c9be702ba92e30cf369a2a917bdc5082432efa70b509b6f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c10.vcd
+       65697 B  21e40d225212820608fcc392f409f6eb0db72ab47d817cbdfaec7b989f165e8b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c11.sr
+      648770 B  99a28cfe89053b4a41923d8b5491b03cd52b9be4e12eaf6e16193c569d9eedc0  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c11.vcd
+       56282 B  bc5f46962f079afdd4f8e911cf63eecd3daaca6d8cbd4e850c23d2f73af26055  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c12.sr
+      456118 B  bd53d9c75f3b31ab2d90b5b9e6e34f9ed3ac0b5c716bbd561f7b9adfa442115e  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c12.vcd
+       48271 B  c610611f99ffb12c4a8cda53be1f9da77958f92447c7c0b5dfaf87db3c1fa986  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c13.sr
+      311272 B  522b36edbb255725ff69e5497d089eac5b63db4c06e7735002d575eca21d3932  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c13.vcd
+       40103 B  486c11c3ca598ea1807c6b735dc9cc62dfb27757244c7817b52fd7775a09c5bc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c14.sr
+      163816 B  7be12b12bfa10a3615048c46e588adefb1ef1662b1d1d04f9b847f7be4d15ec0  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c14.vcd
+       31440 B  9d5b8a328057e0cab781ea739b91a33c6049ae442b6076bdb6fda241959a59f4  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c15.sr
+         264 B  53ca36d576dae342eed98cd4bd4027ce399d9a4f212766668cfde8e0606d8bbf  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c15.vcd
+       47781 B  ed80b9174f0cfcf9b3e4eb994db8216d4ff8b530580b1880e8a340e2cd9cbc4c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c16.sr
+      288264 B  90a496dd45eda50baba1dace30d3ef7c0aa29495300842855184adb131f894c6  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c16.vcd
+       46884 B  1a246722bb1b7df5df13d5bb207f0d276c8500533bc39919e1d48d0969d87f27  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c17.sr
+      261000 B  a599319833e9b41daa8cb2383765552d8fd0035e18c2a49b3705b3edcbc90bc4  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c17.vcd
+       54860 B  f3b666b7c37763c8a05d984885c10bcda45c9db00af3ef33fda720f2ec074048  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c18.sr
+      414272 B  d4a12574b5a3998eddeeef53ef12cd004a3c26c6e2fdf0c1cd0c952bdb93bfcb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c18.vcd
+       46121 B  d85fbbfc96cded2e1b6f0efdc9f1c31762ef7cbf8dd349d32acc4e4348a5db75  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c19.sr
+      242280 B  692750ebf8fce895ffdf0f7b3e3a7adbec0d9fe053f3a2ecb167cbc38ffc52e3  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c19.vcd
+       38695 B  1a2e05f251da665efff616fe1c910e1cd94d7b5add935f8652667eb775ba27f9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c20.sr
+      118504 B  7585e201c5d0f545ced175a2fbf31b30d4ac827257267cdac9baf61ce096dc98  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c20.vcd
+       53357 B  acdfad11f834979dc864d85c9f80043ec72804c9779410a4c885ca7fe75469b5  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c21.sr
+      371408 B  fb54b4a232d783c88f8bd09e4bd5353adc08ddc59e3e3c6342b97eab10aba925  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c21.vcd
+       47646 B  888fee9d8322311f077f445ccd9eb39a87db4e674eea768c5b1792df1e6a2607  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c22.sr
+      278066 B  e0463a495ecdf227aa030dea6de391543858037883a02a23b75d82862295e085  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c22.vcd
+       33526 B  18dda42556bc8a95a8beb96be2eaa493803a7f91172a633826581404f9f52016  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c23.sr
+       33873 B  37a897864260c230578979b676aa7f5aa50fd2d789809b07875f4d920a82610c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c23.vcd
+       40047 B  76f2c9dde4bc4caa26ab75e56f20ee6c6cf2b8f742529eaa57e73319112bd4cf  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c24.sr
+      161320 B  086a2f2618412d7ac95bb615c5ab1e82619587db3a9a87e94ed303546fd7f53b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c24.vcd
+       49034 B  fc892568dead14a2a75288e3137aeb305f1b360718ac4b0c519e6a14291b9ad3  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c25.sr
+      341608 B  040b50498cf7bb5c966159f9f79c9c18987d2a32768daa8d4bf5940aafea0ef6  results/e3_mcu_mcu/analisador/e3la_ML-KEM-512_ML-DSA-44__c25.vcd
+       41747 B  e0a38f680ab83c885d2abbb86ade3eb15a01248817afde8e6ea30dc18984fe8f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c01.sr
+      143648 B  ae9bac5f456a7780e871f2198357ad3e644ed7a36539c30e6810c7a317c10611  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c01.vcd
+       41884 B  51f991f175be390a96923dc435dc8b3a1a1009203148cd41c4c5f3d19d583af1  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c02.sr
+      144752 B  dc8ca0247b553bba916621d9662cc226fc03bd1d6baafb25eeece8017a0296c7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c02.vcd
+       35619 B  b869b38a4cb7fcff40b8d132100f266d7c9ae26a401fbe85573f216ce7e95234  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c03.sr
+       57604 B  d4a81c1b075db0aed1c0cae29735be20c538f38245d5a4bf319d1e3827bd1d15  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c03.vcd
+       31440 B  76603d52ff47244c647c806921a1ba3d00cde011d3a414fc8640d4f6ccfc0d0b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c04.sr
+         264 B  9929ac01c686442caaeaf60e68fc2f13fd50dd34e1d1e55836e0d1acdf514722  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ECDSA-P256__c04.vcd
+       48959 B  15dfa7593cf0f11239c94c2b0e18b7e54c99ea44f908dfbe980bf75620dfcbf9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c01.sr
+      284216 B  0ffca441615e9238432468f0ff292470492edc46a1b63bc5551737a149d12bcd  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c01.vcd
+       49366 B  1bc6b12dba1af038c580b8f265cb11ed5e057a8e79f4071a0fd6a94ff9894072  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c02.sr
+      283748 B  913e2d205d4a9f6c768040eab38f1b0b481157685d1e7d9caac7c44c79e43dcc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c02.vcd
+       40407 B  1775297c807b280473821c6cfa706406233f3eb8dc1c361502fc632981d86d0e  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c03.sr
+      143368 B  e060f3a320d2eaa0f3f0e5176fd30d52df4cdd2c79f64cf1a640f7b6ac2087a2  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c03.vcd
+       31618 B  7220c9d93452777d55968cdc7e5cd71b11265ec40d1024430aa8fc83555893fc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c04.sr
+        3144 B  3c1e46801bb016b286c1ff1da535994278327a0b4e2e8226b760b934cec77c71  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c04.vcd
+       57863 B  347a9ba107bb2b7a471afd28d3090d62335f4c290f51859b62032baedf2c329c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c05.sr
+      424392 B  e9bb02ca576ed82118b23eebdaf6b3dd96b6ca84cb230f0ef7af8ce687310f25  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c05.vcd
+       49170 B  55ad82edcf55cd9d0790c984f742a91c5e67da36f981c89716e9a7e0aa4d6904  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c06.sr
+      287166 B  ee369a69957a004a30cf887bc0003b74f3aabe80b033561e2786d20fa5cb7be9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c06.vcd
+       40473 B  937b38aaff70a7a3004383268017a303a87795822acd7d78113390406a64f542  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c07.sr
+      141576 B  4eec92ae60838ff3dfc087c005c6fefb82d0baae87687e6072afe9af671be45d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c07.vcd
+       40078 B  a6303651b4a07b4ce339c60ca7a065b04556f723c334695498bb3d47088a4592  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c08.sr
+      144288 B  1e90ffad4fa5e8c11c9f510292d79e7c1a0381c3fed4abc4397c658e61c73077  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c08.vcd
+       49426 B  407b7140c1043043989af4f2e17438a1e58a224b16ef2df4d38a4d2d33d74e4c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c09.sr
+      291904 B  7ebbec4c8208ff165078f643db037612abdb50b86dcfde71757eac93354084fd  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c09.vcd
+       31440 B  50730df6242e937eee187d02b1246ca4adc3d5726901896648bdcb4ff72e7d69  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c10.sr
+         264 B  08a0359ab951a9deea8c73dd6d8965fb142a90fbb660c96c228b34f14a52b25e  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c10.vcd
+       40868 B  4601f5aa924b4f5256436cf08909d8403b9e6f5fe15f06bca306861482a1b596  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c11.sr
+      152008 B  e22fcd1ab19606e1028326c908c50a23473c3dc7d5195f0d3a0ab7a900d118de  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c11.vcd
+       31440 B  ccd6c6f3c870d097b97f7a30b742a3653c3c0fc60907d2a51b8da5f660416773  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c12.sr
+         264 B  8817264cd21b39199bcb20166690aa0420531ea181a0596128b34f82f157473d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c12.vcd
+       40930 B  c491e60d523f3362e2959c0698ae69a967cf62cdf0f220201e9a6c1fa062c096  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c13.sr
+      163022 B  a3a7d6fb1853f7c7e9147f10c3edc69621cf0f4b0485d61abb9f317e216e6527  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c13.vcd
+       50561 B  4c75dc82fe63e647cae747c9a344d86498089212948504df0f85ca22e23dbb83  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c14.sr
+      318994 B  306e5fceb54a931673bc520664689b2b6bb44696d5eed9862a3729b2ce2c820f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c14.vcd
+       40986 B  af50ba8443d32dfe9b95087e46905ff180b861ac65329ad084ac9c67173ce027  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c15.sr
+      153288 B  b28042f89ab0113b2c0a615dee5edbd291d2d76e293acf77486baaaa0c2ae1b5  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c15.vcd
+       31440 B  b8d5dc1e32b0a0d4dbbea8a010185d2f995c9f3ec97103aa893422f0a856dfc6  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c16.sr
+         264 B  3bcb01b8d948fc9d8144334e8bad7fc8619e82d08da0d436466b631e9e108ed1  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c16.vcd
+       31440 B  27a824b0f318c5eaac8bcf6032371f709cb642884379c8f2be538a08e89e950e  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c17.sr
+         264 B  7d5d0f6d72790c50c8f3a43c058dfe9a07aa638c4181459d6ecedcecef3b4099  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c17.vcd
+       31440 B  c0749711ac5ea0e1f05052459c41349726ef9fe10e0755fb59647faed6f87fc9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c18.sr
+         264 B  f546ab2335878cb6566a524b988b8c5e5432e53659b9bcc4054e335ce64e746c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c18.vcd
+       31440 B  4f7c5eb4c3d6397f93d474c488abe5ce58f5c9ff0b9d33054b594a0462fa5cbc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c19.sr
+         264 B  f205d01dd225e073b6caeccbd23a054a0b7922524ab77ae4101ae9b8fa52b31a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c19.vcd
+       31440 B  4f3265d8edfb0ab4c5742cd100cc6076780c250b29d482607c6f572a3ff5643a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c20.sr
+         264 B  11fabf2ee6b452bfa1d60c893b92c9a8fb227bf3282abcf9b75f07623b387929  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c20.vcd
+       31440 B  ad0599af035d5874629430d7270d01b30978bea5b135a56410682011151baba7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c21.sr
+         264 B  cec04ed4ce2f99ff5599f6054d40d6f31062c54aee34e63a7dccd2c86aca1690  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c21.vcd
+       31440 B  5084dab17271ebc496b436fa63af7f5bcda0b58e96c4f4ad97d3ed9e24d59f16  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c22.sr
+         264 B  124f3db43e3458a68289ef0092c8c553500d426e70d4cbe24d8fe5b2b64c4844  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c22.vcd
+       31440 B  1d276663e4e6c1cc7774e8e916dbf5d3f92f5df22e655d3d371390f4c082f2f6  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c23.sr
+         264 B  fd983823e0b172a65dc0bb0c4105def4c15652dc978a25008cfd052b0a77058d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c23.vcd
+       31440 B  76a8157632a2730e1ecf62f379af24f1c0f3672484605b39c114279f2def8d5f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c24.sr
+         264 B  56a5a49d0f1198ca8247d70e7af97522cb94252d4cdd9d66c83779546cf9f001  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c24.vcd
+       31440 B  d753279db93b56ca5f870aebdf94cc91b85103ca4ab6b9a3c02ccb1865a7f34d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c25.sr
+         264 B  3e44dbb77f09fc5283f7497cde1b511b51e42ec5f246bfb425494ba4291485cf  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c25.vcd
+       31440 B  c25981d54f021aed238d0442eb907fa1f2d5e3c6f9485af5d0c700331ef51cce  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c26.sr
+         264 B  e7c1c2769029d83d00f18087d48fe18e70bdcf4d1996619d75f76b1bdcaa6d85  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c26.vcd
+       31440 B  f5dd7a3fc80c1e782ba95ef9887b2b7467f17bd4a5c4682c59b1aab657dc076c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c27.sr
+         264 B  aa500efb2d1c9ed939b75bd2f948fa430e9236b710df3340b61e652a56c9cba0  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c27.vcd
+       31440 B  c535b427b513518da5db12f0e880a3a34ec6df1ec820c0a0b267814bedde45d7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c28.sr
+         264 B  dce2738e0cd79cd0109e93af0f0e63d1a9dd5443d7cf178e5e6c0b6c0149bb3d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c28.vcd
+       31440 B  7f88e48f683cae316c60c9ab358220b79b709e3810862ec3a6974847603ddddf  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c29.sr
+         264 B  3de979404fa50bdf05dbe4a21d72e164424819d8602e2166915bcf404863fd5a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c29.vcd
+       31440 B  4608c1d340c248fdb1f6883c7ddef5b3c3bcb3feeb78badefd4e662bcdf64a58  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c30.sr
+         264 B  984211876310e122c23df7e2fab8fcb1ba7ba06a1f4130da6a9269aa873c2f3a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c30.vcd
+       31440 B  b0a0307df79c4dda6f20d51e40137294bdddc89495aaa88e1b98835bccb7d5f4  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c31.sr
+         264 B  a7be23a1513c42dd560f1ed83f6bd5c928cab3f1efb513053994cdf7721019ba  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c31.vcd
+       31440 B  af77eccc7de109ae618ddd954a13d71fe325fed41c82bc83e25182539025fbcd  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c32.sr
+         264 B  1717cf02476964fb4fd3de0db161ba7a2e5f9054ab0582946ccf23cdac6c4917  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c32.vcd
+       31440 B  1987e38bf66bbc1b2a30de0f0f3700cb4c6cf5b377b6b9cc65e4cf34b145de76  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c33.sr
+         264 B  c86f2460ab75b62b54648eb01390ff0223afede0ac15c3efb66f6d84b3ba9e68  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c33.vcd
+       31440 B  4634b347c0e42ce92f69f622b299e39f5ab4b928f66c84e535fbff1240e012e4  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c34.sr
+         264 B  6b8be302cded6ba74abc0f08210f616291a0d6b560c653ad01f280b5b1f4986c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c34.vcd
+       31440 B  767690583943c84ba89487141599a0c160c06e9f1502a8ca002f9daee9b2d396  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c35.sr
+         264 B  7fb167e310b73c37df41a58a5242a19417bdd7c4a1065e7a454cb9bfe6e24b85  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c35.vcd
+       31440 B  ee1837c6464a3dd5eee1bdd992455caacdba84f52de1259d27b338df5455eed3  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c36.sr
+         264 B  3269adb14d8fc8b1093fec859be9b52a32fea7d503ad7a3009a39e22473b1ab4  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c36.vcd
+       31440 B  04a6ec5d05d44627467bdafba4b7ba9a7301f13aee64fd53fb16cd414fc4cc20  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c37.sr
+         264 B  32e06efeb75507ba64ad8a08f63be36425903cf6cc6a4b87ef1513043b294f10  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c37.vcd
+       31440 B  ac80d2f9b2c3a7e683105d1c3e9b6ae85f4dce372943c62c02a8b2256689686d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c38.sr
+         264 B  7efd4121f42378d6778e68cfaf6b501a2a04005e4ec837092d91d5543a0e86d7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c38.vcd
+       31440 B  37259c359e84dd45899c34971955daafb43420f56a7d1df67218cf0779f8483c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c39.sr
+         264 B  806ff7e3e4858f0a1645d7826af3c9920f7e997065496f0d1202da4a0228013c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c39.vcd
+       31440 B  84f4e0db4688ab85f85946a5623edf4c6135e1cd26c93eaaead37f69c75f8083  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c40.sr
+         264 B  e1979e3f459130b247c4adfba09f8b65db1c55c3de154d5d0b85afc182b3b58c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c40.vcd
+       31440 B  cffa422dee4942ca7ed6985f00365596e382fd4fbf27e13c8536ad1bf04042bc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c41.sr
+         264 B  bdf7a608ee359c024a972c35d7f9202dd097052eb7449583b8cbf71901252f28  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c41.vcd
+       31440 B  a6083d0c238e939983173fbd560df10d3c2217a49559ed04fe90aa86bc0b519f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c42.sr
+         264 B  c33c5b5c5c926ada1d392a5ae87238f0a84f146e644ccfa6a1c4bda966d0a5eb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c42.vcd
+       31440 B  2a24eef8117187393209da59d5005804f60f91b8d856496b20507c82939f5cfb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c43.sr
+         264 B  bebd42494616deb6bf49c7a94d21de0a88112174d76913fcf4801c98d0c4b052  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c43.vcd
+       31440 B  4f3062babfc5c8630cc21dfc603a13d935a5f31a50d6b0f456ab66bdb88df1fc  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c44.sr
+         264 B  d8a44b12318a3b70962f581e6849fcc98db48047cf3bf1a4d8043a5044a57723  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c44.vcd
+       31440 B  6fe7cc281db06f3b5d240874d1ae762d5a417b897acc41c20d227b072003fb3b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c45.sr
+         264 B  6ce39a480a790752372cc5e635a27e99a8caddd4681557c3ed7e3043f126baef  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c45.vcd
+       31440 B  3785c55b1c9f85f7b1d69d27cb047ffb8812f26bb4c43f3731c482f11591de68  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c46.sr
+         264 B  3ec7d8832acb9db3aa5c9a4f7fc23f72e8ed7a47581f10e6b33ec924f2d95ec1  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c46.vcd
+       31440 B  113607041de82b90916f2ab71017372ac2421169f9fc729960dd91d24b07aa22  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c47.sr
+         264 B  45d08e38a717260fca872a2d67f4b0541a1b11606e6a70ba29bb21adae20aa46  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c47.vcd
+       31440 B  1cfb8cf8460fa17529368304b384e0d32e7480b7c91a5d051bd7ea4fb4396b7f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c48.sr
+         264 B  537447d41fcbfade2ca49d555a73879aa97bb21fd40946d978252cbf8feaa659  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c48.vcd
+       31440 B  c8f5d17674e16724cebd31929c2e410d938c41cfbd5d5a93665700cb3c87cb8c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c49.sr
+         264 B  e59b81d1d7987f7d65c22cc7d9e911edcd205c7606261467b7dfa097091e5aa3  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c49.vcd
+       31440 B  97b6e0643f156b471b6126fcc6e757b4f47fe5233a9b9eea98e612ee97344111  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c50.sr
+         264 B  ae6b54e8c9f558fdfcee26fab89e4c55cd6d394e5b26ce2cc58d2d3d4df770cd  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c50.vcd
+       31440 B  85f1ccd9d7e51b0896fa19d944ce016ceee2e953a8ca4cf6bea6790538cc9a45  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c51.sr
+         264 B  2ca027d844a650f63936f001abe774973f3d074f87d5321c4662a3e834ab4083  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c51.vcd
+       31440 B  ad75723b30dd13ce8b8f345ae2b28c59f377cfd9c472a0083dec8725f9eb192c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c52.sr
+         264 B  86d1ea3f3548e7321a68d6749e8ff4b02463d0a2c50f60fd5bb05682cd2c7482  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c52.vcd
+       31440 B  71d52c181a6009e8c3ae731f17ea26247701fa83d8e06b6e63ab1415be453d3d  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c53.sr
+         264 B  b4fccc5d319d7ca6ac3b1995da85e6102542f705a849d438582cf80c827cfe9b  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c53.vcd
+       31440 B  5becf43f8cc27e277435d0776ba1e493edc23d41a3d3d9efaa24352aeff20616  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c54.sr
+         264 B  045e4708b3e53682dd97315b9e326fd6708c680a5c192c2f9e98b6de0d58d7b7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c54.vcd
+       31440 B  afc1fa49cb3ed25108e7623440f0a09e7499473afea0154b9cbbca69611bb9f7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c55.sr
+         264 B  4687135e78aa74955e961b935f7787dd3f6ba2c2dd02753b7a8bdced210514de  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c55.vcd
+       31440 B  65de6ff291127ce0a26ef00531c81dfacb84b30b090b3712e21dd8308a7e9f76  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c56.sr
+         264 B  c7f9633b368c47c1649f74d522a8f9538cbff4895616f729070e4330a5e816b0  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c56.vcd
+       31440 B  d0a4c1d9c9bf4247c1e280864181e10c8d42bbf4e0efa001d09154f060245a07  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c57.sr
+         264 B  75a225937f5d8fbe47e2bd0a10b72a0380588865be256ff2a0a8a9a6133dd4e8  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c57.vcd
+       31440 B  ecde1adafec3151e332a7095d1d84ced175587b080ae0350f1604e5fac40b83f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c58.sr
+         264 B  1b67ca8a8b13e100393872bf52c778022cbe5645feb2057aca0d104def7e8646  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c58.vcd
+       31440 B  c21453e01a05ed970526bacdd14c8d7194dbfbce6df9e96d14cef8822c813b73  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c59.sr
+         264 B  53275ef5378d24fa187089daeff99974e1a058bc4d02448d5109501e5e5384ec  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c59.vcd
+       31440 B  82c759855954cb8a92100588992d00bb36e738f15895899abb4d8790bf71ac33  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c60.sr
+         264 B  701f850fa62caa86cd89e5272c5d488484c914a15ee3a31ac35fe3043e7596eb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c60.vcd
+       31440 B  5a29b016686cd095042e3eef0dfd7fce2f17799634fc436812051153e5b4c836  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c61.sr
+         264 B  bd02baff0b59a49f184ec64e762cbcd5d55016492519972e13714bf85a744301  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c61.vcd
+       31440 B  8c2cc926a216610b510d04e149f919b2d3b6a91dec7df817f2c7c91b9e50952a  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c62.sr
+         264 B  4fd5b31050b411c66598a6ca9d77147cfddadbfecf2c2cc01f4f6df7f8786c82  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c62.vcd
+       31440 B  161c91e9e9e3ede0ebce895a60f5a109000b303985542356efdd995c66a2e7b7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c63.sr
+         264 B  3031c073a7867e026f2100147b2e763f0cdfb6326352999645282d5619c8e4c9  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c63.vcd
+       31440 B  767bbf58f0a3e2315a134b6b9caf5d387052d71ec53fb3c967ead02ffa7a7669  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c64.sr
+         264 B  50e157f9c9dfc1dbca1e0e2c6af98fea91fd0a9a1d27a51585cf64b3eec327b7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c64.vcd
+       31440 B  a1936739e2d0a32d485a1c63eaca27042fcdf120ec95ac6fcf925e32e6b30c14  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c65.sr
+         264 B  64b2ae4b53db84e8764df4b3cec5ce53ca31c760e29a22f86011aece1df51c9f  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c65.vcd
+       31440 B  91ec94083f5ceaac7a0eb09c3459f5024df9a42c75fbe59155dc42b25f29b1a4  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c66.sr
+         264 B  7667d8f50ace0e2a5e7a25ffc89360e87a891b33747c7c77de43e4b8efc4b7f3  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c66.vcd
+       31440 B  863dedc343b28fbe2feb20cb1d7799eacaff0fb8e94d7c411a4f8f0567ff33ad  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c67.sr
+         264 B  af9f8e4f7d6d6bba2da4c1c5c06bfcec6b3781e93280caf569ce6ea4d67efe54  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c67.vcd
+       31440 B  5a69c39909de840383fa853ff6e710d219cdd693317a5f275f4599796d3db16c  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c68.sr
+         264 B  4e6ec4f38a2995e5d8366ac4163842115374842f492d2a9dc51ce198e13b4796  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c68.vcd
+       31440 B  ced8ff446230d56f2da953c600b0a90616bbc35a53c914845b832772ad4bff25  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c69.sr
+         264 B  44faceb3419df22819fbf34446097c04141254506e7e52dbaecc0447f80875f3  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c69.vcd
+       31440 B  44a927bb9331ae704d82cb9f90da16dd0d9cea7603d3c1a1cfaac8d7802c3724  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c70.sr
+         264 B  36f6dfc431473cd393ceec83d018868bfd3d2d9da60e7ba783e9f82488722765  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c70.vcd
+       31440 B  b9927992d96e912314c3fb4eda386717b2f6897ffe8c0e16e94271b1be7c1efb  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c71.sr
+         264 B  2f0fdb93d2a12fce3427d4832246df9febd16cc698e1753536cde07f5b0e07ad  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c71.vcd
+       31440 B  894e767312044fd10819d1a1841cc27e35b644d5283bb49a5086d206f99ffc30  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c72.sr
+         264 B  00d0c1c81f55a21563d40426c8bef343c50ce698e87bb277ccc6e9b3c6defd97  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c72.vcd
+       31440 B  cb3198cfece212a8dadcedeb29ee7c86d0a2a0fe563e45210a853e1e544b6bb7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c73.sr
+         264 B  76c701576290fc6bad00459f99ee43bd3f0d51a255d68ae56d9a2a1cde1c4952  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c73.vcd
+       31440 B  d1df23a6961e81fba05f7b66c773351ca13dc3e803cbdc96f4a57fae39849639  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c74.sr
+         264 B  b92bb163cd59f370177949360fab6004b71d4eaaea08a313f68364d754537431  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c74.vcd
+       31440 B  bd451d63ccd5b6b321caa7be24a69bc5353c3dfbee65f1e5aaae0f2fec70c149  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c75.sr
+         264 B  99e213ad8786ea6183cbda49866713db29d048d6e04c3f861f788c3141d2ad62  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c75.vcd
+       31440 B  c7287e7881d5d7d5e650facd167c637c476056358e9c4cab3221090ab30584df  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c76.sr
+         264 B  e12772732a94041d2e801840c37db93a737759e5dcf0666427ff074071182ee0  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c76.vcd
+       31440 B  722752764bfb6ba040849dd29be14f513b15682a5d5ce09d65e9aeec168d09f7  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c77.sr
+         264 B  97de692265534ead492d23146671548a5783806511631a878b2cddb167ff4aad  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c77.vcd
+       31440 B  4bdf8cb8a7cbcc6f60f163f491425a87c8d242263dac5666cb98146b583ed011  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c78.sr
+         264 B  3078676fb89869312e53270ef02f3f31e27f358a8ddd6d3ef50c1378edc89272  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c78.vcd
+       31440 B  05595e1bce1c54956c023af16c759dc94774c18dc51082816e5c4f01699f9452  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c79.sr
+         264 B  3da3aab048092ea15a2723bf8bf9ecae29c81691211bb2dd75f4b9892e559880  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c79.vcd
+       31440 B  d2d7374409e8f392b458bfb05658b62b8150312d2952eadbdce0fd8cd685a541  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c80.sr
+         264 B  afa78bb2a00c7ba2990a74b935f36808055793a5d7f347bd8870e745b8106276  results/e3_mcu_mcu/analisador/e3la_ML-KEM-768_ML-DSA-65__c80.vcd
+       36754 B  a39139ef5d38726128517305e1eb911575a91bc599d86881d0b423be86441b95  results/e3_mcu_mcu/analisador/teste_d0d1.sr
+       75289 B  ada7d74dd73f47ed30a2a71fa2cdcdeefd53135201c8ea37b15e2f9b78daef86  results/e3_mcu_mcu/analisador/teste_d0d1.vcd
+    37031488 B  ba6b69ef389a460a12eba387a93f6f3ab4c21a89f416b767fb485a1789ec4d69  results/hybrid_fuzzy_fulltrace_crypto_trials.csv
+    27266364 B  26eebefd49ae84770baa968ac3ce70d5b6f61308dc71672d9f0bad491e0ee2b1  results/hybrid_fuzzy_fulltrace_null.txt
+   190880411 B  3068b1a2d46111197fd1b5dfc14ef40b91cacc48db8acb77ae7c3720f863ed8f  results/hybrid_fuzzy_fulltrace_null_trials.csv
 
-635 arquivos, 1.80 GB
+Total: 635 arquivos, 1.80 GB

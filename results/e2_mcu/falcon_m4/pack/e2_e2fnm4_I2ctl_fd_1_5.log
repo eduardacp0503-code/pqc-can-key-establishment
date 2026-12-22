@@ -1,0 +1,84 @@
+date: 2000-01-01T00:22:12+00:00 tag=e2fnm4_I2ctl_fd_1_5 trials=500 iface=can0 bg=0
+### e2fnm4_I2ctl_fd_1_5 ML-KEM-512 Falcon-512
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=Falcon-512 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=500 | abort=1 tamper=0 | tag=e2fnm4_I2ctl_fd_1_5 ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 754 B (12 frames) | payload/frame=64 B
+Total handshake frames: 37  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=500 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 500)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n= 500  min=  3479  p50=  3489  avg=  3492  p95=  3524  p99=  3553  max=  3559  sd=   13  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n= 500  min= 14085  p50= 14930  avg= 14888  p95= 15044  p99= 15126  max= 15183  sd=  205  (us)
+Keygen (ECU2)      n= 500  min=    78  p50=    83  avg=    83  p95=    89  p99=    98  max=   119  sd=    3  (us)
+Sign (ECU2)        n= 500  min=  1196  p50=  1226  avg=  1227  p95=  1254  p99=  1263  max=  1287  sd=   14  (us)
+Verify (ECU1)      n= 500  min=  5682  p50=  5685  avg=  5684  p95=  5687  p99=  5688  max=  5689  sd=    1  (us)
+Encaps (ECU1)      n= 500  min=  2640  p50=  2644  avg=  2647  p95=  2648  p99=  2716  max=  2787  sd=   14  (us)
+Decaps (ECU2)      n= 500  min=    99  p50=   104  avg=   105  p95=   111  p99=   125  max=   135  sd=    4  (us)
+Dumped 500 trials to /root/fase1/e2_trials.csv
+### e2fnm4_I2ctl_fd_1_5 ML-KEM-768 Falcon-512
+
+=== Matrix v3: KEM=ML-KEM-768 + SIG=Falcon-512 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=500 | abort=1 tamper=0 | tag=e2fnm4_I2ctl_fd_1_5 ===
+KEM PK 1184 B (19 frames) | KEM CT 1088 B (17 frames) | SIG wire 754 B (12 frames) | payload/frame=64 B
+Total handshake frames: 48  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=500 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 500)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n= 500  min=  4344  p50=  4355  avg=  4359  p95=  4400  p99=  4419  max=  4425  sd=   15  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n= 500  min= 17592  p50= 18397  avg= 18310  p95= 18534  p99= 18673  max= 18736  sd=  249  (us)
+Keygen (ECU2)      n= 500  min=   121  p50=   126  avg=   127  p95=   136  p99=   151  max=   159  sd=    5  (us)
+Sign (ECU2)        n= 500  min=  1208  p50=  1236  avg=  1239  p95=  1266  p99=  1274  max=  1285  sd=   14  (us)
+Verify (ECU1)      n= 500  min=  5886  p50=  5890  avg=  5889  p95=  5892  p99=  5892  max=  5893  sd=    1  (us)
+Encaps (ECU1)      n= 500  min=  4316  p50=  4324  avg=  4328  p95=  4390  p99=  4394  max=  4458  sd=   17  (us)
+Decaps (ECU2)      n= 500  min=   148  p50=   151  avg=   151  p95=   159  p99=   174  max=   189  sd=    4  (us)
+Dumped 500 trials to /root/fase1/e2_trials.csv
+### e2fnm4_I2ctl_fd_1_5 ML-KEM-1024 Falcon-512
+
+=== Matrix v3: KEM=ML-KEM-1024 + SIG=Falcon-512 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=500 | abort=1 tamper=0 | tag=e2fnm4_I2ctl_fd_1_5 ===
+KEM PK 1568 B (25 frames) | KEM CT 1568 B (25 frames) | SIG wire 754 B (12 frames) | payload/frame=64 B
+Total handshake frames: 62  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=500 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 500)
+SS match: 500/500 trials  |  Signature verify: 500/500 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n= 500  min=  5207  p50=  5221  avg=  5225  p95=  5258  p99=  5285  max=  5292  sd=   14  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n= 500  min= 22177  p50= 23089  avg= 22933  p95= 23282  p99= 23327  max= 23361  sd=  314  (us)
+Keygen (ECU2)      n= 500  min=   175  p50=   178  avg=   179  p95=   194  p99=   200  max=   207  sd=    5  (us)
+Sign (ECU2)        n= 500  min=  1205  p50=  1237  avg=  1237  p95=  1263  p99=  1272  max=  1283  sd=   14  (us)
+Verify (ECU1)      n= 500  min=  6029  p50=  6032  avg=  6031  p95=  6034  p99=  6034  max=  6035  sd=    1  (us)
+Encaps (ECU1)      n= 500  min=  6672  p50=  6679  avg=  6685  p95=  6746  p99=  6750  max=  6813  sd=   21  (us)
+Decaps (ECU2)      n= 500  min=   214  p50=   220  avg=   221  p95=   238  p99=   243  max=   258  sd=    6  (us)
+Dumped 500 trials to /root/fase1/e2_trials.csv
+6: can0: <NOARP,UP,LOWER_UP,ECHO> mtu 72 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000
+    link/can  promiscuity 0  allmulti 0 minmtu 0 maxmtu 0 
+    can <FD> state ERROR-ACTIVE restart-ms 100 
+	  bitrate 1000000 sample-point 0.750
+	  tq 6 prop-seg 59 phase-seg1 60 phase-seg2 40 sjw 20 brp 1
+	  gs_usb: tseg1 1..256 tseg2 1..128 sjw 1..128 brp 1..512 brp_inc 1
+	  dbitrate 5000000 dsample-point 0.750
+	  dtq 6 dprop-seg 11 dphase-seg1 12 dphase-seg2 8 dsjw 4 dbrp 1
+	  gs_usb: dtseg1 1..32 dtseg2 1..16 dsjw 1..16 dbrp 1..32 dbrp_inc 1
+	  clock 160000000 
+	  re-started bus-errors arbit-lost error-warn error-pass bus-off
+	  0          0          0          0          0          0         numtxqueues 1 numrxqueues 1 gso_max_size 65536 gso_max_segs 65535 tso_max_size 65536 tso_max_segs 65535 gro_max_size 65536 parentbus usb parentdev 1-1.2:1.0 
+    RX:  bytes packets errors dropped  missed   mcast           
+       4852740   75825      0       0       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+       3011844   47061      0       0       0       0 
+E2 DONE 2000-01-01T00:22:42+00:00

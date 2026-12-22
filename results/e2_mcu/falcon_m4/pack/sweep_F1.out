@@ -1,0 +1,8 @@
+nohup: ignoring input
+### e2fnm4_F1_fd_1_5 ML-KEM-512 Falcon-512
+Status: ok=500 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 500)
+### e2fnm4_F1_fd_1_5 ML-KEM-768 Falcon-512
+Status: ok=500 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 500)
+### e2fnm4_F1_fd_1_5 ML-KEM-1024 Falcon-512
+Status: ok=500 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 500)
+E2 DONE 2000-01-01T00:29:14+00:00

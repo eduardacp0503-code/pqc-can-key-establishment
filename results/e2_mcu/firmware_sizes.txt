@@ -1,0 +1,53 @@
+Firmware image sizes, from arm-none-eabi-size on the ELF files (ELF not distributed; the matching .hex/.bin are under code/mcu/).
+Same definition for every image: Flash = text + data (the .isr_vector section is included in text);
+RAM = data + bss, which includes the stack reservation where the linker script declares one (see the build scripts).
+
+   Flash   data+bss  image
+    5328          8  bg_fw/build/bg_hcrl_v1_d2M.elf
+    5328          8  bg_fw/build/bg_hcrl_v1_d5M.elf
+   78884      21304  ecu1_fw/build/ecu1_multi_d2M.elf
+  117960      27412  ecu1_fw/build/ecu1_multi_d5M.elf
+   79140      21304  ecu1_fw/build/ecu1_multi_d5M_slow20.elf
+  114856      27388  ecu1_fw/build/ecu1_multi_d5M_uecc.elf
+  118852      27600  ecu1_fw/build/ecu1_multi_d5M_uecc_v2.elf
+  107704      21668  ecu1_fw_fast/build_fast/ecu1_fast_m4fspeed_dsaf44_O3_ccmkeccakf1600_k512.768.1024-d44-f512.1024_d5M.elf
+  107688      21668  ecu1_fw_fast/build_fast/ecu1_fast_m4fspeed_dsaf44_O3_k512.768.1024-d44-f512.1024_d5M.elf
+  107688      21668  ecu1_fw_fast/build_fast/ecu1_fast_m4fspeed_dsaf44_O3_nocache_k512.768.1024-d44-f512.1024_d5M.elf
+   53440      31116  ecu2_g0b1_fw/build/ecu2_g0b1_ecc.elf
+   48944       6516  ecu2_g0b1_fw/build/ecu2_g0b1_ecc_uecc.elf
+   40280       6516  ecu2_g0b1_fw/build/ecu2_g0b1_ecc_uecc_Os.elf
+   43836       5080  ecu2_g0b1_fw/build/ecu2_g0b1_ecc_uecc_Os_v2.elf
+  127364       9028  ecu2_g0b1_fw/build/ecu2_g0b1_falcon.elf
+  130912       8688  ecu2_g0b1_fw/build/ecu2_g0b1_falcon_Os_v2.elf
+   42500      14436  ecu2_g0b1_fw/build/ecu2_g0b1_mldsa.elf
+   36876      14436  ecu2_g0b1_fw/build/ecu2_g0b1_mldsa_Os.elf
+   40408      14448  ecu2_g0b1_fw/build/ecu2_g0b1_mldsa_Os_v2.elf
+   41828      20500  falcon_m4/build_fn/ecu1_fn_B1_O3_d5M.elf
+   42076      20500  falcon_m4/build_fn/ecu1_fn_B2_O3_d5M.elf
+  112136      21668  falcon_m4/build_fn/ecu1_fn_F1_O3_d5M.elf
+
+Raw output:
+
+   text	   data	    bss	    dec	    hex	filename
+   5328	      0	      8	   5336	   14d8	bg_fw/build/bg_hcrl_v1_d2M.elf
+   5328	      0	      8	   5336	   14d8	bg_fw/build/bg_hcrl_v1_d5M.elf
+  78880	      4	  21300	 100184	  18758	ecu1_fw/build/ecu1_multi_d2M.elf
+ 117948	     12	  27400	 145360	  237d0	ecu1_fw/build/ecu1_multi_d5M.elf
+  79136	      4	  21300	 100440	  18858	ecu1_fw/build/ecu1_multi_d5M_slow20.elf
+ 114852	      4	  27384	 142240	  22ba0	ecu1_fw/build/ecu1_multi_d5M_uecc.elf
+ 118844	      8	  27592	 146444	  23c0c	ecu1_fw/build/ecu1_multi_d5M_uecc_v2.elf
+ 107700	      4	  21664	 129368	  1f958	ecu1_fw_fast/build_fast/ecu1_fast_m4fspeed_dsaf44_O3_ccmkeccakf1600_k512.768.1024-d44-f512.1024_d5M.elf
+ 107684	      4	  21664	 129352	  1f948	ecu1_fw_fast/build_fast/ecu1_fast_m4fspeed_dsaf44_O3_k512.768.1024-d44-f512.1024_d5M.elf
+ 107684	      4	  21664	 129352	  1f948	ecu1_fw_fast/build_fast/ecu1_fast_m4fspeed_dsaf44_O3_nocache_k512.768.1024-d44-f512.1024_d5M.elf
+  53428	     12	  31104	  84544	  14a40	ecu2_g0b1_fw/build/ecu2_g0b1_ecc.elf
+  48940	      4	   6512	  55456	   d8a0	ecu2_g0b1_fw/build/ecu2_g0b1_ecc_uecc.elf
+  40276	      4	   6512	  46792	   b6c8	ecu2_g0b1_fw/build/ecu2_g0b1_ecc_uecc_Os.elf
+  43828	      8	   5072	  48908	   bf0c	ecu2_g0b1_fw/build/ecu2_g0b1_ecc_uecc_Os_v2.elf
+ 127360	      4	   9024	 136388	  214c4	ecu2_g0b1_fw/build/ecu2_g0b1_falcon.elf
+ 130904	      8	   8680	 139592	  22148	ecu2_g0b1_fw/build/ecu2_g0b1_falcon_Os_v2.elf
+  42496	      4	  14432	  56932	   de64	ecu2_g0b1_fw/build/ecu2_g0b1_mldsa.elf
+  36872	      4	  14432	  51308	   c86c	ecu2_g0b1_fw/build/ecu2_g0b1_mldsa_Os.elf
+  40400	      8	  14440	  54848	   d640	ecu2_g0b1_fw/build/ecu2_g0b1_mldsa_Os_v2.elf
+  41828	      0	  20500	  62328	   f378	falcon_m4/build_fn/ecu1_fn_B1_O3_d5M.elf
+  42076	      0	  20500	  62576	   f470	falcon_m4/build_fn/ecu1_fn_B2_O3_d5M.elf
+ 112132	      4	  21664	 133800	  20aa8	falcon_m4/build_fn/ecu1_fn_F1_O3_d5M.elf

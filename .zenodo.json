@@ -30,5 +30,6 @@
    "resource_type": "dataset",
    "scheme": "doi"
   }
- ]
+ ],
+ "version": "1.2.0"
 }

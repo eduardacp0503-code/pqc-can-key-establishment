@@ -1,0 +1,50 @@
+nohup: ignoring input
+### e1lr2_1x_b01 ML-KEM-768 ECDSA-P384 2025-06-26T18:05:41+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b01 ML-KEM-768 ECDSA-P384 2025-06-26T18:06:07+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b02 ML-KEM-768 ECDSA-P384 2025-06-26T18:06:34+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b02 ML-KEM-768 ECDSA-P384 2025-06-26T18:07:01+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b03 ML-KEM-768 ECDSA-P384 2025-06-26T18:07:27+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b03 ML-KEM-768 ECDSA-P384 2025-06-26T18:07:53+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b04 ML-KEM-768 ECDSA-P384 2025-06-26T18:08:20+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b04 ML-KEM-768 ECDSA-P384 2025-06-26T18:08:47+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b01 ML-KEM-512 ECDSA-P384 2025-06-26T18:09:13+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b01 ML-KEM-512 ECDSA-P384 2025-06-26T18:09:37+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b02 ML-KEM-512 ECDSA-P384 2025-06-26T18:10:02+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b02 ML-KEM-512 ECDSA-P384 2025-06-26T18:10:27+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b03 ML-KEM-512 ECDSA-P384 2025-06-26T18:10:52+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b03 ML-KEM-512 ECDSA-P384 2025-06-26T18:11:16+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b04 ML-KEM-512 ECDSA-P384 2025-06-26T18:11:41+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b04 ML-KEM-512 ECDSA-P384 2025-06-26T18:12:06+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b01 ML-KEM-768 ML-DSA-44 2025-06-26T18:12:30+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b01 ML-KEM-768 ML-DSA-44 2025-06-26T18:12:46+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b02 ML-KEM-768 ML-DSA-44 2025-06-26T18:13:03+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b02 ML-KEM-768 ML-DSA-44 2025-06-26T18:13:19+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b03 ML-KEM-768 ML-DSA-44 2025-06-26T18:13:36+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b03 ML-KEM-768 ML-DSA-44 2025-06-26T18:13:52+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_2x_b04 ML-KEM-768 ML-DSA-44 2025-06-26T18:14:09+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+### e1lr2_1x_b04 ML-KEM-768 ML-DSA-44 2025-06-26T18:14:25+00:00
+Status: ok=1000 abort_verify=0 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 1000)
+E1LR DONE 2025-06-26T18:14:40+00:00

@@ -1,0 +1,22 @@
+
+=== Matrix v3: KEM=ML-KEM-512 + SIG=Falcon-512 | transport=FD on vcan0/can0 | cold=0 | warmup=all | cpu_ecu1=-1 cpu_ecu2=1 | trials=20 | abort=1 tamper=2 | tag=none ===
+KEM PK 800 B (13 frames) | KEM CT 768 B (12 frames) | SIG wire 754 B (12 frames) | payload/frame=64 B
+Total handshake frames: 37  (PK + SIG + CT)
+[affinity] ECU2 running on CPU 1 (requested 1)
+MCU ECU1 ready (clock 160000000 Hz, flags 0x00)
+Status: ok=10 abort_verify=10 verify_fail=0 ss_mismatch=0 comm_fail=0 (of 20)
+SS match: 10/20 trials  |  Signature verify: 10/20 trials
+Failures: keygen=0 sign=0 decaps=0 comm_ecu2=0 | encaps=0 verify=0 comm_ecu1=0
+
+MCU ECU1: clock 160000000 Hz | RNG fallback in 0 trials
+MCU rx PK..SIG     n=  10  min=  3483  p50=  3488  avg=  3490  p95=  3518  p99=  3518  max=  3518  sd=   10  (us)
+
+-- successful trials (status=ok) --
+Handshake total    n=  10  min= 11876  p50= 12522  avg= 12446  p95= 12635  p99= 12635  max= 12635  sd=  215  (us)
+Keygen (ECU2)      n=  10  min=    81  p50=    85  avg=    84  p95=    88  p99=    88  max=    88  sd=    2  (us)
+Sign (ECU2)        n=  10  min=  1210  p50=  1225  avg=  1228  p95=  1255  p99=  1255  max=  1255  sd=   13  (us)
+Verify (ECU1)      n=  10  min=  3158  p50=  3320  avg=  3288  p95=  3322  p99=  3322  max=  3322  sd=   68  (us)
+Encaps (ECU1)      n=  10  min=  2642  p50=  2645  avg=  2644  p95=  2646  p99=  2646  max=  2646  sd=    1  (us)
+Decaps (ECU2)      n=  10  min=   104  p50=   105  avg=   107  p95=   118  p99=   118  max=   118  sd=    4  (us)
+-- aborted trials (status=abort_verify): time from t0 to ABORT received --
+Time to abort      n=  10  min=  8293  p50=  8447  avg=  8439  p95=  8511  p99=  8511  max=  8511  sd=   69  (us)

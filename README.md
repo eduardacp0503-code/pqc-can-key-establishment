@@ -1,11 +1,30 @@
 # Artifact: post-quantum key establishment over CAN FD and CAN XL
 
 Code, firmware, per-trial records, and analysis scripts of the article
-"Post-Quantum Key Establishment on a Physical CAN FD Bus: Measurements from Gateway-Class to
-Microcontroller ECUs and a Wire-Time Model for CAN XL" (E. C. Pissolatto, P. Branco, F. Hessel).
-DOI of all versions: 10.5281/zenodo.25238568 (v1.0: 10.5281/zenodo.25238569).
+"Post-Quantum Key Establishment on a Physical CAN FD Bus: Measurements from an Embedded Linux Board
+to Microcontrollers, with Wire-Time Estimates for CAN XL" (E. C. Pissolatto, P. Branco, F. Hessel).
+DOI of all versions: 10.5281/zenodo.25238568 (v1.0: 10.5281/zenodo.25238569; v1.1: 10.5281/zenodo.25309447;
+the DOI of v1.2 is assigned by Zenodo on release).
 
-### Changes in v1.1
+## Changes
+
+### v1.2 (2026-12-22)
+
+| New | Where |
+|---|---|
+| Falcon-512 verification with the Cortex-M4 assembly of pqm4 (FN-DSA in original-Falcon mode): wrapper, microbenchmark, host interoperability test, build script, images B1/B2/F1 | `code/mcu/falcon_m4/` |
+| Its measurements: microbenchmark logs, tamper test, and 3 000 handshakes (image F1 and a same-day control) | `results/e2_mcu/e2fnm4_trials.csv`, `results/e2_mcu/falcon_m4/` |
+| Handshake identifiers selectable at build time (`-DHS_ID_BASE`, default 0x100) | `code/handshake_matrix_v3.c` |
+| Low-priority handshake against the background traffic (24 000 handshakes) | `code/run_e1_lowprio.sh`, `results/e1_fisico/lowprio_2026-12-21/` |
+| Re-test of the background load at 1x and 2x (24 000 handshakes) | `code/run_e1_load_recheck.sh`, `results/e1_fisico/load_recheck_2026-12-21/` |
+| Smallest deadline met by each combination (deadline curve) | `analysis/deadline_curve.py`, `analysis/paper_tables.tex`, `analysis/csv/deadline_*`, `results/deadline_curve/` |
+| 99th percentile per run, bootstrap over runs, variation between days | `analysis/m1_p99_por_execucao.py`, `analysis/csv/m1_*.csv` |
+| Model counts with the host latency measured at 1/5 Mbit/s (0.873 ms); prediction error in ms | `analysis/modelo_com_latencia_L0873.py`, `results/modelo_latencia/`, `analysis/csv/m9_erro_predicao_ms.csv` |
+| Firmware image sizes | `results/e2_mcu/firmware_sizes.txt` |
+
+`MANIFESTO_DADOS_GRANDES.txt` now gives the SHA-256 and size of every file kept out of git.
+
+### v1.1 (2026-12-16)
 
 - E2 with faster implementations: firmware images in `code/mcu/ecu1_fw_fast/` (speed-optimized pqm4
   variants, `-O3`, Keccak-f[1600] executing from CCM SRAM, and a no-cache ablation), per-trial records
@@ -22,6 +41,7 @@ DOI of all versions: 10.5281/zenodo.25238568 (v1.0: 10.5281/zenodo.25238569).
 | `code/` | Handshake programs for Linux/SocketCAN (`handshake_matrix_v4.c` and earlier versions), sweep and run scripts, CPU isolation, HCRL conversion and replay, E3 controller (`e3_ctl.c`) | vcan campaigns, E1, E2, E3 |
 | `code/mcu/ecu1_fw/` | ECU1 firmware, STM32G431 (Cortex-M4, 160 MHz): ML-KEM/ML-DSA (pqm4), Falcon (PQClean), ECDH/ECDSA (Mbed TLS or micro-ecc) | E2, E3 |
 | `code/mcu/ecu1_fw_fast/` | Faster ECU1 images built from `ecu1_fw/` by `build_fast.ps1`: pqm4 `m4fspeed`/`m4f`, `-O3`, optional code in CCM SRAM, optional cache-off ablation; prebuilt `I1_fast.hex`, `I2_ccm.hex`, `I3_nocache.hex` | E2 (faster implementations) |
+| `code/mcu/falcon_m4/` | Falcon-512 verification in Cortex-M4 assembly (pqm4 FN-DSA) for ECU1: benchmark images B1/B2 and handshake image F1 (`build_fn.ps1`) | E2 (faster implementations) |
 | `code/mcu/ecu2_g0b1_fw/` | ECU2 firmware, STM32G0B1 (Cortex-M0+, 64 MHz), PQClean `clean` | E3 |
 | `code/mcu/bg_fw/` | Background-traffic generator (HCRL attack-free trace, 27 identifiers), STM32G0B1 | E1, E2 |
 | `analysis/` | Python and PowerShell scripts that produce every derived number and table | all |
@@ -74,6 +94,37 @@ Each analysis script names its inputs and outputs in its header. For example:
 - `analysis/e2fast_analise.py`: E2 with faster implementations against the original E2 (`results/e2_mcu/e2fast_trials.csv`);
 - `analysis/e1_semL_hibrido.py`: E1 verdicts without the host latency and the hybrid ECDH-P256 + ML-KEM estimate (`results/semL_hibrido/`).
 
+### Results added in v1.2
+
+Run from the repository root (Python 3 with numpy, pandas, and matplotlib; on Windows set `PYTHONUTF8=1`).
+
+- **Deadline curve** (figure "number of combinations that meet a deadline D", and the counts at 14, 20, and 100 ms):
+  `python analysis/deadline_curve.py`. It first checks every number of the article's tables
+  (`analysis/paper_tables.tex`) against the per-trial records, then writes `analysis/csv/deadline_bounds.csv`,
+  `deadline_curve.csv`, `deadline_validacao.csv`, and `results/deadline_curve/fig_deadline_curve.tex`.
+  Notes (in Portuguese): `analysis/csv/deadline_curve_RELATORIO.md`.
+- **99th-percentile table per run and per day** (Supplementary Section S7.1) and the order-statistic intervals of
+  the two sessions of 21 December: `python analysis/m1_p99_por_execucao.py` (bootstrap seed fixed in the script),
+  writes `analysis/csv/m1_p99_por_execucao.csv`, `m1_variacao_entre_dias.csv`, and `m1_reteste_21_12.csv`.
+- **Low-priority handshake.** To measure: build `handshake_matrix_v3.c` twice, as is and with
+  `-DHS_ID_BASE=0x6A0` (binary `handshake_matrix_v3_lp`), and run `code/run_e1_lowprio.sh` on the board with the
+  background node on the bus. To recompute the table from the records (median and linear-interpolation 99th
+  percentile, in ms; the confidence interval is in `m1_reteste_21_12.csv`, whose p99 is the nearest-rank one and
+  differs by less than 1 µs):
+
+  ```sh
+  python -c "import pandas as pd; d = pd.read_csv('results/e1_fisico/lowprio_2026-12-21/e1lp_trials.csv'); d = d[d.status == 'ok']; g = d.groupby([d.kem, d.sig, d.tag.str.extract('_(hi|lo)_')[0].rename('prio')]).hs_us; print((g.quantile([.5, .99]) / 1000).unstack())"
+  ```
+- **Background-load re-test.** `code/run_e1_load_recheck.sh` on the board; the values are computed by
+  `m1_p99_por_execucao.py` from `results/e1_fisico/load_recheck_2026-12-21/e1lr_trials.csv` (tags `e1lr2_*`;
+  the first attempt, `e1lr_*`, ran entirely at 1x, see `RESUMO.md` there).
+- **Falcon in assembly.** `python code/mcu/falcon_m4/analise_f1.py results/e2_mcu/e2fnm4_trials.csv` (handshakes) and
+  `python code/mcu/falcon_m4/parse_bench_log.py results/e2_mcu/falcon_m4/bench_B1.log` (microbenchmark).
+  `code/mcu/falcon_m4/README.md` (in Portuguese) is the bench procedure.
+- **Model with 0.873 ms of host latency:** `python analysis/modelo_com_latencia_L0873.py`.
+- **Prediction error in ms** (`analysis/csv/m9_erro_predicao_ms.csv`): `(hs_p50 - hs_pred) / 1000` of
+  `results/e1_fisico/e1_fechamento_validacao.csv`.
+
 Outputs that the project writes outside `analysis/` and `results/` (the manuscript figures and notes) are redirected to `results/` in this artifact.
 
 The scripts below run only with data that is not in the git repository:
@@ -81,7 +132,7 @@ The scripts below run only with data that is not in the git repository:
 - per-trial files larger than 20 MB (same manifest): `revision_stats.py`, `revision_stats2.py`;
 - the HCRL and SynCAN datasets (see above): `characterize_attack_datasets.py`, `revision_stats3.py`;
 - command-line tools that take a capture or CSV as argument: `la_frames.py`, `la_handshake_breakdown.py`.
-All other scripts in `analysis/` run from a fresh clone (checked on 14/12/2026).
+All other scripts in `analysis/` run from a fresh clone (checked on 22/12/2026).
 
 Requirements: Python 3 with numpy, pandas, and matplotlib; sigrok-cli for the logic-analyzer captures.
 

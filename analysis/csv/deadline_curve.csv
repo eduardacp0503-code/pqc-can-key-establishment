@@ -1,0 +1,359 @@
+curve,failures,D_ms,count,n_combos,entering,n_U_not_identifiable
+E1 idle 1/5,excluded,0.0,0,32,,0
+E1 idle 1/5,excluded,5.137,1,32,ECDH-P256 + ECDSA-P256,0
+E1 idle 1/5,excluded,5.92,2,32,ECDH-P256 + Falcon-512,0
+E1 idle 1/5,excluded,7.272,3,32,ML-KEM-512 + ECDSA-P256,0
+E1 idle 1/5,excluded,7.719,5,32,ECDH-P256 + Falcon-1024;ML-KEM-512 + Falcon-512,0
+E1 idle 1/5,excluded,9.176,6,32,ML-KEM-768 + ECDSA-P256,0
+E1 idle 1/5,excluded,9.469,7,32,ML-KEM-768 + Falcon-512,0
+E1 idle 1/5,excluded,9.656,8,32,ML-KEM-512 + Falcon-1024,0
+E1 idle 1/5,excluded,9.852,9,32,ECDH-P256 + ML-DSA-44,0
+E1 idle 1/5,excluded,10.816,10,32,ECDH-P256 + ECDSA-P384,0
+E1 idle 1/5,excluded,11.27,11,32,ML-KEM-768 + Falcon-1024,0
+E1 idle 1/5,excluded,11.317,12,32,ML-KEM-1024 + ECDSA-P256,0
+E1 idle 1/5,excluded,11.438,13,32,ML-KEM-512 + ML-DSA-44,0
+E1 idle 1/5,excluded,11.856,14,32,ECDH-P256 + ML-DSA-65,0
+E1 idle 1/5,excluded,11.86,15,32,ML-KEM-1024 + Falcon-512,0
+E1 idle 1/5,excluded,12.743,16,32,ML-KEM-512 + ECDSA-P384,0
+E1 idle 1/5,excluded,13.08,17,32,ML-KEM-768 + ML-DSA-44,0
+E1 idle 1/5,excluded,13.476,18,32,ML-KEM-1024 + Falcon-1024,0
+E1 idle 1/5,excluded,13.613,19,32,ML-KEM-512 + ML-DSA-65,0
+E1 idle 1/5,excluded,14.421,20,32,ML-KEM-768 + ECDSA-P384,0
+E1 idle 1/5,excluded,15.136,21,32,ECDH-P256 + ML-DSA-87,0
+E1 idle 1/5,excluded,15.352,22,32,ML-KEM-768 + ML-DSA-65,0
+E1 idle 1/5,excluded,15.654,23,32,ML-KEM-1024 + ML-DSA-44,0
+E1 idle 1/5,excluded,16.865,24,32,ML-KEM-1024 + ECDSA-P384,0
+E1 idle 1/5,excluded,17.836,25,32,ML-KEM-1024 + ML-DSA-65,0
+E1 idle 1/5,excluded,18.79,26,32,ML-KEM-512 + ML-DSA-87,0
+E1 idle 1/5,excluded,18.998,27,32,ML-KEM-768 + ML-DSA-87,0
+E1 idle 1/5,excluded,19.527,28,32,ECDH-P256 + ECDSA-P521,0
+E1 idle 1/5,excluded,21.232,29,32,ML-KEM-1024 + ML-DSA-87,0
+E1 idle 1/5,excluded,21.454,30,32,ML-KEM-512 + ECDSA-P521,0
+E1 idle 1/5,excluded,23.104,31,32,ML-KEM-768 + ECDSA-P521,0
+E1 idle 1/5,excluded,25.357,32,32,ML-KEM-1024 + ECDSA-P521,0
+E1 idle 1/5,excluded,130.0,32,32,,0
+E1 idle 1/5,as_inf,0.0,0,32,,0
+E1 idle 1/5,as_inf,5.137,1,32,ECDH-P256 + ECDSA-P256,0
+E1 idle 1/5,as_inf,5.92,2,32,ECDH-P256 + Falcon-512,0
+E1 idle 1/5,as_inf,7.272,3,32,ML-KEM-512 + ECDSA-P256,0
+E1 idle 1/5,as_inf,7.719,5,32,ECDH-P256 + Falcon-1024;ML-KEM-512 + Falcon-512,0
+E1 idle 1/5,as_inf,9.176,6,32,ML-KEM-768 + ECDSA-P256,0
+E1 idle 1/5,as_inf,9.469,7,32,ML-KEM-768 + Falcon-512,0
+E1 idle 1/5,as_inf,9.656,8,32,ML-KEM-512 + Falcon-1024,0
+E1 idle 1/5,as_inf,9.852,9,32,ECDH-P256 + ML-DSA-44,0
+E1 idle 1/5,as_inf,10.816,10,32,ECDH-P256 + ECDSA-P384,0
+E1 idle 1/5,as_inf,11.27,11,32,ML-KEM-768 + Falcon-1024,0
+E1 idle 1/5,as_inf,11.317,12,32,ML-KEM-1024 + ECDSA-P256,0
+E1 idle 1/5,as_inf,11.438,13,32,ML-KEM-512 + ML-DSA-44,0
+E1 idle 1/5,as_inf,11.856,14,32,ECDH-P256 + ML-DSA-65,0
+E1 idle 1/5,as_inf,11.86,15,32,ML-KEM-1024 + Falcon-512,0
+E1 idle 1/5,as_inf,12.743,16,32,ML-KEM-512 + ECDSA-P384,0
+E1 idle 1/5,as_inf,13.08,17,32,ML-KEM-768 + ML-DSA-44,0
+E1 idle 1/5,as_inf,13.476,18,32,ML-KEM-1024 + Falcon-1024,0
+E1 idle 1/5,as_inf,13.613,19,32,ML-KEM-512 + ML-DSA-65,0
+E1 idle 1/5,as_inf,14.421,20,32,ML-KEM-768 + ECDSA-P384,0
+E1 idle 1/5,as_inf,15.136,21,32,ECDH-P256 + ML-DSA-87,0
+E1 idle 1/5,as_inf,15.352,22,32,ML-KEM-768 + ML-DSA-65,0
+E1 idle 1/5,as_inf,15.654,23,32,ML-KEM-1024 + ML-DSA-44,0
+E1 idle 1/5,as_inf,16.865,24,32,ML-KEM-1024 + ECDSA-P384,0
+E1 idle 1/5,as_inf,17.836,25,32,ML-KEM-1024 + ML-DSA-65,0
+E1 idle 1/5,as_inf,18.79,26,32,ML-KEM-512 + ML-DSA-87,0
+E1 idle 1/5,as_inf,18.998,27,32,ML-KEM-768 + ML-DSA-87,0
+E1 idle 1/5,as_inf,19.527,28,32,ECDH-P256 + ECDSA-P521,0
+E1 idle 1/5,as_inf,21.232,29,32,ML-KEM-1024 + ML-DSA-87,0
+E1 idle 1/5,as_inf,21.454,30,32,ML-KEM-512 + ECDSA-P521,0
+E1 idle 1/5,as_inf,23.104,31,32,ML-KEM-768 + ECDSA-P521,0
+E1 idle 1/5,as_inf,25.357,32,32,ML-KEM-1024 + ECDSA-P521,0
+E1 idle 1/5,as_inf,130.0,32,32,,0
+E1 idle (decisive 7),excluded,0.0,0,7,,0
+E1 idle (decisive 7),excluded,12.743,1,7,ML-KEM-512 + ECDSA-P384,0
+E1 idle (decisive 7),excluded,13.08,2,7,ML-KEM-768 + ML-DSA-44,0
+E1 idle (decisive 7),excluded,13.476,3,7,ML-KEM-1024 + Falcon-1024,0
+E1 idle (decisive 7),excluded,13.613,4,7,ML-KEM-512 + ML-DSA-65,0
+E1 idle (decisive 7),excluded,14.421,5,7,ML-KEM-768 + ECDSA-P384,0
+E1 idle (decisive 7),excluded,15.136,6,7,ECDH-P256 + ML-DSA-87,0
+E1 idle (decisive 7),excluded,15.352,7,7,ML-KEM-768 + ML-DSA-65,0
+E1 idle (decisive 7),excluded,130.0,7,7,,0
+E1 idle (decisive 7),as_inf,0.0,0,7,,0
+E1 idle (decisive 7),as_inf,12.743,1,7,ML-KEM-512 + ECDSA-P384,0
+E1 idle (decisive 7),as_inf,13.08,2,7,ML-KEM-768 + ML-DSA-44,0
+E1 idle (decisive 7),as_inf,13.476,3,7,ML-KEM-1024 + Falcon-1024,0
+E1 idle (decisive 7),as_inf,13.613,4,7,ML-KEM-512 + ML-DSA-65,0
+E1 idle (decisive 7),as_inf,14.421,5,7,ML-KEM-768 + ECDSA-P384,0
+E1 idle (decisive 7),as_inf,15.136,6,7,ECDH-P256 + ML-DSA-87,0
+E1 idle (decisive 7),as_inf,15.352,7,7,ML-KEM-768 + ML-DSA-65,0
+E1 idle (decisive 7),as_inf,130.0,7,7,,0
+E1 bg 1x (decisive 7),excluded,0.0,0,7,,0
+E1 bg 1x (decisive 7),excluded,13.661,1,7,ML-KEM-512 + ECDSA-P384,0
+E1 bg 1x (decisive 7),excluded,13.827,2,7,ML-KEM-768 + ML-DSA-44,0
+E1 bg 1x (decisive 7),excluded,14.2,3,7,ML-KEM-1024 + Falcon-1024,0
+E1 bg 1x (decisive 7),excluded,14.453,4,7,ML-KEM-512 + ML-DSA-65,0
+E1 bg 1x (decisive 7),excluded,15.607,5,7,ML-KEM-768 + ECDSA-P384,0
+E1 bg 1x (decisive 7),excluded,16.151,6,7,ML-KEM-768 + ML-DSA-65,0
+E1 bg 1x (decisive 7),excluded,16.493,7,7,ECDH-P256 + ML-DSA-87,0
+E1 bg 1x (decisive 7),excluded,130.0,7,7,,0
+E1 bg 1x (decisive 7),as_inf,0.0,0,7,,0
+E1 bg 1x (decisive 7),as_inf,13.661,1,7,ML-KEM-512 + ECDSA-P384,0
+E1 bg 1x (decisive 7),as_inf,13.827,2,7,ML-KEM-768 + ML-DSA-44,0
+E1 bg 1x (decisive 7),as_inf,14.2,3,7,ML-KEM-1024 + Falcon-1024,0
+E1 bg 1x (decisive 7),as_inf,14.453,4,7,ML-KEM-512 + ML-DSA-65,0
+E1 bg 1x (decisive 7),as_inf,15.607,5,7,ML-KEM-768 + ECDSA-P384,0
+E1 bg 1x (decisive 7),as_inf,16.151,6,7,ML-KEM-768 + ML-DSA-65,0
+E1 bg 1x (decisive 7),as_inf,16.493,7,7,ECDH-P256 + ML-DSA-87,0
+E1 bg 1x (decisive 7),as_inf,130.0,7,7,,0
+E1 bg 2x (decisive 7),excluded,0.0,0,7,,0
+E1 bg 2x (decisive 7),excluded,13.879,1,7,ML-KEM-768 + ML-DSA-44,0
+E1 bg 2x (decisive 7),excluded,14.366,2,7,ML-KEM-1024 + Falcon-1024,0
+E1 bg 2x (decisive 7),excluded,14.52,3,7,ML-KEM-512 + ML-DSA-65,0
+E1 bg 2x (decisive 7),excluded,14.919,4,7,ML-KEM-512 + ECDSA-P384,0
+E1 bg 2x (decisive 7),excluded,16.242,5,7,ML-KEM-768 + ML-DSA-65,0
+E1 bg 2x (decisive 7),excluded,16.673,6,7,ECDH-P256 + ML-DSA-87,0
+E1 bg 2x (decisive 7),excluded,19.346,7,7,ML-KEM-768 + ECDSA-P384,0
+E1 bg 2x (decisive 7),excluded,130.0,7,7,,0
+E1 bg 2x (decisive 7),as_inf,0.0,0,7,,0
+E1 bg 2x (decisive 7),as_inf,13.879,1,7,ML-KEM-768 + ML-DSA-44,0
+E1 bg 2x (decisive 7),as_inf,14.366,2,7,ML-KEM-1024 + Falcon-1024,0
+E1 bg 2x (decisive 7),as_inf,14.52,3,7,ML-KEM-512 + ML-DSA-65,0
+E1 bg 2x (decisive 7),as_inf,14.919,4,7,ML-KEM-512 + ECDSA-P384,0
+E1 bg 2x (decisive 7),as_inf,16.242,5,7,ML-KEM-768 + ML-DSA-65,0
+E1 bg 2x (decisive 7),as_inf,16.673,6,7,ECDH-P256 + ML-DSA-87,0
+E1 bg 2x (decisive 7),as_inf,19.346,7,7,ML-KEM-768 + ECDSA-P384,0
+E1 bg 2x (decisive 7),as_inf,130.0,7,7,,0
+E1 bg 2.5x (decisive 7),excluded,0.0,0,7,,0
+E1 bg 2.5x (decisive 7),excluded,13.866,1,7,ML-KEM-768 + ML-DSA-44,0
+E1 bg 2.5x (decisive 7),excluded,14.373,2,7,ML-KEM-1024 + Falcon-1024,0
+E1 bg 2.5x (decisive 7),excluded,14.484,3,7,ML-KEM-512 + ML-DSA-65,0
+E1 bg 2.5x (decisive 7),excluded,14.88,4,7,ML-KEM-512 + ECDSA-P384,0
+E1 bg 2.5x (decisive 7),excluded,16.219,5,7,ML-KEM-768 + ML-DSA-65,0
+E1 bg 2.5x (decisive 7),excluded,16.648,6,7,ECDH-P256 + ML-DSA-87,0
+E1 bg 2.5x (decisive 7),excluded,19.427,7,7,ML-KEM-768 + ECDSA-P384,0
+E1 bg 2.5x (decisive 7),excluded,130.0,7,7,,0
+E1 bg 2.5x (decisive 7),as_inf,0.0,0,7,,0
+E1 bg 2.5x (decisive 7),as_inf,13.866,1,7,ML-KEM-768 + ML-DSA-44,0
+E1 bg 2.5x (decisive 7),as_inf,14.373,2,7,ML-KEM-1024 + Falcon-1024,0
+E1 bg 2.5x (decisive 7),as_inf,14.484,3,7,ML-KEM-512 + ML-DSA-65,0
+E1 bg 2.5x (decisive 7),as_inf,14.912,4,7,ML-KEM-512 + ECDSA-P384,0
+E1 bg 2.5x (decisive 7),as_inf,16.219,5,7,ML-KEM-768 + ML-DSA-65,0
+E1 bg 2.5x (decisive 7),as_inf,16.648,6,7,ECDH-P256 + ML-DSA-87,0
+E1 bg 2.5x (decisive 7),as_inf,19.427,7,7,ML-KEM-768 + ECDSA-P384,0
+E1 bg 2.5x (decisive 7),as_inf,130.0,7,7,,0
+E1 idle 1/2,excluded,0.0,0,32,,0
+E1 idle 1/2,excluded,6.697,1,32,ECDH-P256 + ECDSA-P256,0
+E1 idle 1/2,excluded,8.997,2,32,ECDH-P256 + Falcon-512,0
+E1 idle 1/2,excluded,12.248,3,32,ML-KEM-512 + ECDSA-P256,0
+E1 idle 1/2,excluded,12.268,4,32,ECDH-P256 + ECDSA-P384,0
+E1 idle 1/2,excluded,12.788,5,32,ECDH-P256 + Falcon-1024,0
+E1 idle 1/2,excluded,14.454,6,32,ML-KEM-512 + Falcon-512,0
+E1 idle 1/2,excluded,15.739,7,32,ML-KEM-768 + ECDSA-P256,0
+E1 idle 1/2,excluded,17.197,8,32,ECDH-P256 + ML-DSA-44,0
+E1 idle 1/2,excluded,17.667,9,32,ML-KEM-512 + ECDSA-P384,0
+E1 idle 1/2,excluded,17.987,10,32,ML-KEM-768 + Falcon-512,0
+E1 idle 1/2,excluded,18.156,11,32,ML-KEM-512 + Falcon-1024,0
+E1 idle 1/2,excluded,20.361,12,32,ML-KEM-1024 + ECDSA-P256,0
+E1 idle 1/2,excluded,21.07,13,32,ECDH-P256 + ECDSA-P521,0
+E1 idle 1/2,excluded,21.208,14,32,ML-KEM-768 + ECDSA-P384,0
+E1 idle 1/2,excluded,21.642,15,32,ML-KEM-768 + Falcon-1024,0
+E1 idle 1/2,excluded,21.863,16,32,ECDH-P256 + ML-DSA-65,0
+E1 idle 1/2,excluded,22.535,17,32,ML-KEM-1024 + Falcon-512,0
+E1 idle 1/2,excluded,22.606,18,32,ML-KEM-512 + ML-DSA-44,0
+E1 idle 1/2,excluded,26.125,19,32,ML-KEM-768 + ML-DSA-44,0
+E1 idle 1/2,excluded,26.189,20,32,ML-KEM-1024 + Falcon-1024,0
+E1 idle 1/2,excluded,26.322,21,32,ML-KEM-512 + ECDSA-P521,0
+E1 idle 1/2,excluded,26.768,22,32,ML-KEM-1024 + ECDSA-P384,0
+E1 idle 1/2,excluded,27.188,23,32,ML-KEM-512 + ML-DSA-65,0
+E1 idle 1/2,excluded,28.789,24,32,ECDH-P256 + ML-DSA-87,0
+E1 idle 1/2,excluded,29.803,25,32,ML-KEM-768 + ECDSA-P521,0
+E1 idle 1/2,excluded,30.678,26,32,ML-KEM-768 + ML-DSA-65,0
+E1 idle 1/2,excluded,30.741,27,32,ML-KEM-1024 + ML-DSA-44,0
+E1 idle 1/2,excluded,34.162,28,32,ML-KEM-512 + ML-DSA-87,0
+E1 idle 1/2,excluded,34.453,29,32,ML-KEM-1024 + ECDSA-P521,0
+E1 idle 1/2,excluded,35.263,30,32,ML-KEM-1024 + ML-DSA-65,0
+E1 idle 1/2,excluded,37.758,31,32,ML-KEM-768 + ML-DSA-87,0
+E1 idle 1/2,excluded,42.233,32,32,ML-KEM-1024 + ML-DSA-87,0
+E1 idle 1/2,excluded,130.0,32,32,,0
+E1 idle 1/2,as_inf,0.0,0,32,,0
+E1 idle 1/2,as_inf,6.697,1,32,ECDH-P256 + ECDSA-P256,0
+E1 idle 1/2,as_inf,8.997,2,32,ECDH-P256 + Falcon-512,0
+E1 idle 1/2,as_inf,12.248,3,32,ML-KEM-512 + ECDSA-P256,0
+E1 idle 1/2,as_inf,12.268,4,32,ECDH-P256 + ECDSA-P384,0
+E1 idle 1/2,as_inf,12.788,5,32,ECDH-P256 + Falcon-1024,0
+E1 idle 1/2,as_inf,14.454,6,32,ML-KEM-512 + Falcon-512,0
+E1 idle 1/2,as_inf,15.739,7,32,ML-KEM-768 + ECDSA-P256,0
+E1 idle 1/2,as_inf,17.197,8,32,ECDH-P256 + ML-DSA-44,0
+E1 idle 1/2,as_inf,17.667,9,32,ML-KEM-512 + ECDSA-P384,0
+E1 idle 1/2,as_inf,17.987,10,32,ML-KEM-768 + Falcon-512,0
+E1 idle 1/2,as_inf,18.156,11,32,ML-KEM-512 + Falcon-1024,0
+E1 idle 1/2,as_inf,20.361,12,32,ML-KEM-1024 + ECDSA-P256,0
+E1 idle 1/2,as_inf,21.07,13,32,ECDH-P256 + ECDSA-P521,0
+E1 idle 1/2,as_inf,21.208,14,32,ML-KEM-768 + ECDSA-P384,0
+E1 idle 1/2,as_inf,21.642,15,32,ML-KEM-768 + Falcon-1024,0
+E1 idle 1/2,as_inf,21.863,16,32,ECDH-P256 + ML-DSA-65,0
+E1 idle 1/2,as_inf,22.535,17,32,ML-KEM-1024 + Falcon-512,0
+E1 idle 1/2,as_inf,22.606,18,32,ML-KEM-512 + ML-DSA-44,0
+E1 idle 1/2,as_inf,26.125,19,32,ML-KEM-768 + ML-DSA-44,0
+E1 idle 1/2,as_inf,26.189,20,32,ML-KEM-1024 + Falcon-1024,0
+E1 idle 1/2,as_inf,26.322,21,32,ML-KEM-512 + ECDSA-P521,0
+E1 idle 1/2,as_inf,26.768,22,32,ML-KEM-1024 + ECDSA-P384,0
+E1 idle 1/2,as_inf,27.188,23,32,ML-KEM-512 + ML-DSA-65,0
+E1 idle 1/2,as_inf,28.789,24,32,ECDH-P256 + ML-DSA-87,0
+E1 idle 1/2,as_inf,29.803,25,32,ML-KEM-768 + ECDSA-P521,0
+E1 idle 1/2,as_inf,30.678,26,32,ML-KEM-768 + ML-DSA-65,0
+E1 idle 1/2,as_inf,30.741,27,32,ML-KEM-1024 + ML-DSA-44,0
+E1 idle 1/2,as_inf,34.162,28,32,ML-KEM-512 + ML-DSA-87,0
+E1 idle 1/2,as_inf,34.453,29,32,ML-KEM-1024 + ECDSA-P521,0
+E1 idle 1/2,as_inf,35.263,30,32,ML-KEM-1024 + ML-DSA-65,0
+E1 idle 1/2,as_inf,37.758,31,32,ML-KEM-768 + ML-DSA-87,0
+E1 idle 1/2,as_inf,42.233,32,32,ML-KEM-1024 + ML-DSA-87,0
+E1 idle 1/2,as_inf,130.0,32,32,,0
+E2 best image,excluded,0.0,0,28,,0
+E2 best image,excluded,12.851,1,28,ML-KEM-512 + Falcon-512,0
+E2 best image,excluded,16.581,2,28,ML-KEM-768 + Falcon-512,0
+E2 best image,excluded,21.545,3,28,ML-KEM-1024 + Falcon-512,0
+E2 best image,excluded,21.63,4,28,ML-KEM-512 + Falcon-1024,0
+E2 best image,excluded,22.642,5,28,ML-KEM-512 + ML-DSA-44,0
+E2 best image,excluded,25.134,6,28,ML-KEM-768 + Falcon-1024,0
+E2 best image,excluded,26.26,7,28,ML-KEM-768 + ML-DSA-44,0
+E2 best image,excluded,26.493,8,28,ML-KEM-512 + ECDSA-P256,0
+E2 best image,excluded,27.417,9,28,ECDH-P256 + Falcon-512,0
+E2 best image,excluded,29.98,10,28,ML-KEM-1024 + Falcon-1024,0
+E2 best image,excluded,31.023,11,28,ML-KEM-1024 + ML-DSA-44,0
+E2 best image,excluded,31.706,12,28,ML-KEM-768 + ECDSA-P256,0
+E2 best image,excluded,35.083,13,28,ECDH-P256 + Falcon-1024,0
+E2 best image,excluded,35.756,14,28,ECDH-P256 + ECDSA-P256,0
+E2 best image,excluded,38.986,15,28,ML-KEM-1024 + ECDSA-P256,0
+E2 best image,excluded,54.349,16,28,ECDH-P256 + ML-DSA-44,0
+E2 best image,excluded,70.161,17,28,ML-KEM-512 + ML-DSA-65,0
+E2 best image,excluded,75.587,18,28,ML-KEM-768 + ML-DSA-65,0
+E2 best image,excluded,78.672,19,28,ECDH-P256 + ML-DSA-65,0
+E2 best image,excluded,82.845,20,28,ML-KEM-1024 + ML-DSA-65,0
+E2 best image,excluded,88.838,21,28,ML-KEM-512 + ECDSA-P384,0
+E2 best image,excluded,94.506,22,28,ML-KEM-768 + ECDSA-P384,0
+E2 best image,excluded,97.408,23,28,ECDH-P256 + ECDSA-P384,0
+E2 best image,excluded,100.85,24,28,ML-KEM-1024 + ECDSA-P384,0
+E2 best image,excluded,111.49,25,28,ML-KEM-512 + ML-DSA-87,0
+E2 best image,excluded,116.918,26,28,ML-KEM-768 + ML-DSA-87,0
+E2 best image,excluded,120.13,27,28,ECDH-P256 + ML-DSA-87,0
+E2 best image,excluded,124.309,28,28,ML-KEM-1024 + ML-DSA-87,0
+E2 best image,excluded,130.0,28,28,,0
+E2 best image,as_inf,0.0,0,28,,0
+E2 best image,as_inf,12.851,1,28,ML-KEM-512 + Falcon-512,0
+E2 best image,as_inf,16.581,2,28,ML-KEM-768 + Falcon-512,0
+E2 best image,as_inf,21.545,3,28,ML-KEM-1024 + Falcon-512,0
+E2 best image,as_inf,21.63,4,28,ML-KEM-512 + Falcon-1024,0
+E2 best image,as_inf,22.642,5,28,ML-KEM-512 + ML-DSA-44,0
+E2 best image,as_inf,25.134,6,28,ML-KEM-768 + Falcon-1024,0
+E2 best image,as_inf,26.26,7,28,ML-KEM-768 + ML-DSA-44,0
+E2 best image,as_inf,26.493,8,28,ML-KEM-512 + ECDSA-P256,0
+E2 best image,as_inf,27.417,9,28,ECDH-P256 + Falcon-512,0
+E2 best image,as_inf,29.98,10,28,ML-KEM-1024 + Falcon-1024,0
+E2 best image,as_inf,31.023,11,28,ML-KEM-1024 + ML-DSA-44,0
+E2 best image,as_inf,31.706,12,28,ML-KEM-768 + ECDSA-P256,0
+E2 best image,as_inf,35.083,13,28,ECDH-P256 + Falcon-1024,0
+E2 best image,as_inf,35.756,14,28,ECDH-P256 + ECDSA-P256,0
+E2 best image,as_inf,38.986,15,28,ML-KEM-1024 + ECDSA-P256,0
+E2 best image,as_inf,54.349,16,28,ECDH-P256 + ML-DSA-44,0
+E2 best image,as_inf,70.161,17,28,ML-KEM-512 + ML-DSA-65,0
+E2 best image,as_inf,75.587,18,28,ML-KEM-768 + ML-DSA-65,0
+E2 best image,as_inf,78.672,19,28,ECDH-P256 + ML-DSA-65,0
+E2 best image,as_inf,82.845,20,28,ML-KEM-1024 + ML-DSA-65,0
+E2 best image,as_inf,88.838,21,28,ML-KEM-512 + ECDSA-P384,0
+E2 best image,as_inf,94.506,22,28,ML-KEM-768 + ECDSA-P384,0
+E2 best image,as_inf,97.408,23,28,ECDH-P256 + ECDSA-P384,0
+E2 best image,as_inf,100.85,24,28,ML-KEM-1024 + ECDSA-P384,0
+E2 best image,as_inf,111.49,25,28,ML-KEM-512 + ML-DSA-87,0
+E2 best image,as_inf,116.918,26,28,ML-KEM-768 + ML-DSA-87,0
+E2 best image,as_inf,120.13,27,28,ECDH-P256 + ML-DSA-87,0
+E2 best image,as_inf,124.309,28,28,ML-KEM-1024 + ML-DSA-87,0
+E2 best image,as_inf,130.0,28,28,,0
+E2 lowest memory,excluded,0.0,0,28,,0
+E2 lowest memory,excluded,18.864,1,28,ML-KEM-512 + Falcon-512,0
+E2 lowest memory,excluded,24.262,2,28,ML-KEM-768 + Falcon-512,0
+E2 lowest memory,excluded,26.459,3,28,ML-KEM-512 + Falcon-1024,0
+E2 lowest memory,excluded,26.493,4,28,ML-KEM-512 + ECDSA-P256,0
+E2 lowest memory,excluded,27.417,5,28,ECDH-P256 + Falcon-512,0
+E2 lowest memory,excluded,31.586,6,28,ML-KEM-1024 + Falcon-512,0
+E2 lowest memory,excluded,31.706,7,28,ML-KEM-768 + ECDSA-P256,0
+E2 lowest memory,excluded,31.902,8,28,ML-KEM-768 + Falcon-1024,0
+E2 lowest memory,excluded,35.083,9,28,ECDH-P256 + Falcon-1024,0
+E2 lowest memory,excluded,35.756,10,28,ECDH-P256 + ECDSA-P256,0
+E2 lowest memory,excluded,38.986,11,28,ML-KEM-1024 + ECDSA-P256,0
+E2 lowest memory,excluded,39.22,12,28,ML-KEM-1024 + Falcon-1024,0
+E2 lowest memory,excluded,45.877,13,28,ML-KEM-512 + ML-DSA-44,0
+E2 lowest memory,excluded,51.164,14,28,ML-KEM-768 + ML-DSA-44,0
+E2 lowest memory,excluded,54.349,15,28,ECDH-P256 + ML-DSA-44,0
+E2 lowest memory,excluded,58.693,16,28,ML-KEM-1024 + ML-DSA-44,0
+E2 lowest memory,excluded,70.161,17,28,ML-KEM-512 + ML-DSA-65,0
+E2 lowest memory,excluded,75.587,18,28,ML-KEM-768 + ML-DSA-65,0
+E2 lowest memory,excluded,78.672,19,28,ECDH-P256 + ML-DSA-65,0
+E2 lowest memory,excluded,82.845,20,28,ML-KEM-1024 + ML-DSA-65,0
+E2 lowest memory,excluded,88.838,21,28,ML-KEM-512 + ECDSA-P384,0
+E2 lowest memory,excluded,94.506,22,28,ML-KEM-768 + ECDSA-P384,0
+E2 lowest memory,excluded,97.408,23,28,ECDH-P256 + ECDSA-P384,0
+E2 lowest memory,excluded,100.85,24,28,ML-KEM-1024 + ECDSA-P384,0
+E2 lowest memory,excluded,111.49,25,28,ML-KEM-512 + ML-DSA-87,0
+E2 lowest memory,excluded,116.918,26,28,ML-KEM-768 + ML-DSA-87,0
+E2 lowest memory,excluded,120.13,27,28,ECDH-P256 + ML-DSA-87,0
+E2 lowest memory,excluded,124.309,28,28,ML-KEM-1024 + ML-DSA-87,0
+E2 lowest memory,excluded,130.0,28,28,,0
+E2 lowest memory,as_inf,0.0,0,28,,0
+E2 lowest memory,as_inf,18.864,1,28,ML-KEM-512 + Falcon-512,0
+E2 lowest memory,as_inf,24.262,2,28,ML-KEM-768 + Falcon-512,0
+E2 lowest memory,as_inf,26.459,3,28,ML-KEM-512 + Falcon-1024,0
+E2 lowest memory,as_inf,26.493,4,28,ML-KEM-512 + ECDSA-P256,0
+E2 lowest memory,as_inf,27.417,5,28,ECDH-P256 + Falcon-512,0
+E2 lowest memory,as_inf,31.586,6,28,ML-KEM-1024 + Falcon-512,0
+E2 lowest memory,as_inf,31.706,7,28,ML-KEM-768 + ECDSA-P256,0
+E2 lowest memory,as_inf,31.902,8,28,ML-KEM-768 + Falcon-1024,0
+E2 lowest memory,as_inf,35.083,9,28,ECDH-P256 + Falcon-1024,0
+E2 lowest memory,as_inf,35.756,10,28,ECDH-P256 + ECDSA-P256,0
+E2 lowest memory,as_inf,38.986,11,28,ML-KEM-1024 + ECDSA-P256,0
+E2 lowest memory,as_inf,39.22,12,28,ML-KEM-1024 + Falcon-1024,0
+E2 lowest memory,as_inf,45.877,13,28,ML-KEM-512 + ML-DSA-44,0
+E2 lowest memory,as_inf,51.164,14,28,ML-KEM-768 + ML-DSA-44,0
+E2 lowest memory,as_inf,54.349,15,28,ECDH-P256 + ML-DSA-44,0
+E2 lowest memory,as_inf,58.693,16,28,ML-KEM-1024 + ML-DSA-44,0
+E2 lowest memory,as_inf,70.161,17,28,ML-KEM-512 + ML-DSA-65,0
+E2 lowest memory,as_inf,75.587,18,28,ML-KEM-768 + ML-DSA-65,0
+E2 lowest memory,as_inf,78.672,19,28,ECDH-P256 + ML-DSA-65,0
+E2 lowest memory,as_inf,82.845,20,28,ML-KEM-1024 + ML-DSA-65,0
+E2 lowest memory,as_inf,88.838,21,28,ML-KEM-512 + ECDSA-P384,0
+E2 lowest memory,as_inf,94.506,22,28,ML-KEM-768 + ECDSA-P384,0
+E2 lowest memory,as_inf,97.408,23,28,ECDH-P256 + ECDSA-P384,0
+E2 lowest memory,as_inf,100.85,24,28,ML-KEM-1024 + ECDSA-P384,0
+E2 lowest memory,as_inf,111.49,25,28,ML-KEM-512 + ML-DSA-87,0
+E2 lowest memory,as_inf,116.918,26,28,ML-KEM-768 + ML-DSA-87,0
+E2 lowest memory,as_inf,120.13,27,28,ECDH-P256 + ML-DSA-87,0
+E2 lowest memory,as_inf,124.309,28,28,ML-KEM-1024 + ML-DSA-87,0
+E2 lowest memory,as_inf,130.0,28,28,,0
+E3,excluded,0.0,0,23,,23
+E3,excluded,51.782,1,23,ML-KEM-512 + Falcon-512,23
+E3,excluded,59.164,2,23,ML-KEM-512 + ECDSA-P256,23
+E3,excluded,59.396,3,23,ML-KEM-512 + Falcon-1024,23
+E3,excluded,75.601,4,23,ML-KEM-768 + Falcon-512,23
+E3,excluded,78.231,5,23,ML-KEM-512 + ML-DSA-44,23
+E3,excluded,82.884,6,23,ML-KEM-768 + ECDSA-P256,23
+E3,excluded,83.233,7,23,ML-KEM-768 + Falcon-1024,23
+E3,excluded,102.43,8,23,ML-KEM-512 + ML-DSA-65,23
+E3,excluded,104.037,9,23,ML-KEM-768 + ML-DSA-44,23
+E3,excluded,107.323,10,23,ML-KEM-1024 + Falcon-512,23
+E3,excluded,114.714,11,23,ML-KEM-1024 + ECDSA-P256,23
+E3,excluded,114.943,12,23,ML-KEM-1024 + Falcon-1024,23
+E3,excluded,121.116,13,23,ML-KEM-512 + ECDSA-P384,23
+E3,excluded,127.667,14,23,ML-KEM-768 + ML-DSA-65,23
+E3,excluded,130.0,14,23,,23
+E3,as_inf,0.0,0,23,,23
+E3,as_inf,51.782,1,23,ML-KEM-512 + Falcon-512,23
+E3,as_inf,59.164,2,23,ML-KEM-512 + ECDSA-P256,23
+E3,as_inf,59.396,3,23,ML-KEM-512 + Falcon-1024,23
+E3,as_inf,75.601,4,23,ML-KEM-768 + Falcon-512,23
+E3,as_inf,78.231,5,23,ML-KEM-512 + ML-DSA-44,23
+E3,as_inf,82.884,6,23,ML-KEM-768 + ECDSA-P256,23
+E3,as_inf,83.233,7,23,ML-KEM-768 + Falcon-1024,23
+E3,as_inf,102.43,8,23,ML-KEM-512 + ML-DSA-65,23
+E3,as_inf,104.037,9,23,ML-KEM-768 + ML-DSA-44,23
+E3,as_inf,107.323,10,23,ML-KEM-1024 + Falcon-512,23
+E3,as_inf,114.714,11,23,ML-KEM-1024 + ECDSA-P256,23
+E3,as_inf,114.943,12,23,ML-KEM-1024 + Falcon-1024,23
+E3,as_inf,121.116,13,23,ML-KEM-512 + ECDSA-P384,23
+E3,as_inf,127.667,14,23,ML-KEM-768 + ML-DSA-65,23
+E3,as_inf,130.0,14,23,,23

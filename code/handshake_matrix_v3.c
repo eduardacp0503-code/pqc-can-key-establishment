@@ -138,14 +138,19 @@
 #define CANXL_MAX_DLEN 2048
 #endif
 
-#define CAN_ID_PK     0x100
-#define CAN_ID_CT     0x101
-#define CAN_ID_SIG    0x102
-#define CAN_ID_ABORT  0x103   /* v3: ECU1 -> ECU2, authentication failed */
-#define PRIO_PK       0x100
-#define PRIO_CT       0x101
-#define PRIO_SIG      0x102
-#define PRIO_ABORT    0x103
+/* 21/12/2026: HS_ID_BASE lets the identifiers be moved (e.g. -DHS_ID_BASE=0x6A0 puts the handshake
+ * below every HCRL background ID, max 0x690, i.e. LOW priority). Default 0x100 = unchanged behaviour. */
+#ifndef HS_ID_BASE
+#define HS_ID_BASE    0x100
+#endif
+#define CAN_ID_PK     (HS_ID_BASE + 0)
+#define CAN_ID_CT     (HS_ID_BASE + 1)
+#define CAN_ID_SIG    (HS_ID_BASE + 2)
+#define CAN_ID_ABORT  (HS_ID_BASE + 3)   /* v3: ECU1 -> ECU2, authentication failed */
+#define PRIO_PK       (HS_ID_BASE + 0)
+#define PRIO_CT       (HS_ID_BASE + 1)
+#define PRIO_SIG      (HS_ID_BASE + 2)
+#define PRIO_ABORT    (HS_ID_BASE + 3)
 #define SDT_CYBERSEC  0x07
 #define FRAME_LEN     64      /* CAN FD payload */
 #define FRAME_PAYLOAD 2048    /* CAN XL payload */
